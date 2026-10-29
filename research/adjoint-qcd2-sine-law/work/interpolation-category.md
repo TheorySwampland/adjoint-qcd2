@@ -2,6 +2,8 @@
 
 Status: new conditional infrared result, 2026-10-29; not independently reviewed. The category calculation below closes the all-rank vacuum-minimization step **within the assumed infrared/Cardy description**. It does not establish the continuum or thermodynamic limits of the prescribed Hamiltonian. Those obligations remain as described in [regulator-limit.md](regulator-limit.md).
 
+The sector labels below use the category's unit vacuum as their origin. The subsequent [source-convention calculation](sector-convention.md) finds a shift by $N/2$ at even rank between the positive-heavy-mass origin and the input's bare link-zero label. The category spectrum is unchanged, but its positive sine differences must not be assigned directly to the input's fixed reference without that conversion.
+
 ## Source and input
 
 Two primary mathematical papers treat precisely the embedding relevant here:

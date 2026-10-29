@@ -2,6 +2,8 @@
 
 Date: 2026-10-29. Status: elementary exact reduction and conditional variational theorem; the specified conjecture remains unresolved.
 
+The [subsequent sector-convention analysis](sector-convention.md) changes the expected even-rank application: infrared category labels with a positive-heavy neutral origin must be shifted before subtracting the input's bare link-zero sector. The variational and ultraviolet estimates below are unaffected; the low-rank condensate illustration is only a minimization calculation in its supplied labeling.
+
 ## Scope
 
 This note follows the exact Hamiltonian and order of limits in [the input proposition](../input/66-adjoint-qcd2-sine-law.md). It does not assume that a continuum theory defined by another regulator agrees with these spectral limits. The purpose is to separate the remaining continuum construction problem from the mass-response problem and to state precisely what condensate information would suffice.

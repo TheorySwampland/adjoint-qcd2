@@ -2,6 +2,8 @@
 
 The all-rank vacuum-minimization step can be derived in the proposed infrared Cardy description of adjoint QCD2. The exact regulator proposition remains unresolved: its continuum and infinite-volume limits, the nonzero mass-operator matching, and the passage to the small-mass derivative have not been established. The infrared derivation below awaits independent review.
 
+A subsequent [source-convention analysis](../work/sector-convention.md) found a consequential issue: the positive-heavy-mass origin is bare link-zero sector $N/2$ for even rank, whereas the input fixes bare sector zero. Thus the positive sine profile below is a profile relative to the category's neutral origin. Under conventional continuum matching, the input's even-rank differences would instead be negative. The heavy calibration alone does not prove that small-mass conclusion.
+
 ## Result
 
 Fix $N\geq2$. Assume the infrared theory and mass-primary identification used in the gauged-WZW description. In a normalization with positive mass selecting the neutral vacuum, its condensate values have the form
@@ -34,13 +36,13 @@ $$
 
 The singleton $\{p\}$ attains this bound when $p\ne0$, and the empty subset minimizes sector zero. Hence the exact normalized sector-minimum differences are $2\sin(\pi p/N)$ for every rank.
 
-If the specified gauge Hamiltonian has these vacuum responses multiplied by a nonzero positive coefficient $\kappa_N g$, and if the thermodynamic mass response is controlled, this calculation gives
+If a gauge theory has these vacuum responses multiplied by a nonzero positive coefficient $\kappa_N g$, and if the thermodynamic mass response is controlled, this calculation gives the tension relative to the category's neutral origin,
 
 $$
-T_{N,p}(m,g)=2\kappa_N gm\sin\frac{\pi p}{N}+o(gm).
+\mathcal T_{N,p}(m,g)=2\kappa_N gm\sin\frac{\pi p}{N}+o(gm).
 $$
 
-Those physical requirements are additional hypotheses, not outputs of the category calculation.
+Those physical requirements are additional hypotheses, not outputs of the category calculation. For the input's bare labels, retaining the positive-heavy calibration $s_N=N(N-1)/2\pmod N$ would instead give $T_{N,p}=\mathcal T_{N,(p-s_N)\bmod N}-\mathcal T_{N,(-s_N)\bmod N}$. At even rank this is $2\kappa_Ngm[|\cos(\pi p/N)|-1]+o(gm)$. This conversion preserves the stipulated reference rather than retuning it.
 
 ## Algebraic mechanism
 
@@ -77,4 +79,4 @@ whenever the required limits exist. The hard remaining assertions are existence 
 
 The [spectral-bridge analysis](../work/spectral-bridge.md) shows why finite-volume perturbation theory does not settle this. Its operator-norm bound diverges with the cutoff, and even gapped free fields exhibit ultraviolet sequences that invalidate a naive condensate-continuity assumption. A useful sufficient replacement is a bound on sector or phase differences of renormalized mass susceptibilities, together with uniform clustering and an exhaustive treatment of vacuum branches.
 
-No counterexample to the prescribed Hamiltonian has been found. The current result narrows the unresolved work to the regulator and dynamical bridge; it does not prove the displayed spectral limits or the positive finite coefficient demanded by the input.
+No unconditional counterexample in the prescribed limit order has been proved. The sector-convention discrepancy now makes a negative answer plausible under standard continuum matching. The unresolved work is to prove the relevant small-mass ordering or the regulator and dynamical bridge; the category calculation does not establish the displayed spectral limits.
