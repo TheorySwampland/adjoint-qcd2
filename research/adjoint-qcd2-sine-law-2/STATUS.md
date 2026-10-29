@@ -1,0 +1,100 @@
+# Research status
+
+Updated: 2026-10-29. The [revised proposition](input/66-adjoint-qcd2-sine-law.md) remains **unresolved**. The reference-sector correction removes the previous counterexample. This unit has obtained new analytic arguments for fixed-circle continuum convergence and nonnegative sector ordering at every fixed rank, together with a fixed-spacing thermodynamic theorem. The new derivations await independent review; they are not being substituted for the still-missing continuum-first thermodynamic and mass-response arguments.
+
+## Main advance
+
+For every fixed $N\geq2$ and $L,m,g>0$, the [continuum construction](work/continuum-limit.md) gives a sector-independent scalar $C_M$ such that the fixed low eigenvalues of $H_{N,M,L}(m,g)-C_M$ converge along the full even-$M$ sequence. In particular, it derives the finite fixed-circle differences required in the question:
+
+$$
+D_{N,k}(L;m,g)=\lim_{M\to\infty,\ M\ {\rm even}}
+\bigl[\mathcal E_{N,k}(M,L;m,g)-\mathcal E_{N,0}(M,L;m,g)\bigr].
+$$
+
+The scalar cancels from this expression and does not modify the stipulated Hamiltonian. The argument uses the old unit's finite-CAR interaction estimates, with new control of the global holonomy geometry:
+
+* [Weyl-wall capacity](work/wall-capacity.md) proves that the walls have zero weighted radial form capacity. Recovery sequences can avoid them, while positive soft Coulomb forms give the lower bound by interior exhaustion.
+* [Free holonomy convergence](work/free-holonomy-limit.md) proves uniform convergence of the exact staggered vacuum potential and fixes its periodic finite part. A naive symmetric continuum mode sum misses the finite quadratic contribution supplied by high lattice modes.
+* The massive free-vacuum Berry connection is locally flat, and its exact dimer center character fixes the discrete phase. Strong convergence of the center action and exact finite center projection preserve every revised sector.
+* Coercivity, radial compactness, and min–max give spectral convergence. A fixed-circle heat-trace convergence statement follows as well.
+
+The separate [all-rank comparison](work/all-rank-ordering.md) extends the reviewed SU(2) sign argument to every fixed rank:
+
+$$
+\liminf_{M\to\infty,\ M\ {\rm even}}
+\bigl[\mathcal E_{N,k}(M,L;m,g)-\mathcal E_{N,0}(M,L;m,g)\bigr]\geq0.
+$$
+
+Exact blocking sends bare link character $p=s_N+k$ to coarse Wilson character $k$. The finite Wilson positivity theorem already applies to every rank. The new transfer argument handles simultaneous Weyl walls by separate cancellation of each root-mode pole and gives uniform trial bounds in all center sectors. Combining these two derivations gives $D_{N,k}(L;m,g)\geq0$.
+
+Neither result proves strict positivity of a bulk tension. All constants may depend on $L$ and on the fixed positive mass.
+
+## Thermodynamic advance and obstruction
+
+At every fixed spacing $a>0$, the [open-interval and reflected-gluing argument](work/thermodynamic-limit.md) proves existence of
+
+$$
+\epsilon_{a,k}=\lim_{K\to\infty}\frac{\mathcal E_{N,k}(2K,2aK;m,g)}{2aK}
+$$
+
+for every sector and all cell-count parities, with no representation truncation. For even $K$ it gives the explicit relative surface estimate
+
+$$
+\left|\mathcal E_{N,k}-\mathcal E_{N,0}
+-2aK(\epsilon_{a,k}-\epsilon_{a,0})\right|
+\leq6B_a,
+\qquad B_a=\frac{N^2-1}{4}|a^{-1}-m|.
+$$
+
+This takes volume to infinity before removing the spacing. The surface constant diverges as $a^{-1}$, so this theorem does **not** establish the required order. The note isolates a sufficient next target: a bounded sector-relative gluing defect after the fixed-circle continuum limit, or an equivalent comparison with the external-source static potential having sublinear endpoint cost.
+
+It also identifies a scale mismatch in a tempting mass-response argument. A norm-based finite-volume perturbation remainder $O(m^2L^2)$ needs $mL\to0$, whereas an $O(1)$ surface error divided by $mL$ needs $mL\to\infty$. An extensive renormalized response bound or a seam response vanishing with $m$ is needed to avoid this conflict.
+
+## Infrared reduction
+
+The old unit's all-rank subset spectrum remains a conditional input:
+
+$$
+u(S)=-\cot\frac{\pi}{2N}+2\sum_{j\in S}\sin\frac{\pi j}{N},
+\qquad k(S)=\sum_{j\in S}j\pmod N.
+$$
+
+Its category-sector minimum difference is $2\sin(\pi k/N)$. The new [matching analysis](work/infrared-matching.md) removes two ancillary assumptions from its application:
+
+* A nonzero real mass overlap $\kappa_N$ is sufficient as far as its sign is concerned. At odd rank either sign gives $c_N=2|\kappa_N|$. At even rank a negative sign would give a negative cosine profile and is excluded by sector nonnegativity.
+* In the assumed semisimple spin TQFT, the periodic spatial circle contains every vacuum mass/center eigenvalue when both fermion parities are included. It therefore has the same sector minima as the local vacuum algebra.
+
+These conclusions still require actual regulator-to-infrared operator matching, the correct center grading, completeness of the relevant vacuum branches, and a controlled first bulk response. The August 2026 topological-coset source still treats its gauge-theory infrared identification as conjectural. Neither the symmetry category nor positivity alone proves $\kappa_N\ne0$.
+
+The [mass-response note](work/mass-response.md) gives a quantitative alternative target. If the limiting mass-channel correlation has positive spectral measure and a gap $\Delta$, then for $0<t_1<t_2$,
+
+$$
+C_\infty\geq\max\left\{0,
+\frac{C(t_2)-e^{-\Delta(t_2-t_1)}C(t_1)}{1-e^{-\Delta(t_2-t_1)}}\right\}.
+$$
+
+A strictly positive lower bound on the numerator would certify nonzero vacuum overlap using finite positive times, avoiding an ultraviolet-divergent equal-time norm. No such dynamical lower bound has yet been obtained. Historical null-circle condensate formulas bounded by $C/L$ do not supply the required spacelike bulk coefficient.
+
+The same note derives a grade-uniform positive invariant-mass bound in the conformally embedded affine-current model, including every primary module. For a singlet of grade $n\geq1$ and total weight $K=h_\lambda+n$, Sugawara and $J_r\psi=0$ for $r>n$ give $K\sum_{r>0}r^{-2}\|J_r\psi\|^2\geq k+h^\vee$. Finite spectator color spaces admit a related bound after excluding primary states. This controls a propagating current spectrum; unrestricted holonomy charge, light-front equivalence to the specified regulator, and vacuum mass overlap remain separate obligations.
+
+## Requirement status
+
+| Requirement of the revised proposition | Evidence and status |
+| --- | --- |
+| Full untruncated finite Hamiltonian and revised sector | Retained in every argument; exact coarse label is $k$ |
+| All $g>0$ with one coefficient and interval per rank | Exact scaling $H(m,g,L)=gH(m/g,1,gL)$ reduces this to $g=1$ |
+| Fixed-circle continuum difference for every $L>0$ | New all-rank convergence derivation at every fixed $m>0$; awaits review with its imported finite-CAR dependencies |
+| Infinite-circumference limit after the continuum limit | Open; fixed-spacing theorem has a divergent surface constant |
+| Reference sector minimizes bulk energy | Nonnegativity follows whenever the bulk limits exist; uniqueness and strictness remain open |
+| Nonzero finite coefficient of $gm$ | Open; actual mass-channel overlap and response control are missing |
+| All-rank sine profile | Derived in the proposed infrared category; application to the regulator remains conditional |
+| Strict positivity on a common small-mass interval | Would follow from the finitely many positive sine slopes and exact scaling; not yet established |
+| No interchange of the stipulated limits | Preserved; the fixed-spacing theorem is explicitly distinguished from the requested order |
+
+## Next direction
+
+The leading constructive target is a cutoff-independent bound on the sector-dependent cost of joining long intervals. A smooth split of two fermion copies over a fixed physical buffer avoids the free sharp-cut ultraviolet cost; its gauge-covariant implementation and electric cost need control. This route should be pursued before repeating finite-spacing existence arguments.
+
+In parallel, the dynamical target is a nonzero long-distance projection of the specified staggered mass source, together with a volume-uniform renormalized susceptibility bound. The finite-time spectral test and the identity-interface formulation of the proposed infrared flow give concrete versions of those targets. An additional evaluation of the already-known category minima would not settle them.
+
+The original input and the old unit are unchanged. No lattice diagonalization, DMRG, or numerical tension fit has been performed. The full research goal remains active.
