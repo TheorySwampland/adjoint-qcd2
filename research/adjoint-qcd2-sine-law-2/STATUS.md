@@ -93,7 +93,9 @@ The same note derives a grade-uniform positive invariant-mass bound in the confo
 
 ## Next direction
 
-The leading constructive target is a cutoff-independent bound on the sector-dependent cost of joining long intervals. A smooth split of two fermion copies over a fixed physical buffer avoids the free sharp-cut ultraviolet cost; its gauge-covariant implementation and electric cost need control. This route should be pursued before repeating finite-spacing existence arguments.
+The leading constructive target is a cutoff-independent bound on the sector-dependent cost of joining long intervals. The [smooth-gluing calculation](work/smooth-gluing.md) now supplies three primitives: an exact parity-based kinetic bound $O(\ell^{-1})$, an anchored Wilson-line dressing preserving Gauss law and N-ality, and free-vacuum cancellation leaving electric cost $O(g^2\ell)$. For interacting input states it isolates an exact connected-current remainder. A complete edge reconnection map and a uniform bound on that remainder and its anchor-electric correlations are still required. This route should be pursued before repeating finite-spacing existence arguments.
+
+Two supporting estimates are being investigated: an extensive stability bound in a positive-mass physical subtraction scheme, and a local smeared-current estimate using bounded energy density. The fixed-circle subtraction may contain an $L\log L$ scalar; it must not be mistaken for an extensive convention when assessing the thermodynamic lower bound. The scalar cancels from sector differences, but matters in the auxiliary stability estimates.
 
 In parallel, the dynamical target is a nonzero long-distance projection of the specified staggered mass source, together with a volume-uniform renormalized susceptibility bound. The finite-time spectral test and the identity-interface formulation of the proposed infrared flow give concrete versions of those targets. An additional evaluation of the already-known category minima would not settle them.
 
