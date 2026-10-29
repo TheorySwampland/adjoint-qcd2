@@ -200,7 +200,7 @@ A cutoff-uniform integrable bound on the continuum-scaled $a^{-2}X^{\mathrm{conn
 
 ## Remaining gluing requirement
 
-The calculations reduce the smooth-seam question to two concrete obligations.
+The calculations originally reduced the smooth-seam question to the two obligations below. The subsequent [averaged-electric estimate](averaged-electric.md) controls the mean-electric response in the auxiliary right-anchored space, including mixed currents on unequal source circles. The [exact edge analysis](edge-reconnection.md) identifies the remaining physical projection and normalization problem; that problem is not removed by the auxiliary bound.
 
 * Construct the map between the contracted open-edge Hilbert spaces for two circles and the joined circle, including the anchor electric operator. A full copy swap outside the buffer must relabel the gauge variables as well as the fermions; otherwise a cumulative electric tail can extend far beyond the nominal seam. The map must preserve the specified link N-ality throughout.
 * Identify the resulting buffer state with one to which the massive bound in [local-current.md](local-current.md) applies, and bound its correlation with the anchor electric operator. The free bound (12) and the massive connected-current bound now handle the current-only part under their stated hypotheses. They do not bound the transformed anchor field or establish those hypotheses for a joined gauge state.
