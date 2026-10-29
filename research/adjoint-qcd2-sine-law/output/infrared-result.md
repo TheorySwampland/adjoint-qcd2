@@ -1,8 +1,8 @@
 # All rank infrared sine profile and the remaining spectral problem
 
-The all-rank vacuum-minimization step can be derived in the proposed infrared Cardy description of adjoint QCD2. The exact regulator proposition remains unresolved: its continuum and infinite-volume limits, the nonzero mass-operator matching, and the passage to the small-mass derivative have not been established. The infrared derivation below awaits independent review.
+The all-rank vacuum-minimization step can be derived in the proposed infrared Cardy description of adjoint QCD2. This remains a conditional infrared result, awaiting independent review. The literal regulated proposition has subsequently been [resolved negatively](counterexample.md) by a separate sector comparison, without using this infrared derivation.
 
-A subsequent [source-convention analysis](../work/sector-convention.md) found a consequential issue: the positive-heavy-mass origin is bare link-zero sector $N/2$ for even rank, whereas the input fixes bare sector zero. Thus the positive sine profile below is a profile relative to the category's neutral origin. Under conventional continuum matching, the input's even-rank differences would instead be negative. The heavy calibration alone does not prove that small-mass conclusion.
+A subsequent [source-convention analysis](../work/sector-convention.md) found a consequential issue: the positive-heavy-mass origin is bare link-zero sector $N/2$ for even rank, whereas the input fixes bare sector zero. Thus the positive sine profile below is a profile relative to the category's neutral origin. Under conventional continuum matching, the input's even-rank differences would instead be negative. The heavy calibration alone did not prove that small-mass conclusion; the later coarse-Wilson comparison supplies the required nonpositive rank-two continuum ordering.
 
 ## Result
 
@@ -79,4 +79,4 @@ whenever the required limits exist. The hard remaining assertions are existence 
 
 The [spectral-bridge analysis](../work/spectral-bridge.md) shows why finite-volume perturbation theory does not settle this. Its operator-norm bound diverges with the cutoff, and even gapped free fields exhibit ultraviolet sequences that invalidate a naive condensate-continuity assumption. A useful sufficient replacement is a bound on sector or phase differences of renormalized mass susceptibilities, together with uniform clustering and an exhaustive treatment of vacuum branches.
 
-No unconditional counterexample in the prescribed limit order has been proved. The sector-convention discrepancy now makes a negative answer plausible under standard continuum matching. The unresolved work is to prove the relevant small-mass ordering or the regulator and dynamical bridge; the category calculation does not establish the displayed spectral limits.
+The [negative-resolution argument](counterexample.md) now proves a nonpositive limsup of the stipulated rank-two energy difference at fixed circumference and fixed positive mass. This refutes the literal proposition regardless of whether its required limits exist. The category calculation here remains useful for the conventional vacuum-referenced law, but neither it nor the negative argument establishes all the individual spectral limits or the nonzero matching coefficient.

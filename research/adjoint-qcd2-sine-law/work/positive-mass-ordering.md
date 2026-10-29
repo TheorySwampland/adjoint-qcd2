@@ -1,5 +1,7 @@
 # Positive mass ordering with the raw SU2 flux label
 
+Resolution update, 2026-10-29: the direct all-spacing fine-regulator inequality explored in this note is not needed for the completed [negative resolution](../output/counterexample.md). Exact Wilson ordering and the [uniform fine/coarse sector comparison](sector-form-limit.md) prove the required continuum limsup inequality. The calculations below preserve the alternative route and its limitations.
+
 For the raw link-zero $N$-ality used in the input, an analytic strong-electric-coupling calculation selects sector $p=1$ at small positive mass in $\mathrm{SU}(2)$. This agrees with the positive-mass dimer orientation found separately in this exploration. It is a finite-cutoff result; it does not establish the ordering in the continuum sequence, where $ga\to0$.
 
 The relevant integrated positivity conjecture is $-\operatorname{Tr}(Z_0e^{-\beta H(m)})\geq0$ at $m>0$, not positivity of the unshifted trace. A proof of that inequality for the exact regulator would immediately contradict the positive-tension conclusion of the input whenever the required limits exist. No such all-coupling proof has been obtained here.

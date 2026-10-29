@@ -2,6 +2,8 @@
 
 Date: 2026-10-29. Status: an exact Fourier-ordering lemma and its conditional continuum application. The missing ingredient for the specified Hamiltonian is a positive, correctly normalized twisted Euclidean representation in its continuum limit. No strict string-tension lower bound or nonzero condensate follows from this argument alone.
 
+Resolution update: [canonical positivity for the coarse Wilson comparison](continuum-positivity.md) and the [uniform sector-energy transfer](sector-form-limit.md) now establish the needed rank-two continuum ordering without asserting pointwise positivity for the fine staggered path integral. See [the negative report](../output/counterexample.md).
+
 **Convention correction.** The subsequent [source and dimer analysis](sector-convention.md) finds that the positive-mass free-fermion vacuum has bare link-zero center character $s_N=N(N-1)/2\pmod N$. Thus, for even rank, the natural positive-reference amplitude would be $\zeta^{-s_Nb}W_b$, not $W_b$. The input's assertion that its bare $p=0$ agrees with the original positive-heavy neutral sector is contradicted by the source equations and exact dimer calibration. This substantially changes the intended application of positivity, while leaving the Fourier lemma intact.
 
 ## Exact trace identity

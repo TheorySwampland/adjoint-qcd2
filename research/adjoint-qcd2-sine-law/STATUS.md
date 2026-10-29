@@ -1,12 +1,31 @@
 # Research status
 
-Updated: 2026-10-29. The exact proposition in [the authoritative input](input/66-adjoint-qcd2-sine-law.md) is **unresolved**. No counterexample has been obtained. The exploration remains active.
+Updated: 2026-10-29. The exact proposition in [the authoritative input](input/66-adjoint-qcd2-sine-law.md) is **false already for $N=2$**, by the analytic comparison below. The derivation is complete in this research record and awaits independent review. The original input is unchanged.
+
+## Resolution
+
+For every fixed $L,g,m>0$, the specified untruncated Hamiltonian satisfies
+
+$$
+\limsup_{\substack{M\to\infty\\M\ \mathrm{even}}}
+\bigl[E_{2,1}(M,L;m,g)-E_{2,0}(M,L;m,g)\bigr]\leq0.
+$$
+
+Consequently, if the required continuum and infinite-circumference limits exist, the stipulated $T_{2,1}$ is nonpositive. If a required limit fails, the existence clause fails instead. Either case contradicts the proposition. The argument keeps positive $m$ fixed during the cutoff limit and never substitutes a different reference sector into the input.
+
+Read [the negative-resolution report](output/counterexample.md). Its proof chain is:
+
+1. [Exact blocking](work/blocked-gauge.md) identifies the fine and coarse physical Hilbert spaces, preserves the fermion Hamiltonian, and gives the center conversion $q=p-1$ for SU(2).
+2. [Canonical Wilson positivity](work/continuum-positivity.md) proves $E^W_q\geq E^W_0$ at every finite coarse cutoff, with arbitrary time-dependent gauge histories.
+3. [Uniform sector comparison](work/sector-form-limit.md) proves $(E^f_1-E^f_0)-(E^W_0-E^W_1)\to0$ along the full even-$M$ sequence, using the direct finite-CAR tail estimates and common finite form domain.
+
+No infrared assumption, nonzero condensate, mass adiabatic continuation, or proof of the individual limits is needed for this negative conclusion. Independent review is outstanding; it is not being substituted for further work on an unresolved proof step.
 
 ## Main finding
 
 The positive-mass sector convention in the input's explanatory text is inconsistent with its literal Hamiltonian and link-zero label. The original SU(2) source defines its neutral center generator as minus the bare link-zero center action; the later source removes that sign but reverses the link parities when citing the positive-heavy-mass calculation. Exact dimers put the positive-heavy free vacuum at bare $p=s_N=N(N-1)/2\pmod N$, which is $N/2$ for even rank. A uniform free-fermion gap and Kato transport preserve this center character for every positive mass. See [the source comparison](work/sector-convention.md) and [the exact holonomy construction](work/holonomy-gluing.md).
 
-This is a confirmed convention discrepancy, **not yet an unconditional small-mass counterexample**. It changes the expected answer under conventional continuum matching: at even rank the input's differences would behave as $2\kappa_Ngm[|\cos(\pi p/N)|-1]$, rather than positive sine tensions. The literal input is retained without relabeling. The priority is now to prove a phase-adjusted ordering inequality, especially for SU(2), or the continuum identification needed to transfer one.
+The heavy calibration alone did not settle small mass. The subsequent exact blocking and uniform Wilson comparison now supply the required continuum-sign obstruction without extrapolating from that endpoint. Under conventional infrared matching, the shifted even-rank profile would be $2\kappa_Ngm[|\cos(\pi p/N)|-1]$, but the negative resolution does not depend on that stronger conditional formula.
 
 ## Infrared advance
 
@@ -29,7 +48,7 @@ The proof controls every vacuum of this infrared model, not only selected candid
 
 ## Continuum advance
 
-A direct finite-CAR argument now bounds the vacuum-subtracted Coulomb tail by $C_{N,mL}R^{-1/2}(\mathcal E+1)$ uniformly in the staggered cutoff. Together with low-mode convergence, this gives low-eigenvalue and heat-trace convergence for an auxiliary frozen-holonomy Coulomb model. The full gauge theory still requires the dynamical holonomy rotor, inherited Weyl-wall domain, and global sector gluing. Exact finite-cutoff formulas for that gluing and cancellation of the apparent Cartan sawtooth connection have been obtained. See [the finite-cutoff estimate](work/lattice-current.md) and [the continuum form calculation](work/coulomb-form.md).
+A direct finite-CAR argument bounds the vacuum-subtracted Coulomb tail by $C_{N,mL}R^{-1/2}(\mathcal E+1)$ uniformly in the staggered cutoff. It also gives low-eigenvalue and heat-trace convergence for an auxiliary frozen-holonomy Coulomb model. For the resolution, these estimates are used to compare the two full finite gauge Hamiltonians on the same physical Hilbert space, including the rotor and soft modes. This bypasses a separate global continuum construction. See [the finite-cutoff estimate](work/lattice-current.md), [the continuum form calculation](work/coulomb-form.md), and [the decisive comparison](work/sector-form-limit.md).
 
 ## Requirement status
 
@@ -39,13 +58,13 @@ A direct finite-CAR argument now bounds the vacuum-subtracted Coulomb tail by $C
 | Well-defined finite regulator and nonempty sectors | Compact electric operator, bounded perturbation, alternating representation construction | Established baseline; recorded |
 | Treat every $g>0$ | Exact finite-operator scaling $H(m,g,L)=gH(m/g,1,gL)$ | Reduced exactly to $g=1$ |
 | All-rank infrared sector minimization | Exact strict-subset fusion matrix, double commutator, unique adjoint eigenmode, polygon inequality | Derived within the specified infrared/Cardy model; awaits review |
-| Continuum energy differences for every fixed $L$ | Uniform Coulomb-tail control and auxiliary frozen-holonomy spectral convergence; global dynamical-holonomy construction remains | Open for the full Hamiltonian |
-| Infinite-circumference limit in the required order | Infinite-lattice studies take another order; no interchange theorem established | Open |
-| Identification of the regulator's infrared theory and mass normalization | Category computation assumes this identification; positive-free-vacuum sector shift is now fixed exactly | Open; source convention discrepancy confirmed |
-| Positive finite coefficient of $gm$ and controlled small-mass response | Conditional susceptibility and effective-block estimates are available; their QCD hypotheses remain unproved | Open |
-| Strict positivity on a common small-mass interval | Follows from positive slopes once existence and matching are established | Conditional consequence |
+| Continuum energy differences for every fixed $L$ | Full fine/coarse sector comparison gives nonpositive limsup; individual limits need not be established to refute the conjunction | Not separately asserted |
+| Infinite-circumference limit in the required order | Every existing inner difference is nonpositive, so every existing subsequent tension is nonpositive | Existence not needed for the contradiction |
+| Identification of the regulator's infrared theory and mass normalization | Not used in the negative proof; exact finite blocking fixes the required sector shift | Remains a separate physical problem |
+| Positive finite coefficient of $gm$ | Nonpositive stipulated tension is incompatible with the demanded positive sine slope whenever the limits exist | Excluded for the literal rank-two formulation |
+| Strict positivity on a common small-mass interval | Exact comparator ordering plus uniform sector comparison gives nonpositive tension if defined | Contradicted already at $N=2$ |
 
-These missing items prevent completion of the original research goal. The conditional infrared result is not a replacement proposition.
+The research goal is resolved negatively by contradicting the specified conjunction. The unproved individual existence and conventional mass-matching questions are not required to strengthen this contradiction and are not claimed as solved.
 
 ## Record map
 
@@ -64,17 +83,14 @@ These missing items prevent completion of the original research goal. The condit
 * [Susceptibility ultraviolet estimate](work/susceptibility-uv.md): exact free staggered logarithm and integrable state-dependent singularity estimates.
 * [Mass matching](work/mass-matching.md): quantitative nonvanishing criterion and a countermodel to positivity/gap shortcuts.
 * [Sector positivity](work/sector-positivity.md), [staggered positivity](work/staggered-positivity.md), and [positive-mass ordering](work/positive-mass-ordering.md): the useful Fourier ordering lemma, failure of pointwise Trotter positivity, and the remaining SU(2) ordering target.
+* [Blocked gauge](work/blocked-gauge.md), [Wilson positivity](work/continuum-positivity.md), and [sector form comparison](work/sector-form-limit.md): the three components of the completed negative argument.
+* [Wall form](work/wall-form.md): a separate route to singular-form convergence and the obstruction to a naive cutoff embedding.
+* [Integrated positivity](work/integrated-positivity.md) and [integrated coefficient](work/integrated-coefficient.md): useful finite-parameter side results from the alternative direct ordering route.
 
 The Python files in `work/` concern finite representation-theoretic graphs. They do not diagonalize the spatial gauge Hamiltonian or fit string tensions. No lattice numerical study was performed.
 
-## Next direction
+## Handoff
 
-Do not infer small-mass ordering from the heavy endpoint or assume absence of a phase transition. The most valuable concrete targets are:
+Independent review should start with the negative-resolution report and its three proof dependencies. Earlier route notes retain their local hypotheses and failed attempts; statements about an unresolved direct finite-cutoff ordering problem do not override the later continuum comparison.
 
-1. For SU(2), prove the positive-mass ordering $E_{\mathrm{bare},1}\leq E_{\mathrm{bare},0}$ in the continuum, or a sufficiently uniform finite-cutoff version. Phase-adjusted positive twisted traces would suffice. This would refute the input's strict positivity whenever its limits exist, without needing a nonzero condensate theorem. The direct pointwise staggered Pfaffian argument fails; a regrouping or regulator-identification proof is needed.
-2. Complete the full fixed-circle form-convergence construction by combining the finite-CAR tail estimate with global holonomy gluing, inherited Weyl-wall domains, and massive Fock-frame transition convergence. The auxiliary theorem must not be substituted for this full result.
-3. If needed for the conventional sine law, establish a nonzero bilinear plateau and uniform renormalized susceptibility differences. A gap and ordinary positivity alone cannot ensure a linear response, as the explicit mass-matching countermodel shows.
-
-The ultraviolet caveat in the spectral-bridge note must be retained: a gap and finitely many vacua alone do not bound an unrenormalized mass-density observable on all states with small excess energy density. A direct application of finite-cutoff Hellmann–Feynman differentiation would leave a real gap.
-
-Resume by reading `ENTRY.md` in full, then this status and the sector-convention note. Existing derivations should not be rechecked without new evidence or a specific doubt; the remaining work is the small-mass sector ordering and full continuum construction.
+The conventional sine law referenced to the actual positive-mass vacuum, a complete continuum construction, and a nonzero bilinear plateau remain possible future research topics. They are distinct from resolving the literal candidate, and the input has not been revised to substitute them.

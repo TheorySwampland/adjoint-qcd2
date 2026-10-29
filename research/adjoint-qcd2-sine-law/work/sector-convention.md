@@ -2,6 +2,8 @@
 
 Status: a confirmed discrepancy between the two lattice sources, 2026-10-29. The supplied problem remains authoritative and is not modified. The discrepancy changes the conditional small-mass prediction at even rank, but the heavy-mass calculation alone is not a counterexample in the required small-mass order of limits.
 
+Resolution update: the later [exact blocking](blocked-gauge.md), [Wilson positivity](continuum-positivity.md), and [uniform sector comparison](sector-form-limit.md) give the required nonpositive rank-two continuum limsup. The [negative report](../output/counterexample.md) resolves the literal proposition without relying on the conditional infrared formula or heavy-mass continuation below.
+
 ## Literal comparison
 
 Let $Z_j$ act by $\exp(2\pi i k(r_j)/N)$ on the link-$j$ representation, and set

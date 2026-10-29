@@ -333,4 +333,6 @@ These estimates concern local charts and hard Fourier modes. They do not determi
 
 ## Remaining step for the input Hamiltonian
 
+Resolution update: the subsequent [same-Hilbert fine/coarse comparison](sector-form-limit.md) uses these estimates, exact blocking, and a small rotor correction to prove the needed sector-energy comparison without constructing a separate global continuum operator. Together with Wilson positivity this [refutes the literal proposition](../output/counterexample.md). The stronger individual-convergence task described below is not required for that negative result.
+
 The result handles finite staggered CAR directly, including the lattice band boundary and positive fixed mass. It therefore fills a specific gap left by a calculation using only continuum affine currents. The full circle theory still has a dynamical holonomy, an electric rotor and a residual Gauss constraint; its N-ality sectors are not encoded by fixing the holonomy to the identity. Extending the estimates to the holonomy bundle and proving that the exact gauge-reduced lattice operator converges to that global form remain necessary. No claim about the required infinite-volume or small-mass limits follows from this auxiliary spectral theorem alone.
