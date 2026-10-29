@@ -29,6 +29,14 @@ Exact blocking sends bare link character $p=s_N+k$ to coarse Wilson character $k
 
 Neither result proves strict positivity of a bulk tension. All constants may depend on $L$ and on the fixed positive mass.
 
+The subsequent [extensive stability bound](work/extensive-stability.md) improves the circumference dependence at fixed positive mass. In a common local scalar convention it gives $H^{\mathrm{loc}}\geq K^\nabla+F_m/2-C_{N,m,g}L$, with an $O(L)$ trial upper bound in every sector. Ground states therefore have bounded massive excitation energy density, and
+
+$$
+0\leq D_{N,k}(L;m,g)\leq C'_{N,m,g}L,\qquad L\geq m^{-1}.
+$$
+
+This bounds the possible bulk-density limits without proving that they converge. Its weighted-CAR proof uses massive quasiparticle energy directly and retains the finite periodic holonomy potential. It does not insert the ultraviolet-divergent physical massless energy into a massive-state estimate.
+
 ## Thermodynamic advance and obstruction
 
 At every fixed spacing $a>0$, the [open-interval and reflected-gluing argument](work/thermodynamic-limit.md) proves existence of
@@ -77,6 +85,8 @@ A strictly positive lower bound on the numerator would certify nonzero vacuum ov
 
 The same note derives a grade-uniform positive invariant-mass bound in the conformally embedded affine-current model, including every primary module. For a singlet of grade $n\geq1$ and total weight $K=h_\lambda+n$, Sugawara and $J_r\psi=0$ for $r>n$ give $K\sum_{r>0}r^{-2}\|J_r\psi\|^2\geq k+h^\vee$. Finite spectator color spaces admit a related bound after excluding primary states. This controls a propagating current spectrum; unrestricted holonomy charge, light-front equivalence to the specified regulator, and vacuum mass overlap remain separate obligations.
 
+The [zero-mode follow-up](work/zero-mode-gap.md) proves the exact regulator bound $H_E\geq g^2L\mathcal Q_0^2/(8\pi^2)$. It controls total vector color, not either chiral color separately. An explicit affine-current state shows why the equal-time pair terms prevent converting that estimate into the one-chiral invariant-mass gap. This rules out a specific shortcut without weakening the fixed-circle construction.
+
 ## Requirement status
 
 | Requirement of the revised proposition | Evidence and status |
@@ -84,7 +94,7 @@ The same note derives a grade-uniform positive invariant-mass bound in the confo
 | Full untruncated finite Hamiltonian and revised sector | Retained in every argument; exact coarse label is $k$ |
 | All $g>0$ with one coefficient and interval per rank | Exact scaling $H(m,g,L)=gH(m/g,1,gL)$ reduces this to $g=1$ |
 | Fixed-circle continuum difference for every $L>0$ | New all-rank convergence derivation at every fixed $m>0$; awaits review with its imported finite-CAR dependencies |
-| Infinite-circumference limit after the continuum limit | Open; fixed-spacing theorem has a divergent surface constant |
+| Infinite-circumference limit after the continuum limit | Open; $D/L$ is bounded, but the complete physical seam estimate is missing |
 | Reference sector minimizes bulk energy | Nonnegativity follows whenever the bulk limits exist; uniqueness and strictness remain open |
 | Nonzero finite coefficient of $gm$ | Open; actual mass-channel overlap and response control are missing |
 | All-rank sine profile | Derived in the proposed infrared category; application to the regulator remains conditional |
@@ -93,9 +103,13 @@ The same note derives a grade-uniform positive invariant-mass bound in the confo
 
 ## Next direction
 
-The leading constructive target is a cutoff-independent bound on the sector-dependent cost of joining long intervals. The [smooth-gluing calculation](work/smooth-gluing.md) now supplies three primitives: an exact parity-based kinetic bound $O(\ell^{-1})$, an anchored Wilson-line dressing preserving Gauss law and N-ality, and free-vacuum cancellation leaving electric cost $O(g^2\ell)$. For interacting input states it isolates an exact connected-current remainder. A complete edge reconnection map and a uniform bound on that remainder and its anchor-electric correlations are still required. This route should be pursued before repeating finite-spacing existence arguments.
+The leading constructive target is a cutoff-independent bound on the sector-dependent cost of joining long intervals. The [smooth-gluing calculation](work/smooth-gluing.md) supplies an exact parity-based kinetic bound $O(\ell^{-1})$, an anchored Wilson-line dressing preserving Gauss law and N-ality, and free-vacuum cancellation leaving electric cost $O(g^2\ell)$. The new [local-current estimate](work/local-current.md), using the massive weighted-CAR lemma, bounds the connected-current remainder by $C_{N,m,\ell}(1+e_m+\sqrt{e_m})$ for the supplied translation-invariant CAR states. A quasifree state with the same covariance removes the need for a pointwise four-point bound.
 
-Two supporting estimates are being investigated: an extensive stability bound in a positive-mass physical subtraction scheme, and a local smeared-current estimate using bounded energy density. The fixed-circle subtraction may contain an $L\log L$ scalar; it must not be mistaken for an extensive convention when assessing the thermodynamic lower bound. The scalar cancels from sector differences, but matters in the auxiliary stability estimates.
+What remains is the physical edge reconnection, the correct covariant identification of its buffer state, and the anchor-electric response. A possible next refinement is to complete the electric square using a buffer-averaged field instead of a point anchor; its gauge transformation, boundary representation and cross term must be worked out before assigning it any energy bound. This is a proposed next step, not a completed gluing argument.
+
+The extensive stability estimate uses a positive-mass physical subtraction scheme. The earlier fixed-circle subtraction may contain an $L\log L$ scalar; it cannot be mistaken for an extensive convention. The scalar cancels from sector differences, but matters in auxiliary lower bounds.
+
+A distinct [determinant-seam route](work/determinant-seam.md) proves $\|1_A\mathscr D_a^{-1}1_B\|\leq(2/m)e^{-m d(A,B)/2}$ uniformly in spatial cutoff, volume, temperature and gauge history. It also removes the sharp-cut $1/a$ prefactor from a distant-background response estimate. The missing steps are trace/Schatten control, cancellation of the local boundary scalar, gauge integration, and center-resolved gluing. A concrete Fourier-projection example shows why accurate bounds on positive twisted amplitudes alone cannot be converted into sector energy bounds.
 
 In parallel, the dynamical target is a nonzero long-distance projection of the specified staggered mass source, together with a volume-uniform renormalized susceptibility bound. The finite-time spectral test and the identity-interface formulation of the proposed infrared flow give concrete versions of those targets. An additional evaluation of the already-known category minima would not settle them.
 
