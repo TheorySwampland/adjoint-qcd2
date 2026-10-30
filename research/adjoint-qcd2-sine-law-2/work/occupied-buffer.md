@@ -2,6 +2,8 @@
 
 Date: 2026-10-29. Status: an exact gauge-equivariant CAR isometry and a free-energy bound for translation-invariant input states. This extends the fresh-vacuum representation preparation in [screening-buffer.md](screening-buffer.md) to arbitrary occupied Fock states. The isometry is exactly local in a quasiparticle coordinate and only quasilocal in the physical Majorana field. Its dependence on a dynamical gauge connection, the resulting electric derivative, and the existence of a genuine source distribution with finite Casimir remain separate obligations.
 
+The stronger [local encoding-energy estimate](local-encoding-energy.md) now bounds the free cost for arbitrary source-correlated states using unconditional regional energy. It also controls that regional energy in the smooth CAR-sewn target. The conditional-translation hypothesis used for the simpler estimate below is therefore no longer needed for that application; the electric estimate remains separate.
+
 ## Result
 
 Fix a physical buffer $I=(0,\ell)$ in a circle of length $L\geq2\ell$, and $m>0$. Let $F_{m,L}=d\Gamma(\sqrt{-\partial_x^2+m^2})$ be the massive excitation energy in the scalar quasiparticle coordinate described below. Let
@@ -264,7 +266,7 @@ This statement concerns gauge covariance, not the electric energy. Both the pola
 
 Outside $I$, the scalar quasiparticle CAR algebra is fixed exactly. The physical Majorana algebra is not: $T_A$ contains a positive-energy projection. At fixed positive $m$, its off-diagonal kernel has exponential decay on the scale $m^{-1}$, obtained from the $K_0$ kernel and its derivative in $P_{+,A}$. Thus physical smearings separated from the buffer have exponentially small CAR errors, with the interval projection controlling the error uniformly in $J$. This quasilocality is weaker than an exactly local physical operation and must be included in any sewing estimate.
 
-The translation estimate above was proved in the untwisted free color frame. Bounded fixed holonomy shifts can be treated by the corresponding covariant plane waves and absolute image-kernel bounds. A dynamical holonomy state, together with a source decomposition extracted from it, still has to satisfy the appropriate conditional translation hypothesis before (2) is applied.
+The translation estimate above was proved in the untwisted free color frame. Bounded fixed holonomy shifts can be treated by the corresponding covariant plane waves and absolute image-kernel bounds. For a dynamical holonomy state with a collar-dependent source decomposition, use [local-encoding-energy.md](local-encoding-energy.md), rather than presuming that its conditional source blocks are translation invariant.
 
 ## Remaining use in the gauge problem
 

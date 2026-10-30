@@ -1,6 +1,6 @@
 # Research status
 
-Updated: 2026-10-29. The [revised proposition](input/66-adjoint-qcd2-sine-law.md) remains **unresolved**. The reference-sector correction removes the previous counterexample. This unit has obtained new analytic arguments for fixed-circle continuum convergence and nonnegative sector ordering at every fixed rank, together with a fixed-spacing thermodynamic theorem. The new derivations await independent review; they are not being substituted for the still-missing continuum-first thermodynamic and mass-response arguments.
+Updated: 2026-10-29. The [revised proposition](input/66-adjoint-qcd2-sine-law.md) remains **unresolved**. The reference-sector correction removes the previous counterexample. This unit now has a new analytic derivation of both ordered spectral limits and nonnegative tension at every fixed rank and every fixed positive mass. The derivation awaits independent review with its imported finite-CAR estimates. Strict positivity, a nonzero bulk first mass response, and the regulator's all-rank sine profile remain open.
 
 ## Main advance
 
@@ -35,9 +35,27 @@ $$
 0\leq D_{N,k}(L;m,g)\leq C'_{N,m,g}L,\qquad L\geq m^{-1}.
 $$
 
-This bounds the possible bulk-density limits without proving that they converge. Its weighted-CAR proof uses massive quasiparticle energy directly and retains the finite periodic holonomy potential. It does not insert the ultraviolet-divergent physical massless energy into a massive-state estimate.
+This supplies the density bounds used in the new thermodynamic argument below. Its weighted-CAR proof uses massive quasiparticle energy directly and retains the finite periodic holonomy potential. It does not insert the ultraviolet-divergent physical massless energy into a massive-state estimate.
 
-## Thermodynamic advance and obstruction
+## Thermodynamic advance
+
+The [continuum-first thermodynamic synthesis](work/continuum-thermodynamic.md) now derives, for every fixed $N\geq2$ and $m,g>0$,
+
+$$
+T_{N,k}(m,g)=\lim_{L\to\infty}\frac{D_{N,k}(L;m,g)}L\in[0,\infty).
+$$
+
+The length runs through positive real values. The key new estimate, in a common physical local scalar convention, is
+
+$$
+E_k(L_1+L_2-2\ell)\leq E_k(L_1)+E_k(L_2)+C_{N,m,g,\ell}
+$$
+
+for sufficiently large $L_1,L_2$. The [charged sewing theorem](work/charged-sewing.md) preserves both long electric cores, retains the short environment until its renormalized lower bound is used, and bounds the genuine source Casimirs, unconditional regional energies, and covariant mean-electric squares. The [local source channel](work/local-absorption-channel.md) dephases the full source isotypic labels, traces only singlet multiplicity, and transfers the two source representations into existing target collars. It introduces no independent physical workspace circle.
+
+The [physical shift](work/physical-shift.md), [occupied-state free-energy bound](work/physical-occupied.md), and [electric absorption estimate](work/absorption-electric.md) control that same physical-local channel on source-correlated inputs. The electric estimate includes pairing leakage, the mean-field defect, the common scalar subtraction, and exact exterior preservation. A length shift turns the joining inequality into ordinary eventual subadditivity. Extensive lower and upper bounds then give every sector energy density and hence its difference from sector zero. All operations occur after fixed-circle continuum convergence; no order of limits is interchanged.
+
+The constants need not stay bounded as $m\downarrow0$. This theorem does not supply a mass slope or strict positivity.
 
 At every fixed spacing $a>0$, the [open-interval and reflected-gluing argument](work/thermodynamic-limit.md) proves existence of
 
@@ -54,7 +72,7 @@ $$
 \qquad B_a=\frac{N^2-1}{4}|a^{-1}-m|.
 $$
 
-This takes volume to infinity before removing the spacing. The surface constant diverges as $a^{-1}$, so this theorem does **not** establish the required order. The note isolates a sufficient next target: a bounded sector-relative gluing defect after the fixed-circle continuum limit, or an equivalent comparison with the external-source static potential having sublinear endpoint cost.
+This earlier theorem takes volume to infinity before removing the spacing. Its surface constant diverges as $a^{-1}$, so it remains distinct from the continuum-first result. No equality between the two orders has been inferred.
 
 It also identifies a scale mismatch in a tempting mass-response argument. A norm-based finite-volume perturbation remainder $O(m^2L^2)$ needs $mL\to0$, whereas an $O(1)$ surface error divided by $mL$ needs $mL\to\infty$. An extensive renormalized response bound or a seam response vanishing with $m$ is needed to avoid this conflict.
 
@@ -96,8 +114,8 @@ The [zero-mode follow-up](work/zero-mode-gap.md) proves the exact regulator boun
 | Full untruncated finite Hamiltonian and revised sector | Retained in every argument; exact coarse label is $k$ |
 | All $g>0$ with one coefficient and interval per rank | Exact scaling $H(m,g,L)=gH(m/g,1,gL)$ reduces this to $g=1$ |
 | Fixed-circle continuum difference for every $L>0$ | New all-rank convergence derivation at every fixed $m>0$; awaits review with its imported finite-CAR dependencies |
-| Infinite-circumference limit after the continuum limit | Open; two-anchor sewing now preserves the cores and controls source Casimirs, but its final buffer energy bound is missing |
-| Reference sector minimizes bulk energy | Nonnegativity follows whenever the bulk limits exist; uniqueness and strictness remain open |
+| Infinite-circumference limit after the continuum limit | New derivation from physical-local source absorption and shifted subadditivity, at every fixed positive mass; awaits review |
+| Reference sector minimizes bulk energy | Nonnegative tension follows from the ordered limits and all-rank comparison; uniqueness and strictness remain open |
 | Nonzero finite coefficient of $gm$ | Open; actual mass-channel overlap and response control are missing |
 | All-rank sine profile | Derived in the proposed infrared category; application to the regulator remains conditional |
 | Strict positivity on a common small-mass interval | Would follow from the finitely many positive sine slopes and exact scaling; not yet established |
@@ -105,26 +123,18 @@ The [zero-mode follow-up](work/zero-mode-gap.md) proves the exact regulator boun
 
 ## Next direction
 
-The leading constructive target is a cutoff-independent bound on the sector-dependent cost of joining long intervals. The [smooth-gluing calculation](work/smooth-gluing.md) supplies an exact parity-based kinetic bound $O(\ell^{-1})$, an anchored Wilson-line dressing preserving Gauss law and N-ality, and free-vacuum cancellation leaving electric cost $O(g^2\ell)$. The new [local-current estimate](work/local-current.md), using the massive weighted-CAR lemma, bounds the connected-current remainder by $C_{N,m,\ell}(1+e_m+\sqrt{e_m})$ for the supplied translation-invariant CAR states. A quasifree state with the same covariance removes the need for a pointwise four-point bound.
+The leading task is now the small-mass response after the bulk limit: a nonzero long-distance projection of the specified staggered mass source, its all-rank matrix structure, and a volume-uniform renormalized remainder. The finite-time spectral test and the identity-interface formulation of the proposed infrared flow give concrete versions of those targets. An additional evaluation of the already-known category minima would not settle them.
 
-The [averaged-electric calculation](work/averaged-electric.md) now completes the electric square exactly and controls the mean-field response for a right-anchored smooth exchange. The [mixed-current estimate](work/mixed-buffer-current.md) permits unequal source circles. These close the auxiliary mean-electric estimate under their stated source-state hypotheses.
+The thermodynamic construction's useful intermediate results remain available. The [smooth kinetic calculation](work/smooth-gluing.md), [averaged electric identity](work/averaged-electric.md), and [unequal-circle mixed-current bound](work/mixed-buffer-current.md) supply its local primitives. The [local encoding-energy theorem](work/local-encoding-energy.md) removes the conditional-translation restriction from source-correlated quasiparticle encoding and bounds the actual sewn state's regional energy. The [full local-current form bound](work/local-current-form.md) retains all Wick terms and controls arbitrary occupied outputs.
 
-The old crossed-projection shortcut is excluded by [edge-reconnection.md](work/edge-reconnection.md): matching N-ality alone does not control its Gram operator, and an averaged electric field is not a genuine group generator. The new preferred [two-anchor sewing](work/two-anchor-sewing.md) avoids that projection. It adds a normalized auxiliary bridge, uses an exact Haar coordinate change, and retains a color environment until its representation is transferred. The construction preserves both long electric cores and the revised sector. Exact Gauss identities express both genuine environment charges as collar electric averages plus mixed currents, yielding a uniform bound on $\langle C_2(R_A)+C_2(R_B)\rangle$. These are actual compact-group source representations.
+The older [fresh screening construction](work/screening-buffer.md), [occupied quasiparticle encoding](work/occupied-buffer.md), and [prepared electric screening estimate](work/screening-electric.md) remain valid under their stated scopes. The final joining proof uses the physical-local channel, which fixes the exterior physical field algebra exactly and avoids the quasiparticle construction's electric tail comparison. The [environment-absorption analysis](work/environment-absorption.md) explains why a direct independent buffer insertion or promotion of the relative gauge coordinate would fail: it changes the graph or leaves an additional anchor logarithm.
 
-The [smooth CAR sewing](work/car-sewing.md) supplies an explicit fermion channel into the joined circle and a short periodic environment. Its collar coefficients preserve the short-distance singularity and give a finite kinetic cost. A raw concatenation, even followed by a continuous color rotation, would fail this ultraviolet test. The [one-anchor Haar construction](work/holonomy-sewing.md) remains a useful intermediate, but it can change a long core's electric energy extensively; the two-anchor version is needed.
+The [crossed-projection obstruction](work/edge-reconnection.md), [one-anchor limitation](work/holonomy-sewing.md), and [smooth CAR construction](work/car-sewing.md) record why the two-anchor, norm-preserving construction is needed. Matching N-ality alone does not control a projection's norm; an averaged electric field is not a genuine group generator; raw concatenation does not preserve the ultraviolet fermion correlations.
 
-For source absorption, the [fresh-buffer construction](work/screening-buffer.md) encodes every center-neutral $R$ with free energy at most $C_{N,m,\ell}[1+C_2(R)]$. The [occupied-buffer isometry](work/occupied-buffer.md) removes the empty-mode requirement at the CAR level using even orbital shifts and explicit occupation markers. Its proved free-energy bound has a translation hypothesis that is not automatic after extracting the collar-dependent source representation. Neither free-energy theorem alone controls the electric derivative or the ultraviolet interface of the actual output state.
-
-The [electric screening estimate](work/screening-electric.md) now proves Casimir-linear electric cost for the prepared multiplet and a full fixed-circle static-source trial. Its direct finite-particle proof retains all pair-creation vacuum leakage. This does not yet implement absorption into the occupied sewn state: a sharp independent buffer reset produces an extra anchor logarithm. The [local Pauli bound](work/local-pauli.md) controls the scalar quasiparticle contribution, while physical pairing and gauge-connection terms still require the output-state estimate stated explicitly in equation (18) of the electric screening note.
-
-The leading remaining task is now the complete collar-and-screening energy estimate for the two-anchor output. It is enough to prove an upper joining inequality with a fixed added buffer length: $E_k(L_1+L_2+b)\leq E_k(L_1)+E_k(L_2)+C$. A shift of the length variable makes this ordinary subadditivity; exact addition of circumferences and a two-sided seam bound are unnecessary. Further normalization or category-minimum calculations would not replace this energy-domain step.
-
-The extensive stability estimate uses a positive-mass physical subtraction scheme. The earlier fixed-circle subtraction may contain an $L\log L$ scalar; it cannot be mistaken for an extensive convention. The scalar cancels from sector differences, but matters in auxiliary lower bounds.
+The physical local scalar convention is retained in every auxiliary lower bound and sewing comparison. A different fixed-circle subtraction may contain an $L\log L$ term and cannot be mistaken for an extensive convention, even though it cancels from each sector difference.
 
 A distinct [determinant-seam route](work/determinant-seam.md) proves $\|1_A\mathscr D_a^{-1}1_B\|\leq(2/m)e^{-m d(A,B)/2}$ uniformly in spatial cutoff, volume, temperature and gauge history. The [boundary-trace follow-up](work/boundary-trace.md) upgrades this to an $O(\beta)$ transmission trace bound for arbitrary static Cartan backgrounds and gives a separated trace estimate for bounded-background families. Noncommuting time-dependent histories, rough gauge integration, local boundary normalization and center-resolved gluing remain open. A smooth SU(2) zero-mode family rules out a gauge-independent global Schatten shortcut, while the earlier Fourier-projection example explains why accurate twisted amplitudes alone do not control sector energies.
 
 The [spatial-reflection route](work/reflection-thermodynamic.md) gives another precise target: a fixed-sector partition Schwarz inequality would imply concavity of the locally subtracted energy in $L$, and the extensive bound would then prove the thermodynamic limit. The fixed-N-ality gauge kernel is positive, but the required generic spatial reflection positivity fails even after Gauss projection: an exact SU(2), $M=4$, revised-$k=1$ calculation gives a negative reflected norm for sufficiently large $g$ at fixed spacing. This excludes a proof by imposing that property at every finite regulator; it does not refute the sine-law conjecture or continuum concavity. A direct continuum argument or a sectorwise periodic/antiperiodic comparison remains possible. Ordinary Euclidean rotation produces a supertrace and does not settle it.
-
-In parallel, the dynamical target is a nonzero long-distance projection of the specified staggered mass source, together with a volume-uniform renormalized susceptibility bound. The finite-time spectral test and the identity-interface formulation of the proposed infrared flow give concrete versions of those targets. An additional evaluation of the already-known category minima would not settle them.
 
 The original input and the old unit are unchanged. No lattice diagonalization, DMRG, or numerical tension fit has been performed. The full research goal remains active.
