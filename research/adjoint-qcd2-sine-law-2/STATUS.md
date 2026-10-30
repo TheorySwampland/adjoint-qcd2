@@ -109,6 +109,8 @@ $$
 
 These are fixed-circle slopes. Neither $t_j(L,g)/L>c>0$ nor equality between the limit of these slopes and the bulk-first slope has been established. The weights are dynamical; their sine ratios do not follow from the current multiplicity alone.
 
+The [spin-structure comparison](work/spin-structure.md) proves that periodic and antiperiodic spatial fermions have the same bulk sector energies, tensions, and coefficients $\alpha_{N,k}$ at the same revised label. Its explicit two-circle CAR sewing assigns the complementary spin $\eta_{\mathrm e}=\eta_1\eta_2\eta_{\mathrm t}$ and gives two-sided comparisons with a fixed length shift. Constants may depend on positive $m$; equality at every such mass suffices to transfer the bulk slope. Finite-circle spectra need not coincide.
+
 ## Infrared reduction
 
 The old unit's all-rank subset spectrum remains a conditional input:
@@ -165,6 +167,8 @@ The [zero-mode follow-up](work/zero-mode-gap.md) proves the exact regulator boun
 ## Next direction
 
 The leading task is now nonvanishing and identification of the established bulk mass coefficient. A nonzero long-distance projection of the specified mass source and control of the limiting vacuum representation remain useful targets. The new semiconcavity argument supplies existence of the first response without requiring an extensive quadratic remainder. The finite-time spectral test and the identity-interface formulation of the proposed infrared flow remain possible ways to establish its nonzero value and sine shape. An additional evaluation of the already-known category minima would not settle them.
+
+The [mass tangent formula](work/mass-tangent.md) identifies the exact remaining state class: the bulk derivative minimizes the renormalized response density over sector states with arbitrarily small excess **energy density**, taking volume large before that density tends to zero. The exact finite-circle ground matrix covers a smaller class. A nonvanishing inequality or a defect-matching argument must control this larger variational class, or justify reducing it to the predicted vacuum algebra.
 
 The [mass witness](work/mass-witness.md) supplies cutoff-uniform filtered observables and quantitative trial-to-ground projection criteria. The earlier [current-gluing family](work/current-gluing-response.md) has a nonzero mass overlap and an explicit SU(2) coherence penalty, but its extensive variational energy error does not meet the required total-energy accuracy. A modular-cone criterion would give strict infinite-volume overlap if the physical chiral algebras had the needed standard-form identification; geometric Reeh–Schlieder alone does not supply it for these gauge-charged chiral fields.
 
