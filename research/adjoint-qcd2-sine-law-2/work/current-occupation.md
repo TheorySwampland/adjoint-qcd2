@@ -1,6 +1,6 @@
 # A positive chiral occupation density from the electric budget
 
-Date: 2026-10-29. Status: an elementary current-algebra inequality, applied to the retained positive low-frequency electric form of the established massless stability bound. Every normalized scalar positive current amplitude with bounded physical energy density has a strictly positive chiral free-energy density at sufficiently large circumference. The constants are not optimized. This controls current occupation and the norm of the covariant supercurrent; it is not a lower bound for the fermionic mass Gram form or a proof of a tension coefficient.
+Date: 2026-10-30. Status: elementary current-algebra inequalities applied to the retained positive low-frequency electric form of the established massless stability bound. Every normalized scalar positive current amplitude with bounded physical energy density has a strictly positive chiral free-energy density at sufficiently large circumference. For grade-diagonal amplitudes the same budget also forces a nonzero current Gram pairing on a fixed physical packet. The constants are not optimized. These estimates control current occupation, current coherence and the norm of the covariant supercurrent; they are not lower bounds for the primary-fermion mass Gram form or a proof of a tension coefficient.
 
 ## The retained budget
 
@@ -166,6 +166,68 @@ c(gL)^2\leq
 $$
 
 for sufficiently large $gL$ in this class. These are first-moment bounds for the insertion norm. They neither bound the spectrum of $Q_z^2$ away from zero on the whole state support nor establish energy-domain membership of $Q_zX$.
+
+## A local current Gram is also forced
+
+For a positive amplitude define the nonnegative current Gram coefficient
+
+$$
+b_n=\int J(h)\,dh\sum_a
+\operatorname{Tr}(XJ_n^aXJ_{-n}^a).
+$$
+
+The exact norm expansion is
+
+$$
+q_n=2a_n+c_0n-2b_n.
+\tag{13}
+$$
+
+Call a mode good if $q_n\leq c_0n/2$. Equation (13) then gives $b_n\geq c_0n/4$. The bad modes have bounded harmonic weight:
+
+$$
+\sum_{\substack{2\leq n\leq K_L\\n\text{ bad}}}\frac1n
+\leq\frac{2C_{\mathrm{soft}}}{c_0}.
+$$
+
+Put $\eta=\exp[-2-4C_{\mathrm{soft}}/c_0]$ and $R_L=\lceil\eta K_L\rceil$. For sufficiently large $K_L$, $2\leq R_L\leq2\eta K_L$. The harmonic weight of $[R_L,K_L]$ is at least $\log(1/(2\eta))$. Subtracting the displayed bad-mode bound leaves good-mode weight greater than one. Consequently
+
+$$
+\boxed{\quad
+\sum_{n=R_L}^{K_L}b_n
+\geq\frac{c_0}{4}\sum_{\substack{R_L\leq n\leq K_L\\n\text{ good}}}n
+\geq\frac{c_0\eta^2}{4}K_L^2.
+\quad}
+\tag{14}
+$$
+
+This concerns a fixed physical momentum interval: both endpoints scale with $L$, and $R_L/K_L$ is bounded below by a positive constant. It is not only a zero-mode pairing.
+
+Now assume $[L_0,X(h)]=0$, as is permitted for the neutral minimizing class by the canonical RMS reduction in [gram-rigidity.md](gram-rigidity.md). Choose a nonnegative smooth packet $f(x)=\varphi(x/\ell)$ supported in a contractible interval, with $\ell=\varepsilon_N/g$ small enough that its Fourier transform has modulus bounded below on the entire retained band. In an anchored gauge frame let
+
+$$
+J^a(f)=\sum_n f_{-n}J_n^a,
+\qquad f_n=\frac1L\int f(x)e^{-2\pi inx/L}\,dx.
+$$
+
+The corresponding covariant root coefficients include a bounded holonomy shift; the same lower bound $|f_n(h)|\geq c\ell/L$ holds uniformly for $R_L\leq n\leq K_L$. Grade diagonalness eliminates unequal Fourier indices from the trace pairing. Therefore
+
+$$
+\begin{split}
+\int J(h)\,dh\sum_a
+\operatorname{Tr}\bigl(XJ^a(f)XJ^a(f)^\dagger\bigr)
+&\geq\frac{c^2\ell^2}{L^2}
+\sum_{n=R_L}^{K_L}b_n\\
+&\geq c_N'>0.
+\end{split}
+\tag{15}
+$$
+
+The constant is uniform in large circumference and in the stated tangent energy class. Smooth current smearings are well defined as current forms; their required second moment follows from the same grade bound and the rapidly decaying Fourier coefficients. Equation (15) is a pairing of the actual currents, with their gauge transport, rather than a replacement by compressed finite-mode Kraus operators.
+
+A zero-mean packet can be used when applying the actual jump extraction of [current-control.md](current-control.md). Replace the narrow positive bump by its dimensionless derivative. Its Fourier transform gains a factor $p\ell$; on the annulus $R_L\leq n\leq K_L$ this factor is bounded below by a positive rank-dependent constant. The lower bound (15) survives with a smaller constant, while the covariant zero-mode component is absent.
+
+The currents are bilinear in fermions. Thus (15) gives a quartic left-right coherence constraint. It does not turn into a positive primary-fermion pairing by taking a square root or multiplying compressed identities. Establishing that further implication would require information beyond the current algebra and soft electric budget used here.
 
 ## Boundary of the conclusion
 
