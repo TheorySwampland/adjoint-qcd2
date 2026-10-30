@@ -1,6 +1,6 @@
 # Local conditional control of the mass Gram form
 
-Date: 2026-10-29. Status: conditional local theorems and an exact obstruction to a finite-energy compactness shortcut. A uniform conditional-density or modular-energy bound gives a positive physical-width Gram bound. A local completely positive refresh lemma shows how such control can arise without paying the exterior ground energy. The existing current estimates do not yet supply its refresh constant or conditional boundary bound. No positive bulk mass coefficient is established.
+Date: 2026-10-29. Status: conditional local theorems and an exact obstruction to a finite-energy compactness shortcut. A uniform conditional-density or modular-energy bound gives a positive physical-width Gram bound. A local completely positive refresh lemma retains the exterior evolution; its direct Gram version needs only a uniform Hilbert–Schmidt return norm, not a conditional operator-order bound. The existing current estimates do not yet supply the full refresh and return-norm hypotheses. No positive bulk mass coefficient is established.
 
 ## The local quantity
 
@@ -119,7 +119,7 @@ $$
 \tag{8}
 $$
 
-For local Kraus operators this follows from $\sum_\nu A_\nu^\dagger A_\nu\leq C_1I_B$. A nontrivial joint example is $A_\nu=B_\nu\otimes U_\nu$, where $U_\nu YU_\nu^\dagger=Y$; then $C_1=\sum_\nu\|B_\nu\|^2$ suffices. Equation (8), rather than an unrestricted norm bound on joint Kraus operators, is the required conditional control.
+For local Kraus operators this follows from $\sum_\nu A_\nu^\dagger A_\nu\leq C_1I_B$. A nontrivial joint example is $A_\nu=B_\nu\otimes U_\nu$, where $U_\nu YU_\nu^\dagger=Y$; then $C_1=\sum_\nu\|B_\nu\|^2$ suffices. Equation (8) is the conditional input to the operator Harnack inequality below. The subsequent direct Gram argument removes this order assumption.
 
 Put $K=\mathcal K_{\mathrm{out}}+\{h_B,\cdot\}$ and let $E$ be the ground energy of $H$. A positive product ground vector of $K$ has refresh expectation $1/d$ and nonnegative $\Phi$ expectation. The variational principle gives $E\leq\inf\operatorname{spec}K-\kappa/d$. Thus $(K-E)^{-1}$ exists and is cone preserving. The ground equation yields
 
@@ -161,6 +161,74 @@ G_X(A\otimes I)\geq\frac{c^2}{d^3}\operatorname{Tr}(AA^\dagger).
 $$
 
 In particular a local unitary has Gram form at least $c^2/d^2$. If $d$ is fixed by a physical cell of size $g^{-1}$ and $\kappa,C_h,C_1$ are comparable to $g$, this is a strictly positive constant independent of $L$.
+
+## A return norm suffices without conditional order
+
+Retain (7) and the bounded completely positive map $\Phi$, but drop (8). Suppose instead that its operator norm on the Hilbert–Schmidt space obeys
+
+$$
+\|\Phi\|_{2\to2}\leq C,
+\tag{11a}
+$$
+
+with $C$ independent of the exterior size. The resolvent comparison (9) did not use (8). Define
+
+$$
+\mathcal A=\mathcal K_{\mathrm{out}}+2C_h-E,
+\qquad Z=\mathcal A^{-1}Y\geq0.
+$$
+
+Since $\Phi$ and $\mathcal R_B$ are bounded, $D(H)=D(K)$. The finite-factor partial trace is bounded on Hilbert–Schmidt operators, has norm $\sqrt d$, and intertwines $\mathcal K_{\mathrm{out}}$. Thus the ground vector gives $Y\in D(\mathcal A)$, and the partially traced equation is an identity in that Hilbert space:
+
+$$
+\mathcal AY
+=\kappa Y+\operatorname{Tr}_B\Phi(X)
+-2T+2C_hY,
+\qquad T=\operatorname{Tr}_B(h_BX).
+\tag{11b}
+$$
+
+The Hermitian operator $T$ satisfies $-C_hY\leq T\leq C_hY$. On the support of $Y$ this means $T=Y^{1/2}D Y^{1/2}$ with $\|D\|\leq C_h$; Schatten Hölder therefore gives $\|T\|_2\leq C_h\|Y\|_2$. Also, positive-operator pinching gives $\|X\|_2\leq\sqrt d\|Y\|_2$, and hence
+
+$$
+\|\operatorname{Tr}_B\Phi(X)\|_2
+\leq\sqrt d\,C\|X\|_2
+\leq dC\|Y\|_2.
+$$
+
+It follows that
+
+$$
+\|\mathcal AY\|_2\leq C_*\|Y\|_2,
+\qquad C_*=\kappa+4C_h+dC.
+\tag{11c}
+$$
+
+The spectral inequality $\mathcal A\geq\kappa/d$ was already obtained in the proof of (9). Cauchy–Schwarz now gives the lower bound in the useful direction:
+
+$$
+\|Y\|_2^2
+=\langle\mathcal A^{-1}Y,\mathcal AY\rangle
+\leq\|Z\|_2\|\mathcal AY\|_2,
+\qquad
+\|Z\|_2\geq\frac{\|Y\|_2}{C_*}.
+\tag{11d}
+$$
+
+Equation (9) says $X\geq(\kappa/d)I_d\otimes Z$. Expanding this positive difference in the Gram form and using $\|Y\|_2^2\geq1/d$ proves
+
+$$
+\boxed{\quad
+G_X(A\otimes I)
+\geq\frac{\kappa^2}{d^3(\kappa+4C_h+dC)^2}
+\operatorname{Tr}(AA^\dagger).
+\quad}
+\tag{11e}
+$$
+
+This is a direct Gram estimate. It does not assert the stronger operator comparison $X\geq c(I_d/d)\otimes Y$ without (8). The exterior vector $Z$ may differ substantially from $Y$; only its Hilbert–Schmidt norm was needed. If $\kappa,C_h,C=O(g)$ with a positive lower bound on $\kappa/g$, the right side is uniform at a fixed physical cell.
+
+The same calculation uses only $\|\Phi(X)\|_2\leq C_X\|X\|_2$, rather than the global norm (11a), once the ground equation, $X\in D(K)$, and the positive resolvent comparison have been established independently. This state-dependent extension is useful for an unbounded current return map, but these operator-domain and return-norm statements do not follow from a first energy-form bound.
 
 ## Why local marginal compactness does not suffice
 
@@ -206,6 +274,8 @@ One can therefore retain a fixed regular holonomy region carrying a fixed positi
 
 For SU(2), the single Clifford channel makes a finite family of the current intertwiners $Y(f)$ itself a CAR family, up to its fixed normalization. The finite-factor criteria above apply directly once their conditional hypotheses are established. At higher rank, the full chiral physical CAR field has several intertwiner coefficients; a factor comparison controls its summed Gram form. A lower bound in every individual Cartan-intertwiner direction requires the corresponding matrix comparison or an operator-algebra inclusion for those directions. It is not implied merely by positivity of the sum.
 
-The local ground-state criterion in [tangent-ground.md](tangent-ground.md) concerns gauge-invariant physical tests. A one-chiral CAR block is gauge covariant and may carry boundary color. Its conditional reset or local unitary is not automatically an allowed physical operation on that algebra. The source-absorption construction gives finite costs for such transfers, but not the positive refresh rate $\kappa$ in (7) or the conditional domination (8). Color averaging by itself generally mixes only representation blocks, whereas (7) requires a sufficiently primitive local refresh.
+The local ground-state criterion in [tangent-ground.md](tangent-ground.md) concerns gauge-invariant physical tests. A one-chiral CAR block is gauge covariant and may carry boundary color. Its conditional reset or local unitary is not automatically an allowed physical operation on that algebra. The source-absorption construction gives finite costs for such transfers, but not the full refresh in (7). The direct Gram improvement (11e) removes the need for conditional domination (8) when a return norm is available. It does not make the raw current return map bounded. Color averaging by itself generally mixes only representation blocks, whereas (7) requires a sufficiently primitive local refresh.
 
-The remaining task is consequently quantitative and local: establish a modular cost such as (6), or a gauge-compatible conditional refresh comparison such as (7)–(8), with constants on a fixed physical cell independent of the exterior circumference. Finite-circle faithfulness, radial compactness, local energy bounds and algebraic ground-state passivity do not yet establish it. Even a resulting finite-circle Gram density must still be connected to the minimizing tangent ground functionals before proving the required bulk coefficient.
+The actual extraction in [current-refresh.md](current-refresh.md) supplies smooth current jumps with rate $O(g)$, but their finite-mode compression leaves signed exterior terms such as $EZ+ZE$ and one-leg leakage. They cannot be included in a bounded CP return map merely by taking their absolute energy expectation. For a current Kraus operator, $\|JXJ^\dagger\|_2$ also involves higher reflected current moments than the already controlled first local energy. Thus (11e) materially weakens one hypothesis without resolving the actual split or its parity block.
+
+The remaining task is quantitative and local: establish a modular cost such as (6), or a gauge-compatible refresh split (7) with either (8) or the weaker return control (11a)/(11c), uniformly on a fixed physical cell. Finite-circle faithfulness, radial compactness, local energy bounds and algebraic ground-state passivity do not yet establish it. Even a resulting finite-circle Gram density must still be connected to the minimizing tangent ground functionals before proving the required bulk coefficient.

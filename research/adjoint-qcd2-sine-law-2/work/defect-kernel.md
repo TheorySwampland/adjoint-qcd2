@@ -268,3 +268,19 @@ There can be several phase points in one sector, but their mass values coincide.
 The new reduction is that positive finite fusion already supplies finite phase orbits and positive orbit weights. A globally finite vacuum algebra need not be assumed to formulate the mass Ward problem. These weights are probabilities, however; the kernel theorem supplies neither integer boundary multiplicities nor the canonical mass eigenline on each orbit.
 
 The remaining physical task is specific: realize normalized charged cups/segments on the inherited gauge domain, establish their endpoint and source-complement energy estimates, and identify their local closed-loop limits on the physical mass source. Once those maps obey (5), the kernel, finite-orbit and rank-dependent mass statements above follow. At present (2)–(5) and (12) remain construction targets for the actual induced defects, rather than established properties of the regulated theory.
+
+## A positive action with zero sector splitting
+
+There is a compact exact limitation on what the kernel theorem can establish. For the adjoint mass character, every $r_a$ is real and lies in $[-1,1]$: self-conjugacy makes the modular character real, and the Perron bound for the fusion matrix gives $|\lambda_a|\leq d_a$. On the finite set $X=\mathbb Z_N\times\{+1,-1\}$ define
+
+$$
+K_a\bigl((k,s),(k+q_a,s')\bigr)
+=\frac{1+ss'r_a}{2}.
+\tag{18}
+$$
+
+All other entries are zero. These are probability kernels with exact charge shift. Their composition multiplies the sign correlations, and the character identity $r_ar_b=\sum_cp_{ab}^{c}r_c$, together with charge additivity in fusion, proves (7) exactly.
+
+The nonzero function $f(k,s)=cs$, $c>0$, satisfies every mass Ward eigenvalue equation, with one common zero identity component. Nevertheless every sector minimum is $-c$, so all sector splittings vanish. For $N\geq3$, $|r_{\mathrm f}|<1$ makes the $2N$ points one defect orbit. At $N=2$ there are two oppositely oriented two-point orbits, in agreement with (17).
+
+This is a positive fusion-action model, not a realization of the gauge theory, its boundary category or its local dynamics. It shows that even a nonzero mass channel, finite defect orbits and a common identity shift do not establish strict tension or the sine profile by themselves. The actual low-rank local maps and the obstruction to a stronger finite-circle extension are developed in [charged-defect-map.md](charged-defect-map.md).
