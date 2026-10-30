@@ -264,4 +264,3 @@ At a regular nonzero holonomy, the coefficients acquire covariant momentum shift
 The color bound from bulk-gap.md controls a chiral Casimir by affine grade. It can absorb terms like (12) into an extensive stability bound after Young's inequality, but that procedure permits an $O(g^2L)$ scalar loss. It supplies no lower bound relative to the *interacting* ground energy. An identity such as (13) is useful only if the compensating chiral contribution is supplied with the required coefficient and with that ground-relative normalization.
 
 The remaining constructive target is therefore a ground-dependent curvature or Dirichlet estimate, for example the KMS Poincaré inequality in bulk-gap.md. The exact factorization (3), affine obstruction (8), and compensation identity (13) specify which terms such an estimate must retain. They do not establish a uniform physical mass gap.
-
