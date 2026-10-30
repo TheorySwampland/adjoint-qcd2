@@ -1,6 +1,6 @@
 # A local cubic trial in the odd current-center sector
 
-Date: 2026-10-29. Status: an explicit bounded construction gives an $O(g)$ upper bound for the lowest current-center-odd excitation at SU(2), uniformly at sufficiently large circumference. A diagonal sequence of these trials has vanishing excess energy density and reverses the scalar current mass density of the underlying neutral ground sequence. The proof uses the physical local seed algebra, its energy smoothing, and the fixed-block compactness estimate; it does not assume a gap or a thermal ground. The physical local operator itself preserves flux. Its current-factor component changes current center because the separated Clifford factor carries the compensating center character.
+Date: 2026-10-29. Status: an explicit bounded construction gives an $O(g)$ upper bound for the lowest current-center-odd excitation at SU(2), uniformly at sufficiently large circumference. A diagonal sequence of these trials has vanishing excess energy density and reverses the scalar current mass density. A square-root commutator estimate extends this construction from exact ground vectors to arbitrary scalar positive tangent sequences, without a second energy moment. The proof uses the physical local seed algebra, its energy smoothing, and fixed-block compactness; it does not assume a gap or a thermal ground. The physical local operator itself preserves flux. Its current-factor component changes current center because the separated Clifford factor carries the compensating center character.
 
 ## A unitary odd local seed
 
@@ -207,6 +207,88 @@ Choose the filter scale sufficiently slowly along a cofinal sequence, $\tau_L\do
 Translation and parity averaging, if needed for the chosen tangent convention, preserves the flux, energy and integrated mass expectations. Thus it puts this sequence in the stated tangent class without altering these conclusions.
 
 This does not identify the neutral finite-circle ground sequence with the minimizing bulk tangent, and it supplies no positive lower bound for its mass density. If that density is zero, both responses in this particular construction are zero. If it is nonzero, the cheap current-center excitation comes with the extensive mass loss allowed by the energy–mass tradeoff. Neither case settles the sine-law coefficient.
+
+## Extension to a scalar positive tangent sequence
+
+The ground equation is not necessary for tangent preservation. Let $K\geq0$ be any self-adjoint operator, let $A$ be bounded, and suppose $[K,A]$ extends to a bounded operator. Put $a=\|A\|$ and $c=\|[K,A]\|$. The resolvent formula
+
+$$
+\sqrt K=\frac1\pi\int_0^\infty
+\lambda^{-1/2}K(K+\lambda)^{-1}\,d\lambda
+$$
+
+and the two bounds
+
+$$
+\|[K(K+\lambda)^{-1},A]\|
+\leq\min\{2a,c/\lambda\}
+$$
+
+give, on splitting the integral at $\lambda=c/(2a)$,
+
+$$
+\boxed{\quad
+\|[\sqrt K,A]\|\leq\frac{4\sqrt2}{\pi}\sqrt{ac}.
+\quad}
+\tag{17}
+$$
+
+The resolvent calculation first holds on an operator core and then extends by its bounded right side. In particular $A$ preserves $D(\sqrt K)$. Apply it to $K_L=H_{\mathrm{cur},L}-E_L$ and the contraction $A=\mathcal U_{\tau,L}$. For every normalized current vector $Z_L$ in the form domain,
+
+$$
+\boxed{\quad
+q_L(\mathcal U_{\tau,L}Z_L)
+\leq2q_L(Z_L)
++\frac{64\|f_1'\|_1}{\pi^2\tau}.
+\quad}
+\tag{18}
+$$
+
+This controls the actual form energy. It does not require $K_LZ_L$ to exist, a bound on its norm, or a mixed electric moment. The same proof with $Z_L$ replaced by the Hilbert–Schmidt square root of a density matrix gives the corresponding mixed-state estimate.
+
+Now let $Z_L\geq0$ be normalized scalar current amplitudes, neutral under current center, with $q_L(Z_L)=o(L)$. These include the positive scalar minimizing sequences supplied by [mass-saturation.md](mass-saturation.md). Use the fixed favorable multiplicity factor. If the input is translation invariant, the fixed-block estimate directly gives
+
+$$
+\lim_{\tau\downarrow0}\limsup_{L\to\infty}
+\|(\mathcal U_{\tau,L}-\mathcal U_L)Z_L\|=0.
+\tag{19}
+$$
+
+Translation invariance of each individual amplitude is not required. Apply fixed-block compactness to its translation-averaged density. Then (19) holds for the spatial average of the squared norm on its left. Choose one packet anchor in each circle with error at most that average. The commutator bound (18) and finite-rank mass identity (14) are uniform in the anchor, so this selection does not change either estimate. The selected output may subsequently be translation averaged.
+
+Choose a slow diagonal $\tau_L\downarrow0$ so that $\tau_L^{-1}=o(L)$ and
+
+$$
+\delta_L:=\|(\mathcal U_{\tau_L,L}-\mathcal U_L)Z_L\|
+\longrightarrow0.
+$$
+
+For the normalized odd current state $W_L=\mathcal U_{\tau_L,L}Z_L/\|\mathcal U_{\tau_L,L}Z_L\|$, equations (18)–(19) imply
+
+$$
+q_L(W_L)
+\leq\frac{2q_L(Z_L)+64\|f_1'\|_1/(\pi^2\tau_L)}{(1-\delta_L)^2}
+=o(L).
+\tag{20}
+$$
+
+The output is therefore tangent for every such scalar positive input, rather than only for a sequence of exact finite-circle ground vectors. Its norm never depends on a rare postselection event.
+
+For a fixed physical band, $\|\mathsf M_{Q,L}\|\leq C_QL$ and the distance from $W_L$ to $\mathcal U_LZ_L$ is at most $2\delta_L/(1-\delta_L)$. The exact reflection identity consequently gives
+
+$$
+\boxed{\quad
+\frac{|\langle W_L,\mathsf M_{Q,L}W_L\rangle
++\langle Z_L,\mathsf M_{Q,L}Z_L\rangle|}{L}
+\leq\frac{4C_Q\delta_L}{1-\delta_L}+\frac3L
+\longrightarrow0.
+\quad}
+\tag{21}
+$$
+
+A countable exhaustion of physical bands can be included in the same slow diagonal. The passage from those band values to the complete renormalized tangent response uses the existing uniform source-tail theorem in [tangent-mass-source.md](tangent-mass-source.md); (21) does not claim a new ultraviolet tail estimate. The output satisfies that theorem's near-ground energy-density hypothesis by (20).
+
+Thus the current sign reversal is available on the actual scalar positive minimizing tangent class. It increases the favorable-multiplicity physical mass response by twice the input Gram density when that density is positive. It remains compatible with a zero Gram density, and does not show that this charged output minimizes its own sector response.
 
 ## Relation to the integrated supercurrent
 

@@ -1,6 +1,6 @@
 # Defect kernel on the tangent ground class
 
-Date: 2026-10-29. Status: a conditional construction criterion and a proved finite-orbit theorem for its positive kernels. A normalized action of a finite fusion algebra on the actual ergodic tangent states would force every defect orbit to be finite, even if there are infinitely many ground phases. The mass Ward identity then becomes a finite eigenvector problem on each orbit. SU(2) forces equal-magnitude opposite mass values across its two flux sectors; at higher rank the fundamental identity forces zero mass-channel mean separately in every sector. The charged physical channels needed to apply these statements have not been constructed here.
+Date: 2026-10-29. Status: a construction criterion and a proved finite-orbit theorem for positive defect kernels. A normalized action of a finite fusion algebra on the actual ergodic tangent states forces every defect orbit to be finite, even if there are infinitely many ground phases. The mass Ward identity becomes a finite eigenvector problem on each orbit. The physical hypotheses are now supplied at SU(2) by [charged-defect-map.md](charged-defect-map.md) and at SU(3) by [gauged-cup.md](gauged-cup.md); their all-rank extension remains open. SU(2) forces equal-magnitude opposite mass values across its two flux sectors; at higher rank the fundamental identity forces zero mass-channel mean separately in every sector.
 
 ## Physical state class
 
@@ -267,7 +267,7 @@ There can be several phase points in one sector, but their mass values coincide.
 
 The new reduction is that positive finite fusion already supplies finite phase orbits and positive orbit weights. A globally finite vacuum algebra need not be assumed to formulate the mass Ward problem. These weights are probabilities, however; the kernel theorem supplies neither integer boundary multiplicities nor the canonical mass eigenline on each orbit.
 
-The remaining physical task is specific: realize normalized charged cups/segments on the inherited gauge domain, establish their endpoint and source-complement energy estimates, and identify their local closed-loop limits on the physical mass source. Once those maps obey (5), the kernel, finite-orbit and rank-dependent mass statements above follow. At present (2)–(5) and (12) remain construction targets for the actual induced defects, rather than established properties of the regulated theory.
+The general physical task is specific: realize normalized charged cups/segments on the inherited gauge domain, establish their endpoint and source-complement energy estimates, and identify their local closed-loop limits on the physical mass source. Once those maps obey (5), the kernel, finite-orbit and rank-dependent mass statements above follow. The low-rank constructions linked above now supply this input at SU(2) and SU(3), with the latter's reduced local hypergroup and inherited physical reclosure. Equations (2)–(5) and (12) remain construction targets at general rank.
 
 ## A positive action with zero sector splitting
 

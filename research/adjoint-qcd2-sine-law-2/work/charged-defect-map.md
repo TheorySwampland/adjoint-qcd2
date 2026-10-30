@@ -1,6 +1,6 @@
 # Charged local defect maps at low rank
 
-Date: 2026-10-29. Status: an actual charged local automorphism is identified at SU(2), including the inherited gauge-center lift and the normalized fundamental mass-loop action. At SU(3), an explicit UCP map is constructed on the local fermion algebra from the current-subnet extension. Its charge is visible in the NS circle implementer, but its charged action on the physical tangent state class is not yet constructed. An exact finite-Ramond-circle obstruction shows why a stronger energy-preserving extension cannot be imposed. A separate SU(4) positivity calculation forces exact sine weights whenever such a finite-circle mass-Ward channel exists. No infrared TQFT is assumed.
+Date: 2026-10-29. Status: an actual charged local automorphism is identified at SU(2), including the inherited gauge-center lift and the normalized fundamental mass-loop action. At SU(3), an explicit UCP map is constructed on the local fermion algebra from the current-subnet extension. Its charged physical tangent lift is now supplied by [gauged-cup.md](gauged-cup.md), using mixed chiral spin sectors and physical reclosure. An exact finite-Ramond-circle obstruction below explains why a stronger energy-preserving extension cannot be imposed. A separate SU(4) positivity calculation forces exact sine weights whenever such a finite-circle mass-Ward channel exists. No infrared TQFT is assumed.
 
 ## The SU(2) gauge-local automorphism
 
@@ -168,7 +168,7 @@ The odd module is fixed by spectral flow and killed by $T_+$. Equation (11) dete
 
 It does not define a normalized state channel on an arbitrary physical circle. The operation $\rho\mapsto T_+\rho T_+^\dagger$ has trace $\rho(P_{\mathrm{even}})$, which can vanish. Dividing by that trace is not affine. Nor does simply extending (7) by the identity on the entire canonical gauge algebra produce the required center shift.
 
-The local construction is consistent with the finite-index UCP framework of [Bischoff–Del Vecchio–Giorgetti, §6](https://arxiv.org/html/2204.14105v2#S6). Its needed gauge lift must retain the source or spin-sector data at the cup. The following obstruction rules out obtaining it by demanding a normal zero-energy channel on the same full Ramond circle.
+The local construction is consistent with the finite-index UCP framework of [Bischoff–Del Vecchio–Giorgetti, §6](https://arxiv.org/html/2204.14105v2#S6). Its gauge lift must retain source or spin-sector data at the cup; [gauged-cup.md](gauged-cup.md) now supplies that explicit realization. The following obstruction rules out obtaining it by demanding a normal zero-energy channel on the same full Ramond circle.
 
 ## Exact SU(3) finite-circle obstruction
 
@@ -253,7 +253,7 @@ $$
 
 is necessary for such a finite-circle channel. This is the exact sine-weight ratio, not a consequence of arbitrary current-multiplicity maps. The leading periodic small-circle Hamiltonian instead has equal Cartan fermion mass coefficients, as shown in [2406.17079, §2](https://arxiv.org/html/2406.17079#S2). In that isotropic limit the first inequality already fails: $-3(\sqrt2-1)/2<-1/2$. Equation (16) is exact; no new error bound for the published small-circle expansion is asserted here.
 
-The resulting direction is concrete. SU(2) already has the required charged local state map. SU(3) has an explicit local matter map and its charged circle contraction, together with an exact reason why the contraction cannot simply become a zero-energy channel on all fixed-circle states. The next physical construction must supply the missing source/spin cup and permit bounded endpoint energy before taking the tangent limit.
+SU(2) has the required charged local state map. At SU(3), the explicit source/spin cup and bounded-cost physical reclosure are now constructed in [gauged-cup.md](gauged-cup.md). They act on the whole tangent class while respecting the finite-circle obstruction above. The combined continuum, current-form and sewing derivation awaits independent review; it does not prove a nonzero mass coefficient.
 
 ## The remaining endpoint estimate
 
@@ -322,4 +322,4 @@ $$
 
 so this condition makes the failure probability tend uniformly to zero. The same Cauchy–Schwarz estimate compares the successful local expectations with those of $V$. Consequently (19) converges to the original local cup map on the tangent class, preserving its affine dependence on the state. Choosing $\epsilon\downarrow0$ and realizing volumes with $d_\epsilon/L\to0$ makes (20) a tangent-preserving construction. Fusion and the mass identity are inherited from the limiting local map, not asserted for each smoothed channel.
 
-This lemma supplies a concrete route from a bounded localized gauge cup to a finite-energy tangent map. It does not construct that cup. Compact local density families alone do not identify the cup's source representation or prove the uniform endpoint-local strong continuity required in (21). The inherited Gauss domain, center cocycle, source-complement lower bound and this localized representation remain the pieces to supply for SU(3). No state-dependent normalization of a primary insertion enters (19).
+This lemma supplies a concrete route from a bounded localized gauge cup to a finite-energy tangent map. It does not construct that cup. Compact local density families alone do not identify the cup's source representation or prove the uniform endpoint-local strong continuity required in (21). The explicit SU(3) follow-up in [gauged-cup.md](gauged-cup.md) instead constructs a current-intertwining cup into genuine mixed-spin source circles and uses [chiral-spin-sewing.md](chiral-spin-sewing.md) for its physical reclosure. That route supplies the gauge domain and center lift directly, and does not need to invoke the smoothing lemma. No state-dependent normalization of a primary insertion enters either construction.

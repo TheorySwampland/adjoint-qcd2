@@ -201,6 +201,8 @@ The constant is the finite weighted current-form difference; no sign is asserted
 
 Equation (18) is not a bound on $q_{L,0}[X]-E_*(L)$. In particular, the fixed-grade reference $X_\Omega$ need not have bounded energy density in the physical local subtraction: an $L\log(gL)$ vacuum term may survive relative to an extensive reference. Finite form energy at each $L$, or the finite comparison (18), therefore supplies no tangent sequence.
 
+The subsequent [current-occupation estimate](current-occupation.md), equation (12), sharpens this limitation: every bounded-grade family of this kind has $(q_{L,0}[X]-E_*(L))/(g^2L)\geq c\log(gL)-C$. The explicit code above therefore has diverging excess density. Its role is to refute a purely support-theoretic obstruction, not to approximate a bulk ground state.
+
 ## Covariant-supercurrent leakage
 
 There is nevertheless a precise obstruction to an exact code whose support also reduces the covariant supercurrent. Use the identities of [covariant-supercurrent.md](covariant-supercurrent.md),
