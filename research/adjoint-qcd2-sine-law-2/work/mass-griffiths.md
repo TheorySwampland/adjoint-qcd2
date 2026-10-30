@@ -170,6 +170,30 @@ Nevertheless (12) is negative for $\lambda>2^{3/4}$. Therefore at least one posi
 
 No finite lattice Hamiltonian was diagonalized numerically here. Equations (7)–(13) are exact Clifford identities. They refute a deduction from the generic quadratic CP-cone structure, not the actual SU(N) current model: the example does not impose its color invariance, full affine mode coefficients, gauge rotor, or Gauss projection.
 
+## The color-complete SU(2) electric identity
+
+Color completion does give an exact Fierz identity, but not a ferromagnetic interaction between local mass densities. At two finite CAR cells, use $\{F_\chi^a,F_\chi^b\}=\delta^{ab}$ and $J_\chi^a=-(i/2)\epsilon^{abc}F_\chi^bF_\chi^c$. After transporting the right color frame to the left, put $M_{xy}=i\sum_aF_L^a(x)F_R^a(y)$. Direct Clifford multiplication gives
+
+$$
+J_L(x)\cdot J_R(y)=\frac38I-\frac12M_{xy}^2.
+\tag{14}
+$$
+
+The common scalar is removed in the continuum normal product. The remaining square is **bilocal**; it is not $O_m(x)O_m(y)$ for the local mass $O_m(x)=iF_L(x)\cdot F_R(x)$.
+
+Two exact facts obstruct that replacement. First, the mean-zero circle Coulomb kernel
+
+$$
+G_P(r)=\frac L{12}-\frac r2+\frac{r^2}{2L},\qquad 0\leq r\leq L,
+\tag{15}
+$$
+
+changes pointwise sign, although its quadratic form on zero-mean densities is nonnegative. Thus the bilocal-square coefficients obtained from (14) do not have one ferromagnetic sign. A positive Dirichlet kernel differs by endpoint and mean terms that cannot be discarded from the full gauge reconstruction.
+
+Second, the independent algebraic reflection $F_R^a(x)\mapsto-F_R^a(x)$ for every color at one cell leaves its vector charge $Q(x)=J_L(x)+J_R(x)$ invariant, but sends $O_m(x)$ to $-O_m(x)$. Hence the complete electric interaction $\sum_{x,y}G_{xy}Q(x)\cdot Q(y)$ cannot equal a nontrivial intercell sum $-\sum_{x\neq y}K_{xy}O_m(x)O_m(y)$ plus even on-site functions: independent cell reflections forbid every such pair coefficient. The bilocal squares in (14) are invariant and avoid this contradiction.
+
+This finite-CAR statement does not assert a finite-energy sharp chiral-flip symmetry of the continuum kinetic form. The kinetic term breaks that local reflection freedom. Any useful color-specific Ginibre construction must therefore treat kinetic and electric terms jointly, with their actual covariant kernels; the attractive-looking Fierz square alone is insufficient.
+
 ## Consequence for the research target
 
 For a fixed bounded mass-band source added linearly as $H-m\mathcal M_Q$, monotonicity of $\langle\mathcal M_Q\rangle$ in its **own** source follows from nonnegative self-susceptibility, or equivalently concavity of the ground energy. That statement supplies no positive value at zero source.

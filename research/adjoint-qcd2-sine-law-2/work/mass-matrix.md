@@ -98,7 +98,7 @@ For the integrated source, define
 $$
 K_{HJ}(L,g)=
 \int_{\mathcal A}J(h)\,dh\sum_{n\in\mathbb Z,a}
-\operatorname{Tr}\!left[
+\operatorname{Tr}\!\left[
 X_L(h)Y_{H,n}^aX_L(h)Y_{J,n}^{a\dagger}
 \right].
 \tag{8}
