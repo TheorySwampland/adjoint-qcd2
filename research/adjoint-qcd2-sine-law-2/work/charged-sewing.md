@@ -55,6 +55,8 @@ $$
 
 The short-path lift of the color matrices preserves the electric derivatives on both long source cores exactly. This is the two-anchor construction, not the single-holonomy product that would replace the second core's electric representation by the first one. All electric differences below are confined to the fixed collars and the chosen short comparison environment.
 
+For the electric comparison, enlarge each overlap collar by fixed margins in which the mixing profile is constant. Denote its comparison width by $b>\ell$; choose, for example, fixed margins proportional to $\ell$. The two enlarged collars remain disjoint after increasing $L_0$. Their endpoints lie strictly inside the unchanged electric cores. The overlap length remains $\ell$, so this enlargement changes neither $T=L_1+L_2-2\ell$ nor the complementary circumference $2\ell$. It only specifies a fixed region in which the actual Gauss solution and its interface sources are compared.
+
 ## An explicit short comparison Hamiltonian
 
 Keep the complementary fermion circle until the energy estimate is completed. It is useful to put on it the auxiliary current Hamiltonian
@@ -107,13 +109,13 @@ For each electric collar, complete its mean square before taking expectations:
 
 $$
 \int_I E(x)^2dx
-=\ell\,(\overline E_I)^2
+=b\,(\overline E_I)^2
 +\int_I dx\,dy\,G_D(x,y)\rho(x)\cdot\rho(y),
-\qquad G_D(x,y)=\min(x,y)-xy/\ell.
+\qquad G_D(x,y)=\min(x,y)-xy/b.
 \tag{7}
 $$
 
-The finite counterpart is the exact discrete identity in averaged-electric.md. It does not require the anchor field to commute with the charges. The extra source terms at a collar junction are included in the corresponding charged Gauss law; their true generators are the $J_A,J_B$ above.
+The finite counterpart is the exact discrete identity in averaged-electric.md. It does not require the anchor field to commute with the charges. Every point source lying inside the enlarged collar is included in its charged density and Gauss law; their true generators are $J_A,J_B$, transported into the common frame. The pure source term is bounded by their Casimirs. The integrated source/current cross term uses $G_D(x_\nu,\cdot)$, a continuous piecewise-linear profile vanishing at the collar endpoints, and hence has finite raw current norm. These terms do not add an ultraviolet scalar.
 
 After the local orthogonal field map, the centered target current is a finite sum of source diagonal and mixed vector currents with bounded smooth profile and color coefficients. The normal Wick forms have fixed collar support. The local-current-form.md estimate applies to their degree-two and degree-four kernels, including the creation leakage and the full contraction. Smooth bounded coefficient matrices preserve the kernel bounds used there. The source product has uniform local regional energy by the extensive density estimate; the same covariance estimate gives uniform unconditional local energy on the sewn target. Thus all state-dependent centered collar terms have a uniform finite expectation.
 
@@ -169,18 +171,19 @@ $$
 \qquad c=\cos\theta,\quad s=\sin\theta,
 $$
 
-where $C$ is the mixed vector current. Put $f=s^2$. The electric field determined by the target Gauss law and its unchanged left-core field is
+where $C$ is the mixed vector current. Put $f=s^2$. Let $x_\nu$ run over every target source anchor contained in the enlarged collar, and transport its genuine charge $J_\nu$ to the same frame. The actual target Gauss law is $\partial_xE_T=\rho_T+\sum_\nu J_\nu\delta(x-x_\nu)$. Its electric field is
 
 $$
 E_T(x)
 =(1-f(x))E_1(x)+f(x)E_2(x)
-+\int_0^x\left[cs\,C-f'(E_2-E_1)\right](y)dy.
++\int_0^x\left[cs\,C-f'(E_2-E_1)\right](y)dy
++\sum_\nu\mathbf1_{x\geq x_\nu}J_\nu.
 \tag{10}
 $$
 
-Differentiation verifies $\partial_xE_T=\rho_T$, and at the left endpoint $f=0$ gives the inherited core field. At the other endpoint, the remaining integrated term is exactly the corresponding junction source in the two-anchor Gauss identity. Constant adjoint transports in the two explicit collar matrices are inserted on the left in (10); they have uniformly bounded norms. The other collar uses the exchanged source roles and reversed profile orientation.
+Differentiation verifies the full charged Gauss law, including all point-source jumps. The left endpoint is strictly in an unchanged core and before any enclosed source, so the proved short-path canonical intertwining fixes $E_T(0)=E_1(0)$ there. Thus (10) has both the actual canonical boundary value and the actual Gauss derivative. Its difference from the canonical target electric field is covariantly constant and zero at that endpoint, which proves their equality; no bridge-dependent integration constant is assigned freely. Original source-cut jumps are multiplied by profile coefficients which vanish in the corresponding flat margins. Constant adjoint transports in the explicit collar matrices and in $J_\nu$ are inserted on the left; they have uniformly bounded norms. The other collar uses the exchanged source roles and reversed profile orientation.
 
-Averaging (10) replaces its integral by the weight $w(y)=1-y/\ell$. The electric terms become fixed smooth averages of $E_1,E_2$, with bounded total variation. The mixed-current coefficient $wcs$ vanishes at both endpoints. Therefore the averaged-electric estimate and the raw mixed-buffer-current estimate give
+Averaging (10) over the comparison width $b$ replaces its integral by $w(y)=1-y/b$ and adds the bounded source combination $\sum_\nu(1-x_\nu/b)J_\nu$. The electric terms become fixed smooth averages of $E_1,E_2$, with bounded total variation. The mixed-current coefficient $wcs$ vanishes at both endpoints. Therefore the averaged-electric estimate, the raw mixed-buffer-current estimate, and the genuine source-Casimir bound give
 
 $$
 \langle(\overline E_{I_A})^2+(\overline E_{I_B})^2\rangle_{\mathrm{sew}}

@@ -1,6 +1,6 @@
 # Research status
 
-Updated: 2026-10-29. The [revised proposition](input/66-adjoint-qcd2-sine-law.md) remains **unresolved**. The reference-sector correction removes the previous counterexample. This unit now has a new analytic derivation of both ordered spectral limits and nonnegative tension at every fixed rank and every fixed positive mass. The derivation awaits independent review with its imported finite-CAR estimates. Strict positivity, a nonzero bulk first mass response, and the regulator's all-rank sine profile remain open.
+Updated: 2026-10-29. The [revised proposition](input/66-adjoint-qcd2-sine-law.md) remains **unresolved**. The reference-sector correction removes the previous counterexample. This unit now has new analytic derivations of both ordered spectral limits, nonnegative tension, and a finite nonnegative bulk first mass coefficient at every fixed rank. It also derives the massless fixed-circle ground multiplicity and strictly positive fixed-circle mass splittings. These derivations await independent review with their imported finite-CAR estimates. Nonvanishing of the **bulk** coefficient and its all-rank sine profile remain open.
 
 ## Main advance
 
@@ -55,7 +55,7 @@ for sufficiently large $L_1,L_2$. The [charged sewing theorem](work/charged-sewi
 
 The [physical shift](work/physical-shift.md), [occupied-state free-energy bound](work/physical-occupied.md), and [electric absorption estimate](work/absorption-electric.md) control that same physical-local channel on source-correlated inputs. The electric estimate includes pairing leakage, the mean-field defect, the common scalar subtraction, and exact exterior preservation. A length shift turns the joining inequality into ordinary eventual subadditivity. Extensive lower and upper bounds then give every sector energy density and hence its difference from sector zero. All operations occur after fixed-circle continuum convergence; no order of limits is interchanged.
 
-The constants need not stay bounded as $m\downarrow0$. This theorem does not supply a mass slope or strict positivity.
+The sewing constants need not stay bounded as $m\downarrow0$. A separate uniform mass-form argument, described next, supplies the bulk slope; strict positivity remains open.
 
 At every fixed spacing $a>0$, the [open-interval and reflected-gluing argument](work/thermodynamic-limit.md) proves existence of
 
@@ -75,6 +75,39 @@ $$
 This earlier theorem takes volume to infinity before removing the spacing. Its surface constant diverges as $a^{-1}$, so it remains distinct from the continuum-first result. No equality between the two orders has been inferred.
 
 It also identifies a scale mismatch in a tempting mass-response argument. A norm-based finite-volume perturbation remainder $O(m^2L^2)$ needs $mL\to0$, whereas an $O(1)$ surface error divided by $mL$ needs $mL\to\infty$. An extensive renormalized response bound or a seam response vanishing with $m$ is needed to avoid this conflict.
+
+## Mass-response advance
+
+The [uniform mass-form bound](work/bulk-mass-bound.md) and its [electric component](work/electric-mass-response.md) use a fixed physical scale $Q=g$, a smooth gapped reference polarization, and rational Bogoliubov coordinates. They give a common positive reference form, extensive stability, and first/second mass-form bounds uniform in circumference. Ground energies are therefore uniformly Lipschitz and semiconcave after division by $L$.
+
+The [bulk response argument](work/bulk-response.md) passes these inequalities to the already established positive-mass density limits. Exact massless sector equality supplies a common endpoint value. Semiconcavity then gives finite right derivatives without a volume-uniform gap or an interchange of derivatives and volume limits:
+
+$$
+\boxed{\quad
+\alpha_{N,k}:=\lim_{m/g\downarrow0}\frac{T_{N,k}(m,g)}{gm}
+\in[0,\infty),\qquad \alpha_{N,0}=0.
+\quad}
+$$
+
+Exact scaling makes these coefficients independent of $g$. The same estimates give $0\leq T_{N,k}(m,g)\leq C_Ngm$ on a rank-dependent small-mass interval. The missing conclusion is $\alpha_{N,k}=c_N\sin(\pi k/N)$ with $c_N>0$.
+
+At fixed circumference, [mass-domain.md](work/mass-domain.md) resolves the ultraviolet obstruction to the bare affine mass perturbation: massive and massless Fock spaces are unitarily equivalent, but their free energy domains differ. High-mode conjugation and an unpolarized low block give the inherited massless regulator limit and an analytic common form domain. The one-sided ground derivative is the least eigenvalue of a finite renormalized response matrix.
+
+The [Ramond current factor](work/ramond-current-factor.md) identifies the full periodic-spin space as a current factor times a $2^{N-1}$-dimensional multiplicity. The center acts on that multiplicity as the exterior representation of the Cartan Coxeter action, with weights $1,\ldots,N-1$. Thus $D_{N,k}(L;0,g)=0$ for every fixed $L$. The [positive current cone](work/current-cone.md) makes the current-factor ground unique and faithful; the exact total ground count is $2^{N-1}$, with sector count
+
+$$
+d_N(k)=\#\left\{S\subseteq\{1,\ldots,N-1\}:\sum_{j\in S}j=k\pmod N\right\}.
+$$
+
+The [mass-matrix calculation](work/mass-matrix.md) proves that the fermion's action on the multiplicity is Clifford-linear. The projected mass is a quadratic Clifford operator with a real positive-definite Gram coefficient. Its center-compatible weights $t_j(L,g)=t_{N-j}(L,g)>0$ give
+
+$$
+\partial_{m+}D_{N,k}(L;0,g)
+=\min_{\sum_{j\in S}j=k}\sum_{j\in S}t_j(L,g)>0,
+\qquad k\ne0.
+$$
+
+These are fixed-circle slopes. Neither $t_j(L,g)/L>c>0$ nor equality between the limit of these slopes and the bulk-first slope has been established. The weights are dynamical; their sine ratios do not follow from the current multiplicity alone.
 
 ## Infrared reduction
 
@@ -116,14 +149,19 @@ The [zero-mode follow-up](work/zero-mode-gap.md) proves the exact regulator boun
 | Fixed-circle continuum difference for every $L>0$ | New all-rank convergence derivation at every fixed $m>0$; awaits review with its imported finite-CAR dependencies |
 | Infinite-circumference limit after the continuum limit | New derivation from physical-local source absorption and shifted subadditivity, at every fixed positive mass; awaits review |
 | Reference sector minimizes bulk energy | Nonnegative tension follows from the ordered limits and all-rank comparison; uniqueness and strictness remain open |
-| Nonzero finite coefficient of $gm$ | Open; actual mass-channel overlap and response control are missing |
+| Finite coefficient of $gm$ in the stipulated order | New derivation by uniform mass-form bounds and bulk semiconcavity; coefficient is nonnegative and may be zero |
+| Nonzero bulk coefficient | Open despite strictly positive fixed-circle slopes; a volume-uniform nonvanishing mechanism is missing |
 | All-rank sine profile | Derived in the proposed infrared category; application to the regulator remains conditional |
 | Strict positivity on a common small-mass interval | Would follow from the finitely many positive sine slopes and exact scaling; not yet established |
 | No interchange of the stipulated limits | Preserved; the fixed-spacing theorem is explicitly distinguished from the requested order |
 
 ## Next direction
 
-The leading task is now the small-mass response after the bulk limit: a nonzero long-distance projection of the specified staggered mass source, its all-rank matrix structure, and a volume-uniform renormalized remainder. The finite-time spectral test and the identity-interface formulation of the proposed infrared flow give concrete versions of those targets. An additional evaluation of the already-known category minima would not settle them.
+The leading task is now nonvanishing and identification of the established bulk mass coefficient. A nonzero long-distance projection of the specified mass source and control of the limiting vacuum representation remain useful targets. The new semiconcavity argument supplies existence of the first response without requiring an extensive quadratic remainder. The finite-time spectral test and the identity-interface formulation of the proposed infrared flow remain possible ways to establish its nonzero value and sine shape. An additional evaluation of the already-known category minima would not settle them.
+
+The [mass witness](work/mass-witness.md) supplies cutoff-uniform filtered observables and quantitative trial-to-ground projection criteria. The earlier [current-gluing family](work/current-gluing-response.md) has a nonzero mass overlap and an explicit SU(2) coherence penalty, but its extensive variational energy error does not meet the required total-energy accuracy. A modular-cone criterion would give strict infinite-volume overlap if the physical chiral algebras had the needed standard-form identification; geometric Reeh–Schlieder alone does not supply it for these gauge-charged chiral fields.
+
+A distinct [vortex argument](work/vortex-source.md) bounds the cost of an isolated Cartan center vortex of area $O(m^{-2})$, suggesting a possible positive $O(m^2)$ confinement scale. It does not prove an area law. A gauge-integrated physical-block contraction is still needed; finite vortex action, nonzero one-block conditional probabilities, and the bound $\|\mathscr D_m^{-1}\|\leq m^{-1}$ are individually insufficient. An explicit large-field determinant family rules out a background-uniform pointwise insertion bound.
 
 The thermodynamic construction's useful intermediate results remain available. The [smooth kinetic calculation](work/smooth-gluing.md), [averaged electric identity](work/averaged-electric.md), and [unequal-circle mixed-current bound](work/mixed-buffer-current.md) supply its local primitives. The [local encoding-energy theorem](work/local-encoding-energy.md) removes the conditional-translation restriction from source-correlated quasiparticle encoding and bounds the actual sewn state's regional energy. The [full local-current form bound](work/local-current-form.md) retains all Wick terms and controls arbitrary occupied outputs.
 
