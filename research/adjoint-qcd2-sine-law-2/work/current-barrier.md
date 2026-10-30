@@ -17,8 +17,8 @@ The repeated color index is summed only when explicitly indicated. Put
 $$
 A_n=\sum_aJ_{-n}^aJ_n^a,\qquad
 H X=\frac aL\{L_0,X\}
-b g^2L\sum_{n>0}\frac{\{A_n,X\}-\sum_a(J_{-n}^aXJ_n^a+J_n^aXJ_{-n}^a)}{n^2}
-c_LX,
++b g^2L\sum_{n>0}\frac{\{A_n,X\}-\sum_a(J_{-n}^aXJ_n^a+J_n^aXJ_{-n}^a)}{n^2}
++c_LX,
 \tag{1}
 $$
 
