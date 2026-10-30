@@ -136,7 +136,14 @@ A strictly positive lower bound on the numerator would certify nonzero vacuum ov
 
 The new [SU(2) insertion formula](work/nonzero-overlap.md) gives an actual positive functional: in an odd center background, the first mass derivative is the reduced positive Pfaffian times the normalized zero-mode density. Its integral is one, so the needed extensive coefficient requires the remaining determinant ratio $B_1/W_0$ to grow as $g\beta L$. A flat twisted background proves a strictly positive finite-volume contribution; it does not prove that growth. The constant-harmonic bosonization integral omits precisely this nonzero-mode factor. The [normal-product calculation](work/defect-overlap.md) separately shows why setting current descendants to zero cannot be used as a multiplicative proof of nonzero mass overlap.
 
-The same note derives a grade-uniform positive invariant-mass bound in the conformally embedded affine-current model, including every primary module. For a singlet of grade $n\geq1$ and total weight $K=h_\lambda+n$, Sugawara and $J_r\psi=0$ for $r>n$ give $K\sum_{r>0}r^{-2}\|J_r\psi\|^2\geq k+h^\vee$. Finite spectator color spaces admit a related bound after excluding primary states. This controls a propagating current spectrum; unrestricted holonomy charge, light-front equivalence to the specified regulator, and vacuum mass overlap remain separate obligations.
+The same note derives a grade-uniform positive invariant-mass bound in the conformally embedded affine-current model, including every primary module. For a singlet of grade $n\geq1$ and total weight $K=h_\lambda+n$, Sugawara and $J_r\psi=0$ for $r>n$ give $K\sum_{r>0}r^{-2}\|J_r\psi\|^2\geq k+h^\vee$. The new [bulk-gap investigation](work/bulk-gap.md) removes the descendant-color restriction in the Ramond module $V_\rho$: root-mode Pauli filling and an integer positive Sugawara residual give
+
+$$
+L_0\sum_{r>0}r^{-2}J_{-r}\cdot J_r
+\geq\frac1{\lceil2(N^2-1)/3\rceil}
+$$
+
+on every positive-grade descendant, with arbitrary color. Grade-zero primaries remain in its kernel. The note also shows that the faithful equal-time ground has unbounded chiral color support, so the finite topological multiplicity cannot simply replace that support by a finite spectator. The source's corrected light-front momentum has a critical charge subtraction, and its physical constraint and flux domain remain essential. This is a current-model estimate, not a uniform gap theorem for the specified Hamiltonian. An explicit ground-transformed Poincaré inequality is isolated as the remaining equal-time gap target.
 
 The [zero-mode follow-up](work/zero-mode-gap.md) proves the exact regulator bound $H_E\geq g^2L\mathcal Q_0^2/(8\pi^2)$. It controls total vector color, not either chiral color separately. An explicit affine-current state shows why the equal-time pair terms prevent converting that estimate into the one-chiral invariant-mass gap. This rules out a specific shortcut without weakening the fixed-circle construction.
 
