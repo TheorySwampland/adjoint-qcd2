@@ -84,7 +84,7 @@ $$
 
 This sufficient condition is weaker than identifying the entire infrared QFT. It needs the relevant **boundary representation, mass eigenline, and exhaustion of the tangent minima**, not the full massive spectrum or every infrared OPE. It still has not been proved for the constructed bulk state class.
 
-The disk cap and local-operator state in (4) belong to the bounding NS spin structure. The R/NS energy equality supplies neither the weights $w$ nor the matrices $n_\mu$, nor does it justify differentiating finite NS ground energies before the volume limit. The local Ward identity is also initially an identity for the local mass field; relating it to the complete hybrid derivative $v_L$ on the larger near-ground family in (1) requires ultraviolet/domain control. The exact-ground physical-band limit in current-cone.md does not by itself supply that extension.
+The disk cap and local-operator state in (4) belong to the bounding NS spin structure. The R/NS energy equality supplies neither the weights $w$ nor the matrices $n_\mu$, nor does it justify differentiating finite NS ground energies before the volume limit. The local Ward identity is initially an identity for the local mass field. The [physical tangent-source theorem](tangent-mass-source.md) now relates its physical-band limit to the complete hybrid derivative $v_L$ on the entire near-ground family in (1), with the excess density sent to zero before the source cutoff is removed. This closes that ultraviolet-coordinate issue; it does not supply the boundary gluing or representation in (4).
 
 ## A concrete ambiguity if extra branches enter
 
