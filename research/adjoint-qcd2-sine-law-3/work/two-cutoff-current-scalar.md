@@ -1,6 +1,6 @@
 # The common current scalar with two ultraviolet cutoffs
 
-Status: an exact all-rank calculation of the central two-current contraction, including temporal smoothing, and a uniform spatial-tail bound after its matching scalar is retained. The calculation applies to the untwisted NSNS free-current reference of the neutral horizontal pair and of finite current-source sums. It is not a construction of the full interacting Euclidean network. The nonlinear multitime remainder needed in [current-network-rotation.md](current-network-rotation.md) remains unbounded here.
+Status: an exact all-rank calculation of the central two-current contraction, including temporal smoothing, and a uniform spatial-tail bound after its matching scalar is retained. The calculation applies to the untwisted NSNS free-current reference of the neutral horizontal pair and of finite current-source sums. It is not a construction of the full interacting Euclidean network. The later [four-current estimate](four-current-cutoff.md) controls the first nonlinear term isolated here and resums the two-point polarization rings; the remaining higher-current network is still open.
 
 The new point is that the canonical one-direction scalar cannot be used unchanged before a finite temporal smoothing is removed. The correction is a common auxiliary normalization of the same ultraviolet vacuum contribution. It is not an additional physical term in the specified Hamiltonian.
 
@@ -224,7 +224,9 @@ $$
 
 with the actual color contractions and the remaining Gaussian pairings retained. Central disconnected products are removed by the common reference normalization. The non-Abelian current commutators leave additional connected terms. The equal-time hard-current quadratic-form bound does not directly control (17) uniformly in \(S\), because temporal smoothing couples different times and does not define the same Markov generator.
 
-A successful completion must bound the renormalized high-spatial-mode remainder of the complete multitime functional uniformly in its temporal smoothing, or identify an equivalent rotation-compatible transfer approximation whose whole trace norm is controlled. The required bound cannot be obtained by multiplying unrenormalized norms: those norms retain precisely the logarithm removed in (11).
+The subsequent [thermal Ward calculation](four-current-ward.md) and [integrated estimate](four-current-cutoff.md) now control (17) in the stated untwisted reference. The nested order needs its time-ordering placement factor; its apparently large mode imbalance cannot be bounded before time integration. The full fourth-order logarithm also retains a separate, finite polarization ring.
+
+A successful completion must still bound the renormalized high-spatial-mode remainder of the complete multitime functional uniformly in its temporal smoothing, or identify an equivalent rotation-compatible transfer approximation whose whole trace norm is controlled. The required all-order bound cannot be obtained by multiplying unrenormalized norms: those norms retain precisely the logarithm removed in (11).
 
 The exact calculation above is untwisted. Center-twined amplitudes require the actual represented winding and the rotated boundary conditions, as specified in current-network-rotation.md. Their local central singularity has the same level and hence the same ultraviolet reference, but the finite twisted correlator is not replaced by (4) without proof. The electric-sector Fourier sum and the NSNS spin data remain part of the common-network problem.
 

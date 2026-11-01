@@ -1,6 +1,6 @@
 # Chiral source absorption and one-sided canonicalization
 
-Status: a variant of the inherited physical absorption channel places every neutral endpoint source in the right chirality alone. It has the same Casimir-linear occupied energy bound, preserves the complete gauge-conditioned left marginal exactly, and can therefore follow the chirally separate Haar/CAR block extraction. One-sided positive canonicalization then remains tangent, with at most twice the excess energy. These statements remove the absorption obstruction to the finite-input canonical-joining comparison. Identification of one exhausting global coefficient-state algebra, and nonzero primary support in its limiting state, remain unproved.
+Status: a variant of the inherited physical absorption channel places every neutral endpoint source in the right chirality alone. It has the same Casimir-linear occupied energy bound, preserves the complete gauge-conditioned left marginal exactly, and can therefore follow the chirally separate Haar/CAR block extraction. One-sided positive canonicalization then remains tangent, with at most twice the excess energy. The companion [anchored coefficient algebra](anchored-coefficient-algebra.md) and [proper-block extraction](proper-block-extraction.md) identify one exhausting input algebra and prove the exact channel identity on its actual lifted state. The subsequent [canonical realization](canonical-primary-realization.md) matches the target affinity to the physical pairing. Nonzero global primary support remains a dynamical requirement.
 
 The construction is at physical mass zero, in the existing smooth reference at scale $g$. It uses the actual source representations and gauge/center calibration of [two-output-sewing.md](../../adjoint-qcd2-sine-law-2/work/two-output-sewing.md); it does not replace a source by a separately assigned smooth current charge.
 
@@ -263,11 +263,9 @@ Thus one can use the preserved left marginal alone. Averaging it with the altere
 
 Its primary diagonal is the canonical square-root pairing of precisely the channel output (19). The covariance (20) gives the lower data-processing comparison with the finite input's full classical-gauge/chiral state, while restriction to a fixed retained core gives the usual upper comparison. This supplies the absorption and canonicalization parts of the comparison, with the common gauge variable retained.
 
-There are two remaining limiting requirements. First, the squeeze in [canonical-joining-comparison.md](canonical-joining-comparison.md) needs channels from the same global limiting coefficient state, and an increasing retained-core algebra that exhausts that state's algebra. Proper-interval core equality does not by itself exhaust full-circle holonomy conditioning: bridge multiplication and subsequent trace can lose the original global holonomy. A compatible bulk coefficient-algebra identification or a vanishing-error comparison must still be supplied. Second, strictness requires a nonzero primary compression in the global support or a suitable faithful normal realization. Local faithfulness alone does not imply that support property.
+The squeeze in [canonical-joining-comparison.md](canonical-joining-comparison.md) requires channels from the same limiting coefficient state and an increasing retained-core algebra exhausting its input algebra. Proper-interval core equality alone would not exhaust a separately retained circle-holonomy variable. The continuation below now meets the requirement by constructing the proper-interval state and removing the input open coordinates by an exact Haar change of variables. Strictness still requires nonzero primary compression in the global support or a suitable faithful normal realization. Local faithfulness alone does not imply that support property.
 
-The present construction establishes physical one-sided canonicalization and the finite-input chiral channel. It does not replace either remaining global representation statement by an assumption.
-
-## Proper-block order and energy handoff
+## Proper-block order and the common input state
 
 The energy issue can be handled without subtracting an extensive complement at fixed block size. Fix $R$ first, apply the disjoint many-output construction to an input circle $L\gg R$, and use right-only absorption in every output collar. Let $n-1$ outputs have circumference $R$, with one remainder of size between fixed multiples of $R$. Align and average the $R$-outputs, without translating their collars through the retained core. The total channel cost is $C(n-1)$ by the same disjoint-defect argument and (16), and the remainder has the inherited fixed-circle lower bound.
 
@@ -290,10 +288,41 @@ $$
 
 with a constant independent of large $R$. The lower bound on the one remainder is divided by $n-1$ and disappears in this first limit. Compact-resolvent extraction at each fixed $R$ then gives a normal physical block density. Equation (23), followed by $R\to\infty$, proves tangency of its one-sided canonical amplitude. This argument controls the averaged physical block directly; it does not require the false inference that a global $o(L)$ error is uniformly bounded when one block is held fixed.
 
-The same aligned average preserves a translation-covariant coefficient-state channel if all blocks use the same proper-interval anchor and path convention. A proposed way to finish the global-algebra identification is to place the original circle cut outside each fixed input interval $I_R$, take $L\to\infty$ first, and define the input algebra from the increasing bounded proper-interval anchored CAR/parallel-transport tests. The output circle holonomy then comes from an open retained arc and independent bridge variables, rather than from the original global circle holonomy.
+The same aligned average uses one translation-covariant coefficient-state channel when every block has the same retained anchor and path convention. Place the original circle cut outside each fixed input interval $I_R$, take $L\to\infty$ first, and use the inductive anchored left CAR algebra
 
-There is an algebraic candidate for the necessary state lift: on each such coefficient algebra, compact averaging of the retained anchor/frame gauge actions and parity gives a CP map $E_I$ to the physical local test algebra, and $\varphi_I=\omega\circ E_I$ is a state. With consistent embeddings, the averaging maps agree on smaller intervals. This is a state-extension construction, not a faithfulness assertion.
+$$
+\mathfrak C_L=\overline{\bigcup_{I\ni o}\operatorname{CAR}_L(I)}.
+\tag{26}
+$$
 
-The unfinished interface is to identify this compatible lift with the precise coefficient-state representation used by the finite-input extraction, including any open gauge-coordinate information required by the target holonomy, and to show that its affinity is the gauge-conditioned physical square-root pairing after passage to the continuum. Gauge covariance and equality on physical core tests alone do not establish that identification. Once it is supplied, the retained cores exhaust the deliberately chosen proper-interval algebra, and the same-state squeeze of canonical-joining-comparison.md applies without recovering the discarded original circle holonomy. Nonzero global primary compression would still be a separate requirement.
+The [coefficient-algebra construction](anchored-coefficient-algebra.md) proves that compact gauge/parity averaging gives compatible physical expectations. Actual finite-circle coefficient marginals factor into product Haar on open tree-frame coordinates and the anchored CAR state. Their limits therefore give the single state
 
-Work stopped at this interface for the requested resource threshold. No physical canonical-joining equality or nonzero mass coefficient is claimed here.
+$$
+\varphi^{\mathrm{anc}}(a)=\omega\bigl(j_I P_{G\times\mathrm{parity}}(a)\bigr),
+\qquad a\in\operatorname{CAR}_L(I),
+\tag{27}
+$$
+
+with no original circle-holonomy coordinate adjoined. This equality follows from physical Gauss invariance and bounded local test convergence, rather than from selecting an arbitrary extension.
+
+The [proper-block generator calculation](proper-block-extraction.md) then gives the actual coefficient homomorphism. In its path convention, with open endpoint transports $u_A,u_B$ and auxiliary arcs $V_1,V_2$, put
+
+$$
+Y_B=u_BX_B,\qquad Y_A=u_AX_AV_1,
+\qquad H_{\mathrm a}=V_2V_1.
+$$
+
+The two Haar variables remain independent after this conditional change of coordinates, and the target holonomy is exactly $H_T=Y_BH_{\mathrm a}Y_A^{-1}$. Target anchored CAR pullbacks contain only the input CAR on $I_R$, fixed auxiliary CAR, and constant adjoint matrices of $Y_A,Y_B$. Thus the full target coefficient algebra has a unital CP pullback
+
+$$
+T_R:\mathfrak D_R\longrightarrow\operatorname{CAR}_L(I_R),
+\qquad
+\varphi_R^{\mathrm{out}}=\varphi^{\mathrm{anc}}\circ T_R,
+\qquad
+T_R(\iota_R(a))=a
+\tag{28}
+$$
+
+on every protected core. Equations (18) and (23) retain (28) through the actual right-only absorption and one-sided canonicalization. Fixed-$R$ compactness and the aligned identity then give (28) after $L\to\infty$. Increasing the protected cores exhausts precisely (26), so no unobserved input-circle variable is missing from the same-state squeeze.
+
+This closes the coefficient-state/channel interface of that squeeze. The separate target comparison is established in [canonical-primary-realization.md](canonical-primary-realization.md): the normal coefficient representation identifies its affinity with the gauge-conditioned physical square-root pairing. A nonzero global primary compression is still needed for strictness; it does not follow from the absorption energy estimate.

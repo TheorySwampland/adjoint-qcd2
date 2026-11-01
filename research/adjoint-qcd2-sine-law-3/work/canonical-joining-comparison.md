@@ -1,6 +1,6 @@
 # Canonical chiral joining and physical extraction
 
-Status: an exact canonicalization criterion with a two-sided monotone squeeze, and a joining-map criterion that propagates equality from bounded current generators to their algebra. The new right-only physical absorption supplies a finite-input channel preserving the complete gauge-conditioned left marginal. One-sided canonicalization then gives positive tangent competitors without requiring equal chiral marginals. The remaining limit identification is explicit: the retained cores must exhaust the same limiting chiral and classical-gauge algebra used by that channel. Local convergence alone does not establish this when global holonomy conditioning is retained. Strict primary affinity additionally requires nonzero primary compression in the resulting global support.
+Status: an exact canonicalization theorem with a two-sided monotone squeeze, and a joining-map criterion that propagates equality from bounded current generators to their algebra. Right-only physical absorption and one-sided canonicalization give positive tangent competitors without requiring equal chiral marginals. The proper-block extraction acts on one inductive anchored CAR state and supplies its exact retained-core multiplicative domain; its output holonomy comes from independent Haar registers and the auxiliary, so no input-circle holonomy is lost from the squeeze. The subsequent [canonical primary realization](canonical-primary-realization.md) identifies the target affinity with its actual gauge-conditioned square-root pairing and realizes the bounded canonical joining by physical tangent states. Strict primary affinity still requires nonzero primary compression in the resulting global support.
 
 ## Which reflection is relevant
 
@@ -124,30 +124,54 @@ Consequently each one-sided canonicalization of a tangent family is tangent. In 
 
 The [right-only absorption construction](chiral-absorption.md) now supplies the relevant finite-input improvement. Its occupied free and electric costs are bounded by the inherited local-energy and source-Casimir budget. At each classical gauge coordinate its even right multiplet commutes with every left coefficient, so the complete gauge-conditioned left marginal is preserved through absorption. The preceding chiral CAR/Haar extraction is therefore a channel on that finite-input coefficient marginal, and the retained primary unitary is intertwined. Applying (9a) to the ordinary absorbed density produces an actual positive tangent family based on that left marginal alone.
 
-This establishes finite-input data processing and physical one-sided canonicalization. To obtain the limit assertion (7), one must additionally identify these channels with maps from a single limiting algebra \(\mathfrak C\) and state \(\varphi\), with retained cores exhausting that same algebra. The following distinction prevents a silent extra assumption. If the input circle holonomy is \(U\) and a bridge coordinate is \(X\), an output holonomy of the form \(A=UX\) does not recover \(U\) after the bridge is traced out. Likewise, increasing proper-interval field algebras need not generate a separately adjoined global holonomy label. Thus agreement on every proper interval does not by itself justify the upper-endpoint limit in (5) for the full conditioned algebra.
+The finite-input comparison now fits a single limiting coefficient state through the proper-block construction below. Its order of limits matters. Retaining an input-circle holonomy as a hidden classical mixture label would change the affinity and could change the electric form energy; no such conditionalization is used.
 
-An exact realization of (3) on an exhausting common coefficient algebra would close this limit issue. A statewise comparison that makes the omitted-conditioning affinity error tend to zero would also suffice. Neither conclusion follows merely from the bounded physical cost or the fixed-core intertwining. Keeping an unobserved input holonomy as a new classical mixture label is not automatically a physical remedy: conditionalizing a quantum gauge wave function can change its electric form energy. The construction has to retain the established radial-form bound.
+## The actual proper-block channel
 
-## A proper-block formulation of the remaining interface
-
-There is a precise alternative to retaining the input circle holonomy. Fix an increasing family of proper intervals \(I_R\) around one anchor, and extract the block at fixed \(R\) from an input circle of circumference \(L\gg R\), with the original holonomy cut in the discarded exterior. Take \(L\to\infty\) before taking \(R\to\infty\). The required input algebra is then the inductive limit of the actual anchored chiral and open-path coefficient algebras used by this extraction. It excludes a separately adjoined circle holonomy. This order only works if the following physical identifications are established.
-
-First, let \(\mathfrak F(I)\) denote that bounded coefficient field algebra. A compact gauge/parity expectation \(E_I\) into the physical local algebra would supply the state lift
+Fix increasing proper intervals around one anchor. The [anchored coefficient construction](anchored-coefficient-algebra.md) gives compatible compact gauge/parity expectations and the actual finite-circle state lifts. Its anchored CAR state therefore defines a single state \(\varphi\) on
 
 $$
-\varphi_I=\omega\circ E_I.
+\mathfrak C=\overline{\bigcup_R\operatorname{CAR}(I_R)}^{\|\cdot\|}.
 \tag{9b}
 $$
 
-Common anchor and path conventions must make \(E_J|_{\mathfrak F(I)}=E_I\) for \(I\subset J\); then (9b) defines a state on the inductive limit. More than the formal existence of an averaged state is needed: the extraction's coefficient marginal must converge to this lift, with all of its gauge-coordinate inputs represented in \(\mathfrak F(I)\). If it requires an additional conditioned variable, the construction has returned to the preceding problem.
+The original input holonomy cut lies outside \(I_R\). The target and auxiliary cuts lie in the retained auxiliary arc, while the target anchor remains in the protected input core. In these frames, [proper-block-extraction.md](proper-block-extraction.md) constructs the exact target coefficient channel
 
-Second, the fixed-block channel must depend only on this proper-interval input and independent auxiliary registers. Its target holonomy may be an open-arc transport times an independent bridge. In that case its dependence on gauge coordinates belongs to the proper-block channel, rather than to a missing input-circle variable. The retained-core intertwining then gives (3), and norm density of the chosen inductive union supplies the upper-endpoint limit in (5).
+$$
+T_R:\mathfrak D_R=C(G)\otimes\operatorname{CAR}(\mathcal H_T)
+\longrightarrow\operatorname{CAR}(I_R),
+\qquad
+\varphi_R^{\mathrm{out}}=\varphi\circ T_R.
+\tag{9c}
+$$
 
-Third, the physical energy estimate has to be local: extraction from \(\omega\) must produce an ordinary block family with excess \(o(R)\), for example through a bound by the input local energy plus a circumference-independent collar cost. A bound involving the entire finite input excess \(o(L)\) is insufficient when \(L\to\infty\) at fixed \(R\). Equation (9a) preserves the needed \(o(R)\) estimate once this local extraction bound is available.
+Its target holonomy is \(H_T=Y_BH_{\mathrm a}Y_A^{-1}\), where \(Y_A,Y_B\) are independent Haar variables and \(H_{\mathrm a}\) belongs to the fixed auxiliary coefficient state. The conditional Haar change eliminates every input open-path coordinate from the channel. The target fields pull back to the anchored input CAR plus the auxiliary CAR under the actual orthogonal collar row. Thus (9c) retains the entire target classical gauge coordinate, while requiring no input-circle holonomy as an additional source variable.
 
-The fixed-block energy part is now supplied by the many-output averaging argument in [chiral-absorption.md](chiral-absorption.md): take the input circumference limit at fixed block size, divide the input excess by the number of output blocks, and retain the bounded cost per collar. The resulting averaged block energy is at most \(e_*R+O(1)\). This does not identify the coefficient-state lift in (9b), which remains the limiting-algebra interface.
+On every protected core \(\mathfrak C(J_R)\), with \(J_R\) increasing to the line, the same construction proves
 
-These conditions would establish an admissible canonical joining for the specified inductive coefficient state and its retained primary, with no attempt to recover the discarded circle holonomy. They are an explicit interface for the physical block construction, not a proof supplied by choosing an algebraic name for its input. The separate primary-support condition for strict affinity remains.
+$$
+T_R(\iota_R(A))=A,
+\qquad
+T_R(\iota_R(A)B\iota_R(C))=A\,T_R(B)\,C.
+\tag{9d}
+$$
+
+The channels therefore satisfy (3) after taking the independent auxiliary expectation. Their retained core algebras exhaust exactly (9b). Equations (5)–(7) apply to the resulting full target coefficient states, including their output gauge coordinate:
+
+$$
+\boxed{\qquad
+\Gamma_\varphi(U)
+\leq\Gamma_{\varphi_R^{\mathrm{out}}}(U_R)
+\leq\Gamma_{\varphi|\mathfrak C(J_R)}(U),
+\qquad
+\Gamma_{\varphi_R^{\mathrm{out}}}(U_R)\to\Gamma_\varphi(U).
+\qquad}
+\tag{9e}
+$$
+
+The corresponding energy argument is the aligned many-output construction in [chiral-absorption.md](chiral-absorption.md). At each fixed \(R\), extract \(O(L/R)\) outputs from a translation-invariant tangent input, align their protected cores, and average their density matrices. Total collar and absorption cost is bounded per output. Divide the total excess bound by the number of outputs and take \(L\to\infty\) first. The one remainder disappears in that limit, and the resulting normal \(R\)-block density has energy at most \(e_*R+O(1)\). Equation (9a) then makes its one-sided positive amplitude tangent as \(R\to\infty\). This uses the averaged physical output; it does not infer a fixed-block bound directly from an unaveraged \(o(L)\) remainder.
+
+Thus the input-state, channel, exhaustion, and energy interfaces are provided by the actual construction. The target coefficient affinity in (9e) is matched with the physical gauge-conditioned square-root pairing in [canonical-primary-realization.md](canonical-primary-realization.md), using the normal coefficient representation of the actual block density. It is not replaced by a gauge-averaged chiral affinity. That comparison makes the canonical joining admissible on every fixed retained primary and extends it to bounded chiral pairs. Its strictness remains the separate global primary-support question.
 
 ## A faithful normal joining map can propagate current equality
 
@@ -193,4 +217,4 @@ A finite-index CP inequality also has the wrong form for a direct primary-pair l
 
 Finally, Borchers–Arveson positivity does give a pure-ground-state statement, but does not preserve the needed joining data automatically. In a ground GNS representation the minimal internal positive implementer and its positive commutant remainder both fix \(\Omega\); cyclicity makes the remainder trivial. Thus the time implementer belongs to the represented algebra, and dominated components are again ground states. This is the ground-state face mechanism; see [Borchers–Arveson in Theorem 2.1 of Ground state representations](https://doi.org/10.1007/s00208-022-02531-4). Pure ground components therefore exist in the ground-state face. Their membership in the particular physical tangent class, preservation of the chiral RP joining, and preservation of the selected marginal are separate requirements. Spatial ergodicity is not substituted for purity or factorality here.
 
-The finite-input absorption and energy comparisons now provide a physical positive tangent competitor using one prescribed chiral marginal. The constructive limit target is the common conditioned-algebra identification required by (3)–(7), or a vanishing error estimate for omitted conditioning. Even after that identification, nonzero affinity requires a nonzero compressed primary in the global support; local faithfulness alone does not supply it. Selecting a pure ground state or applying the local conformal index does not replace either remaining statement.
+The actual proper-block channel and one-sided energy comparison provide physical positive tangent competitors using one prescribed inductive chiral marginal. Their target coefficient affinities converge by (9e); the subsequent canonical realization completes their identification with the physical shared-gauge pairing. Nonzero affinity still requires a nonzero compressed primary in the global support. Local faithfulness, pure-ground selection, and the local conformal index do not supply that last statement.

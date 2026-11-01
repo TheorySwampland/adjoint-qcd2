@@ -1,6 +1,6 @@
 # Chiral reflection pairing on a physical tangent limit
 
-Status: the positive-amplitude construction supplies a chiral reflection-positive kernel directly on bounded, properly anchored local field labels. Its Klein phase is the one already fixed in the physical Clifford representation. Common-anchor gauge averaging makes its paired tests physical, and their bounded local limits preserve positivity. This is distinct from the inherited spatial reflection theorem. The resulting kernel can have primary null vectors; purity, chiral commutant duality, and a canonical standard-form joining have not been established.
+Status: the positive-amplitude construction supplies a chiral reflection-positive kernel directly on bounded, properly anchored local field labels. Its Klein phase is the one already fixed in the physical Clifford representation. Common-anchor gauge averaging makes its paired tests physical, and their bounded local limits preserve positivity. This is distinct from the inherited spatial reflection theorem. The resulting kernel can have primary null vectors. The subsequent [canonical realization](canonical-primary-realization.md) constructs an actual tangent state realizing the full bounded canonical chiral joining through proper-block extraction and one-sided canonicalization. Purity and chiral commutant duality are not asserted or required by that construction. The primary null-space and multiplication questions below remain relevant to nonvanishing.
 
 ## The actual graded right action
 
