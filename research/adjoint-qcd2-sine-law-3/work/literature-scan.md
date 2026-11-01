@@ -1,0 +1,11 @@
+# Focused literature check
+
+Date: 2026-11-01. This check concerns the missing dynamical mass response, not the already accepted ordered-limit construction. It is not an exhaustive open-status survey.
+
+The supplied author sources remain the primary reference set. The all-rank categorical proposal is in [Komargodski–Ohmori–Roumpedakis–Seifnashri, arXiv:2008.07567v2](../input/arxiv-2008.07567v2/source/final.tex); the specified regulator and the later numerical evidence are in [2409.19164v2](../input/arxiv-2409.19164v2/source/mainv2.tex) and [2601.16262v1](../input/arxiv-2601.16262v1/source/main.tex). None is being substituted for the spectral proposition.
+
+The published August 2026 [Córdova–García-Sepúlveda article](https://doi.org/10.1007/JHEP08(2026)141), [arXiv:2412.01877](https://arxiv.org/abs/2412.01877), still describes the application of topological cosets to the infrared fixed point of gapped QCD2 as conjectural. Its anyon-condensation construction supplies topological line and local-operator data; this does not establish a nonzero overlap for the mass source of the stipulated Hamiltonian. The previous unit already recorded this boundary, so no repeated review of its coset calculation was undertaken.
+
+A newer primary source, [Trittmann, Remarks on the Parameter Dependence of QCD2A, arXiv:2610.25567v1](https://arxiv.org/html/2610.25567v1), was submitted on 2026-10-18. Its subject is finite-color interactions between light-cone trace sectors and the large constituent-mass regime. The introduction explicitly distinguishes the ordinary light-cone Fock vacuum from the other theta sectors. It therefore provides no replacement for the sector-resolved bulk mass-response problem considered here. Its light-cone mass operator depends on the constituent mass squared, which also prevents extracting the required linear vacuum response by direct differentiation of that displayed operator.
+
+The check found no source establishing the missing all-rank positive coefficient for this exact regulator and order of limits. This limited search does not prove that no such result exists. The new work proceeds through explicit current-algebra constructions and keeps their physical matching requirements separate.
