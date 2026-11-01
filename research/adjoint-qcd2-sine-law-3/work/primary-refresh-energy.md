@@ -2,6 +2,8 @@
 
 Status: a single-packet square-root refresh has a circumference-uniform physical energy cost, and disjoint packets admit an additive cost bound. This closes the complete energy comparison left open in [primary-variation.md](primary-variation.md), using the inherited local current and ordinary-workspace estimates. It gives an actual constrained massless energy–Gram tradeoff. The guaranteed Gram density tends to zero with the allowed excess energy density, so it does not prove a nonzero bulk first mass coefficient. The derivation and its inherited continuum estimates await independent review.
 
+Follow-up: [ground stationarity](primary-refresh-stationarity.md) bounds the full exterior electric metric-contraction deficit and its initial susceptibility by the same local packet cost. [Normalized cooling](refresh-cooling.md) removes the excess density even at fixed nonzero refresh strength, without a gap; retention of the newly created fixed-band Gram during that cooling remains open. The [small-refresh calculation](refresh-linear-response.md) quantifies the nonuniform density derivative that prevents a bare first-variation shortcut.
+
 ## Physical positive amplitude
 
 Work in the exact reflection/current representation used in the inherited [mass-saturation theorem](../../adjoint-qcd2-sine-law-2/work/mass-saturation.md). Its positive amplitudes are Hilbert–Schmidt fields $P(A)\geq0$, with the normalized Clifford trace retained. Write $\rho(A)=P(A)^2$. The notation $A$ can be used in an unreduced local gauge frame or in the associated holonomy bundle; the two descriptions retain the same covariant derivatives.

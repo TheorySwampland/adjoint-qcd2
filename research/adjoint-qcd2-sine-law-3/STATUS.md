@@ -12,6 +12,8 @@ $$
 
 exists at every fixed rank. Exact positive finite-circle mass splittings are also available. Their density has not been identified with the bulk-first derivative. The current task is nonvanishing and the all-rank sine profile, rather than another construction of those limits or fixed-rank numerical evidence.
 
+Owner subsequently supplied the read-only [research-cache continuation](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/ATTEMPT.md), now listed in the input. Its results at the pinned commit `e2eebb6` are accepted as an additional baseline without extensive rechecking. The [import record](work/cache-baseline.md) preserves their precise scope: exact-ground occupied-scale estimates, local current variance, source/complement moments, and finite-orbit selection results. In particular, its fractional grade moments are not bounds on inverse eigenvalues of the chiral density, and its fixed-rank conclusions are not silently promoted to all ranks.
+
 ## General-rank advance
 
 The [mixed-induction construction](work/sine-structure.md) gives an explicit normalized positive operation on the full local adjoint-fermion algebra. For a current-sector label \(\lambda\), it is a cup compression of opposite alpha inductions,
@@ -67,6 +69,34 @@ $$
 
 The [physical construction](work/endpoint-descent.md) now supplies the reclosure hypotheses of the [upper-bound derivation](work/antisymmetric-cup.md). This is an upper bound, not the conjectured equality. Two dynamical tasks remain: prove \(\beta_0<0\), and show that the cup images minimize the response in their target sectors, or otherwise determine the sector deficits. Competing tangent branches can lower those target responses. The derivation retains the identity term required for an uncentered mass source. Exact scaling makes the displayed finite \(C_N\geq0\) independent of \(g\).
 
+## Physical phase adjoint
+
+The cache's local conditional-expectation-valued adjoint identity now has a [physical gauge realization](work/physical-defect-adjoint.md). The proof retains the actual parallel current transports in the gauge kernels, descends through Gauss, and uses the calibrated relation between winding and electric flux. The [twisted Haar calculation](work/twisted-adjoint.md) handles the central flux factors without assuming that the physical algebra is a matter/flux tensor product. On the inherited separating physical test core, including its phase selectors, this gives
+
+$$
+\mathscr E\bigl(x\Phi_\lambda(y)\bigr)
+=\mathscr E\bigl(\Phi_{\bar\lambda}(x)y\bigr).
+$$
+
+The accepted phase-selector argument therefore gives conjugate-kernel detailed balance on each physical finite fusion orbit:
+
+$$
+\nu(x)K_\lambda(x,y)=\nu(y)K_{\bar\lambda}(y,x).
+$$
+
+This applies at every rank within the inherited continuum/tangent construction. It is stronger than a one-point mass eigenvalue or ordinary spatial reflection positivity. It does not fix the mass-character multiplicity, saturate a Haar atom, or exclude competing orbits.
+
+For \(N\ne3\), a new simple-current orthogonality consequence makes the conditional second moment of the mass response the same in every flux sector of an orbit. For \(N\geq4\) the conditional means also vanish, so the variances agree. The adjoint simple-current fixed point at \(N=3\) and the nonzero possible conditional means at \(N=2\) are retained explicitly. These identities allow the mass function to vanish and supply no positive amplitude by themselves.
+
+The [physical Haar index bound](work/haar-index-bound.md) transports the canonical expectation's completely positive identity summand through the same gauge/flux realization. With \(D_N=\sqrt{\sum_\lambda d_\lambda^2}\), every phase atom satisfies \(\nu(x)\geq D_N^{-1}\), and its conditional weight inside a flux sector is at least \(N/D_N\). This uses a complete-positive canonical-cup decomposition, not just a positive-order index inequality. Combining it with the mass second moment gives, for \(N\geq4\) and \(A=-\beta_0\),
+
+$$
+(A-g\alpha_{N,k})(A-g\alpha_{N,k+s_N})
+\geq A^2\frac{N}{D_N-N}.
+$$
+
+These are physical atom and amplitude constraints. They do not prove atom saturation or a positive lower tension; \(A=0\) remains allowed.
+
 ## Dynamical selection
 
 The new [branch-selection calculation](work/mass-branch-selection.md) gives an observable test for saturation. Write \(A=-\beta_0\), choose an ergodic neutral minimizing phase, and let \(v_k\) be the variance of the ergodic mass responses in its cup output. For \(N\geq3\) and \(A>0\),
@@ -81,6 +111,8 @@ The variance is an ordered, spatially averaged two-point function at fixed bound
 The same note proves that antisymmetric cups already maximize the adjoint mass multiplier among all positive fusion operations with the same N-ality. More one-point fusion identities cannot improve this neutral-state trial bound. A fusion identity for the variance also shows that a deterministic first cup can require a noisy return cup; a deterministic inverse on every phase would be too strong.
 
 The new [source mass-channel calculation](work/source-mass-channel.md) retains the entire finite current–Clifford response matrix, including arbitrary matrix-valued neutral tangent amplitudes. On the source copies carrying the same affine module \(\rho\), that matrix is a unital completely positive image of the original response. Its global neutral stability is therefore automatic and cannot impose sine ratios. The calculation retains the center-resolved leakage matrix and a separate rectangular-current polar comparison for inequivalent affine modules. Neither yields the missing charged-sector minimum or a uniform source gap.
+
+The subsequent [center-resolved calculation](work/center-resolved-mass.md) identifies the antisymmetric source path space with cyclic \(k\)-subsets of \(\mathbb Z_N\), with center action \(\zeta^k\) times subset rotation. In the fundamental source every center character occurs once. The resulting same-sector leakage has an explicit two-occupation formula and gives a genuine improvement of the corresponding scalar-source trial bound when that leakage is nonzero. Within the canonical unitary coset and its reflected sewing convention, the [categorical mass metric](work/categorical-mass-metric.md) gives a sine reciprocity relation, turning the leakage into a positive graph Dirichlet form in the normalized weights \(t_j/\sin(\pi j/N)\). Individual edge magnitudes and connectivity are not all determined; the [cap calculation](work/fundamental-cap-kernel.md) retains the unresolved dual-leg normalization. The categorical metric is not assumed to be the physical current Gram matrix.
 
 The spatially invariant vectors in the actual mass-variance expression can be identified more precisely: stationary ergodic ground disintegration makes them joint zero-energy and zero-momentum vectors. This [cyclic-channel argument](work/null-spectral-bridge.md) uses the inherited physical tangent construction and needs no boost hypothesis. It directs the selection problem toward an additional source ground component, rather than toward ordinary positive-energy excitations.
 
@@ -110,7 +142,21 @@ $$
 
 Here \(p_\pm\) are support tests in the fixed Ramond chart, not newly asserted physical symmetries. The result excludes exact parity support and its Hilbert–Schmidt approximation on the tangent class. It does not classify more general primary codes or control their exterior information. The [local-current estimate](work/local-current-information.md) also shows why finitely many isolated smooth current directions cannot supply the missing bound: at fixed physical width and time their parity leakage can be only \(O((gL)^{-1})\). Those test inputs are not asserted to be tangent states.
 
+Starting from the accepted cache estimate, the [exact-ground moment theorem](work/current-ground-moment.md) now extends fractional inverse-grade control to every rank. For a center-covariant positive Sugawara weight \(D_h\asymp_N1+L_0\), the exact positive current ground satisfies
+
+$$
+\operatorname{Tr}(X_L^2D_h^{-b})
+\leq e^{u_Nb}(1-b)^{-v_N}K^{-2b},
+\qquad 0\leq b<1,\qquad K\asymp_NgL.
+$$
+
+The proof uses the full Cartan family and the finite collection of shifted root grids; it imports the completed Hardy/Schur argument rather than rechecking its rank-two derivation. It does not extend this exact-ground conclusion to arbitrary tangent states or to the critical exponent one.
+
+The [cubic-coordinate calculation](work/primary-code-energy.md) gives \(N-1\) commuting current components of the covariant cubic supercharge, with squared radius equal to its covariant free grade. Their current Ward identity identifies primary intertwiners with joint spectral transport. An exact primary code that reduces these coordinates must kill every detected nonzero current compression, and the actual harmonic electric budget then forces excess density growing as \(g^2\log(gL)\). General approximate codes need not reduce those coordinates. Their complementary leakage and the [two-error/exterior return](work/primary-syndrome-return.md) remain explicit; the result is not a lower bound on arbitrary primary affinity.
+
 The [screening analysis](work/current-primary-screening.md) proves that every ergodic phase in a physical fusion orbit has the same local current/gauge restriction as its input. The [returned-cup entropy bound](work/current-screening-affinity.md) therefore concerns extension information; it is not a primary-flip entropy bound. For an actual global chiral density decomposition, postselection cannot increase the probability-weighted primary Gram. Equality of bulk local restrictions alone does not identify that full chiral density, so these statements are kept distinct.
+
+The [current-ground restriction estimate](work/current-ground-restriction.md) uses the actual Coulomb kernel to control the modular/Wigner–Yanase convexity defect of every fixed physical current packet. That defect vanishes between any pair of scalar tangent families. Its [exact positive remainder](work/current-convexity-defect.md) gives faithful finite-circle rigidity, but thermodynamic supports can separate in the global current commutant. Local current-state uniqueness and a primary information deficit do not follow from the vanishing defect alone.
 
 The [Clifford-correlated variation](work/neutral-mass-instability.md) proves an all-rank obstruction to a stronger scalar shortcut. For every \(N\geq3\), an actual neutral finite-energy zero-mode amplitude can improve its mass Gram linearly through Clifford correlations while its root-mean-square scalar replacement changes only quadratically. These amplitudes are not shown to be tangent. The inherited scalar witness criterion for **nonvanishing** remains valid, but an exact scalar replacement of the optimized bulk minimum needs additional dynamics and cannot follow from the CAR alone.
 
@@ -127,6 +173,10 @@ $$
 $$
 
 Here \(K_N,b_N>0\) are packet-estimate constants, not the proposed sine coefficient. For each \(t>0\), the physical band \(Q(t)\) is fixed before the circumference limit. This is a constructive energy–Gram tradeoff, including the changed correlations and physical gauge domain. Its guaranteed witness vanishes as the excess-density allowance tends to zero. It therefore does not prove a nonzero tangent response. No off-tangent identification with the renormalized derivative or strict finite-mass quadratic energy gain is inferred.
+
+The [stationarity continuation](work/primary-refresh-stationarity.md) bounds the complete exterior electric contraction loss for an actual ground input by \(O_N(gt)\), and gives a finite initial exterior susceptibility. A [finite-difference response estimate](work/refresh-linear-response.md) identifies the boundary layer that prevents a formal finite-circle derivative from being used uniformly when primary affinity becomes small. The accepted grade inverse moments do not control the density eigenvalues in that derivative.
+
+The [cooling construction](work/refresh-cooling.md) now produces actual neutral scalar tangent families from a fixed nonzero refresh, with an explicit heat-normalization and energy-density bound. What is missing is retention of a positive fixed-band Gram during this cooling. Its evolution is recorded with the unsigned covariance intact; imaginary-time positivity is not being treated as mass monotonicity.
 
 ## Complementary result
 
@@ -154,6 +204,6 @@ Here \(K_N,b_N>0\) are packet-estimate constants, not the proposed sine coeffici
 
 ## Next direction
 
-The immediate targets are dynamical. For nonvanishing, the constructed \(\sqrt t\) witness must be strengthened to survive vanishing excess energy density, or replaced by a strict binary information deficit directly on a tangent family. General primary/exterior information must be retained rather than only oscillator parity. For the profile, control the center-resolved mass coupling to additional source ground vectors and prove that the relevant cup outputs reach a minimizing phase in each target sector. The automatic same-module completely positive contraction is not that selection estimate. A source-specific result is sufficient; a uniform gap for the entire theory is not required by these formulations.
+The immediate targets are dynamical. For nonvanishing, prove a positive fixed-band Gram along the explicitly cooled, fixed-refresh tangent family, or obtain a strict binary information deficit directly on another tangent family. General primary/exterior information and cubic-coordinate complement leakage must be retained rather than only oscillator parity. For the profile, evaluate the remaining oriented source cap, control its center-resolved mass coupling to additional source ground vectors, and prove that the relevant cup outputs reach a minimizing phase in each target sector. Detailed balance and the automatic same-module complete-order bound do not establish that selection. A source-specific result is sufficient; a uniform gap for the entire theory is not required by these formulations.
 
-The physical source and output endpoint construction should be retained rather than reopened without new evidence. Another computation of category minima, a fixed-small-rank example, or positivity of an abstract finite Markov kernel would not address the remaining gaps. No numerical Hamiltonian diagonalization or tension fitting was used. The entry, supplied input, preceding units, and repository guide are unchanged.
+The physical source and output endpoint construction should be retained rather than reopened without new evidence. Another computation of category minima, a fixed-small-rank example, or positivity of an abstract finite Markov kernel would not address the remaining gaps. No numerical Hamiltonian diagonalization or tension fitting was used. No research edit was made to the entry, Owner's supplied input, the read-only cache, the preceding units, or the repository guide.
