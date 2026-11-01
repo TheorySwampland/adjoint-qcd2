@@ -2,6 +2,8 @@
 
 Status: a conditional reclosure theorem, together with local matter and complementary-current estimates that do not require its missing hypothesis. The actual induced source does not yet have the required independent cut-endpoint group action or its center calibration. The mechanical associated bundle in [source-bundle.md](source-bundle.md) does not supply them. Consequently this note does not construct a physical charged tangent map. If that endpoint extension is established, the local energy estimates below give ordinary periodic reclosure at bounded cost without a global exotic fermion mode expansion.
 
+Follow-up: [interval-gauge.md](interval-gauge.md) and [endpoint-descent.md](endpoint-descent.md) use a different sufficient construction. Genuine output anchor groups arise directly from the two circle gauge actions, and the retained-core normalizer fixes the actual target electric center. Differentiating those groups in the same local frame supplies the endpoint formulas and moments required by the estimates here. The independent exotic *input* endpoint extension in this note remains unconstructed; it is bypassed, rather than assumed in the resulting physical tangent maps.
+
 ## Source datum
 
 Fix $N$, $g>0$, and a collar width $\ell$ of order $g^{-1}$. Let the source circle have length $L$ and one marked point $p$. The required source data are:

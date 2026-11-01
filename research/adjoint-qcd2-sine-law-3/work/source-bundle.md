@@ -2,6 +2,8 @@
 
 Status: a construction of a massless auxiliary based-gauge source bundle and a closed current/rotor form, using the all-rank punctured cup in [sine-structure.md](sine-structure.md). The cup is parallel for the associated electric connection and intertwines that closed source form exactly. Identification of its calibrated center lift with the N-ality of an actual cut-arc electric endpoint is still missing. That additional identification, together with physical reclosure, is required before this auxiliary form supplies a charged channel in the stipulated model. The derivation and its inherited current-form identification await later independent review.
 
+Follow-up: [interval-gauge.md](interval-gauge.md) and [endpoint-descent.md](endpoint-descent.md) bypass the isolated input-endpoint extension considered below. They construct genuine *output* anchor groups from two circle gauge actions, identify the ordinary target center through a retained-core winding normalizer, and differentiate the same output groups for the Casimir and reclosure estimate. The based-loop quotient obstruction remains valid; it is not being declared solved by mechanical parallel transport.
+
 ## Input
 
 Fix $N\geq2$. Use the current convention

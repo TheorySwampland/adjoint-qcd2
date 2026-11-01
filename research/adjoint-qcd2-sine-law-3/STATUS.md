@@ -1,6 +1,6 @@
 # Research status
 
-Updated: 2026-11-01. The [specified proposition](input/66-adjoint-qcd2-sine-law.md) remains **unresolved**. The exploration has begun with a general-rank positive mass-loop construction and an auxiliary gauge-current form. Neither a strictly positive bulk coefficient nor equality with the sine profile has been established. The new derivations await independent review.
+Updated: 2026-11-01. The [specified proposition](input/66-adjoint-qcd2-sine-law.md) remains **unresolved**. The new general-rank physical mass cups give a sine upper bound for the established bulk coefficients, within the inherited continuum construction. A positive overall amplitude and equality with that bound remain unproved. The new derivations await independent review.
 
 ## Starting point
 
@@ -40,19 +40,23 @@ $$
 =\bigoplus_{j=0}^{\min(k,N-k)}(\omega_j+\omega_{N-j}).
 $$
 
-These are local-algebra and representation results for every rank. Passing from separately smeared fermions to the physical mass-response density, and from the matter winding character to a physical charged operation, remain distinct steps.
+These are local-algebra and representation results for every rank. The new output construction below supplies their physical charged realization and passes the separately smeared mass identity to the complete bulk tangent class.
 
-## Source and physical boundary
+## Physical source construction
 
 The [source bundle](work/source-bundle.md) equips the induced current representation with the associated connection determined by the input electric metric. The bounded cup is parallel for this connection. A representation-independent Sugawara estimate controls the renormalized hard Coulomb tail, so the auxiliary current/rotor form is closed and semibounded with the same ultraviolet scalar as the input. This supplies an exact form intertwiner into an auxiliary source and a lower bound for a fixed-length current complement.
 
-An auxiliary winding character alone does not identify the electric boundary N-ality at a cut. The missing datum is an interval gauge-electric realization with genuine endpoint SU(N) actions, their multiplication law, and the center character required by the stipulated link sectors. A based-loop representation and its connection do not automatically provide that extension. Consequently the source form result does not yet establish a physical charged tangent map.
+An auxiliary winding character alone does not identify the electric boundary N-ality at a cut. The first batch isolated an operator-valued path cocycle that prevents automatically descending a based-loop representation to independent input endpoints. The new [output gauge construction](work/interval-gauge.md) bypasses that descent. It pulls back the genuine global color actions of two source circles through the exact Haar coordinate surgery, producing the actual output anchor groups directly.
 
-The [reclosure analysis](work/source-reclosure.md) develops the local CAR and stress estimate needed after that endpoint realization. Fixed-collar localization into an ordinary workspace avoids assuming an ordinary global fermion mode expansion for the exotic source. Its physical gauge-sewing conclusion retains the endpoint lift and its Casimir/mean-electric bounds as explicit requirements.
+The center calibration is tied to the original regulator: a nonliftable PSU(N) gauge transformation differs from an ordinary site gauge transformation by a center multiplication on the cut link. Place its bounded matter normalizer inside the retained long core. The surgery preserves that actual operator and the associated holonomy change, so each source center becomes the canonical electric center on its target arc. Equal source labels then make the genuine endpoint source representations center neutral. No complementary winding character is discarded or freely rephased.
 
-## Conditional sine bound
+The [endpoint descent](work/endpoint-descent.md) differentiates these same output group actions with their covariant CAR frame. Local Gauss cancellation expresses the true compact generators as smooth electric averages and mixed currents. The [collar construction](work/endpoint-moment.md) and [ordinary workspace estimate](work/source-reclosure.md) bound their Casimir moments uniformly in circumference. Retaining the complete short complementary current form gives the common-scalar cancellation; the inherited local absorption channel then closes the target into the stipulated ordinary periodic sector at bounded energy cost.
 
-Let \(\beta_q\) be the minimum centered physical mass-response density over the complete bulk tangent class in sector \(q\), with \(\alpha_{N,q}=(\beta_q-\beta_0)/g\). If the constructed cups admit normalized physical reclosure on that class and retain their mass identity, a neutral minimizing state gives a trial state in sector \(k\). Therefore
+Thus a charge-\(k\) cup maps the entire massless bulk tangent class in sector \(q\) to sector \(q+k\), with an \(O(1)\) energy cost and fixed length shift. It preserves the long-core local algebra. The physical-band source theorem consequently gives its centered mass-response multiplier \(r_{N,k}\) in the required bulk order. This construction does not give an exact charged map within the finite-circle ground space, and does not interchange that ground derivative with the bulk derivative.
+
+## Physical sine bound
+
+Let \(\beta_q\) be the minimum centered physical mass-response density over the complete bulk tangent class in sector \(q\), with \(\alpha_{N,q}=(\beta_q-\beta_0)/g\). The physical cups send a neutral minimizing state to an admissible trial state in sector \(k\). Therefore
 
 $$
 \boxed{\quad
@@ -61,7 +65,29 @@ $$
 \quad}
 $$
 
-This is presently a **conditional upper bound**. It identifies two further dynamical tasks even after physical reclosure: prove \(\beta_0<0\), and show that the cup images minimize the response in their target sectors. Competing tangent branches can lower those target responses. The positive local operation supplies neither the missing lower bound nor saturation. The [derivation](work/antisymmetric-cup.md) also retains the identity term required when using an uncentered mass source.
+The [physical construction](work/endpoint-descent.md) now supplies the reclosure hypotheses of the [upper-bound derivation](work/antisymmetric-cup.md). This is an upper bound, not the conjectured equality. Two dynamical tasks remain: prove \(\beta_0<0\), and show that the cup images minimize the response in their target sectors, or otherwise determine the sector deficits. Competing tangent branches can lower those target responses. The derivation retains the identity term required for an uncentered mass source. Exact scaling makes the displayed finite \(C_N\geq0\) independent of \(g\).
+
+## Dynamical selection
+
+The new [branch-selection calculation](work/mass-branch-selection.md) gives an observable test for saturation. Write \(A=-\beta_0\), choose an ergodic neutral minimizing phase, and let \(v_k\) be the variance of the ergodic mass responses in its cup output. For \(N\geq3\) and \(A>0\),
+
+$$
+\alpha_{N,k}\leq C_N\sin\frac{\pi k}{N}
+-\frac{v_k}{gA(1+r_{N,k})}.
+$$
+
+The variance is an ordered, spatially averaged two-point function at fixed bounded mass band, followed by band removal. Equivalently it is the squared mass-channel coupling from the cup image to additional translation-invariant source vectors. Its value is not known. Zero variance at neutral minima and intersection of cup outputs with each target minimizing face would establish saturation; neither follows from the one-point Ward identity. A strict envelope deficit alone would not refute the problem, whose coefficient \(c_N\) is unspecified.
+
+The same note proves that antisymmetric cups already maximize the adjoint mass multiplier among all positive fusion operations with the same N-ality. More one-point fusion identities cannot improve this neutral-state trial bound. A fusion identity for the variance also shows that a deterministic first cup can require a noisy return cup; a deterministic inverse on every phase would be too strong.
+
+For nonvanishing, the new [primary-affinity theorem](work/primary-affinity.md) replaces a global relative-entropy bound by a strict binary information deficit. For a normalized Majorana involution \(U\), chiral density \(\rho\), and \(\chi=D(\rho\Vert(\rho+U\rho U)/2)\),
+
+$$
+\Gamma=\operatorname{Tr}\sqrt\rho\,U\sqrt\rho\,U
+\geq2e^{-\chi}-1,\qquad 0\leq\chi\leq\log2.
+$$
+
+A local inner/collar factorization gives \(\chi_{\rm full}\leq\chi_{AB}+I_\rho(A:C\mid B)\), with an exact sharper expression using the exterior information about the single primary flip. The all-rank Clifford identity identifies \(\Gamma\) with the actual scalar-current mass Gram witness; holonomy is conditioned before averaging. A uniform strict deficit for one tangent family would prove a nonzero neutral response. The needed dynamical information bound is still missing.
 
 ## Complementary result
 
@@ -80,14 +106,14 @@ This is presently a **conditional upper bound**. It identifies two further dynam
 | Finite nonnegative first mass coefficient | Accepted preceding-unit result |
 | General-rank positive local mass-loop operation | New explicit mixed-induction construction |
 | Auxiliary source connection and closed current form | New construction with inherited input-form identification |
-| Actual cut-interval electric sector and physical reclosure | Endpoint gauge-electric extension remains open |
-| Sine upper envelope for the specified tension | Conditional on physical tangent maps and mass matching |
+| Actual output electric sector and physical reclosure | New output-anchor construction, retained-core center calibration, and bounded-cost absorption; awaits review |
+| Sine upper envelope for the specified coefficient | New physical tangent-map derivation within the inherited continuum framework |
 | Nonzero common amplitude | Open |
 | Sine equality across every flux sector | Open; target-minimizer saturation or another lower bound is needed |
 | Strict positive tension on a small-mass interval | Would follow from positive sine slopes; still open |
 
 ## Next direction
 
-The immediate constructive target is a two-cut Wilson–CAR realization of the induced source. It must cancel the based-loop cocycle in the endpoint group multiplication, identify the endpoint central action with the original electric flux, and control the resulting compact source Casimirs. The current-form and local-workspace estimates already available should be retained in that construction.
+The immediate targets are dynamical. For nonvanishing, seek a strict binary entropy deficit at a fixed physical packet scale on one scalar-current tangent family, with the source-specific exterior leakage retained. For the profile, estimate the mass channel into additional invariant source vectors and prove that the relevant cup outputs reach a minimizing phase in each target sector. A source-specific estimate is sufficient; a uniform gap for the entire theory is not required by these formulations.
 
-The separate dynamical targets remain a nonzero neutral mass witness and a bound excluding target-sector branches below the cup images. Another computation of category minima, a fixed-small-rank example, or positivity of an abstract finite Markov kernel would not address those gaps. No numerical Hamiltonian diagonalization or tension fitting was used in this batch. The entry, supplied input, preceding units, and repository guide are unchanged.
+The physical source and output endpoint construction should be retained rather than reopened without new evidence. Another computation of category minima, a fixed-small-rank example, or positivity of an abstract finite Markov kernel would not address the remaining gaps. No numerical Hamiltonian diagonalization or tension fitting was used. The entry, supplied input, preceding units, and repository guide are unchanged.

@@ -1,6 +1,6 @@
 # All-rank positive mass-loop operation
 
-Status: new analytic construction, 2026-11-01; awaiting independent review. Mixed alpha induction constructs the normalized fundamental loop as a positive local operation on the full adjoint-fermion algebra for every \(N\geq2\). Its matter source has an explicit finite current-module envelope and the calibrated center-winding character. This removes the rank-specific positive-character identification left open in the preceding unit. It does not yet give a physical charged tangent map, a nonzero bulk mass response, or the sine law.
+Status: new analytic construction, 2026-11-01; awaiting independent review. Mixed alpha induction constructs the normalized fundamental loop as a positive local operation on the full adjoint-fermion algebra for every \(N\geq2\). Its matter source has an explicit finite current-module envelope and the calibrated center-winding character. This removes the rank-specific positive-character identification left open in the preceding unit. Physical charged tangent maps are constructed separately in [endpoint-descent.md](endpoint-descent.md). A nonzero bulk mass response and sine-law equality remain unresolved.
 
 ## Inherited boundary
 
@@ -312,6 +312,6 @@ The local UCP mass multiplier (13) does not by itself prove the physical matrix 
 
 ## Remaining task
 
-The present advance supplies, at every rank, the positive full-fermion operation, a bounded normalized punctured matter cup, the finite current-circle envelope, and the calibrated matter winding character. The next analytic target is its source gauge-electric realization with a fixed-collar energy estimate and reclosure into the stipulated regulator sector. Even after that target, positive normalized fusion and the mass eigenvalue need not select a unique physical phase module. A proof of the sine profile must control those competing tangent branches and a nonzero mass amplitude. No conclusion \(\alpha_{N,k}>0\), and no value of \(c_N\), is claimed here.
+The present advance supplies, at every rank, the positive full-fermion operation, a bounded normalized punctured matter cup, the finite current-circle envelope, and the calibrated matter winding character. The subsequent [source and output construction](endpoint-descent.md) supplies its physical reclosure with a fixed-collar energy estimate. Positive normalized fusion and the mass eigenvalue still do not select a unique physical phase module. A proof of the sine profile must control competing tangent branches and a nonzero mass amplitude. No conclusion \(\alpha_{N,k}>0\), and no value of \(c_N\), is claimed here.
 
 The follow-up [antisymmetric cup calculation](antisymmetric-cup.md) applies the same construction to every \(\omega_k\). Its exact mass coefficient is \(1-2\tan(\pi/(2N))\sin(\pi k/N)\), with winding character \(\zeta^k\). If these operations admit physical tangent reclosure, they give a sine upper envelope in terms of the centered neutral response; saturation remains a separate dynamical requirement.

@@ -1,6 +1,6 @@
 # Antisymmetric cup and the sine upper envelope
 
-Status: new all-rank character and positive-operation calculation, 2026-11-01; awaiting independent review. Every antisymmetric fundamental weight supplies a positive full-fermion cup with a sine-dependent mass coefficient. If these cups admit physical reclosure on the complete bulk tangent class, they imply a sine upper bound for the tension coefficient in terms of the neutral condensate. The physical reclosure and saturation of this bound remain unproved.
+Status: new all-rank character and positive-operation calculation, 2026-11-01; awaiting independent review. Every antisymmetric fundamental weight supplies a positive full-fermion cup with a sine-dependent mass coefficient. The subsequent [output endpoint construction](endpoint-descent.md) supplies physical reclosure and mass matching on the complete bulk tangent class within the inherited continuum framework. Thus the sufficient hypotheses below now give a physical sine upper bound in terms of the neutral condensate. Its saturation and a nonzero amplitude remain unproved.
 
 ## Character calculation
 
@@ -161,7 +161,7 @@ $$
 \tag{13}
 $$
 
-Thus the matter transition character is \(q\mapsto\zeta^{kq}\). It is compatible with the periodic coroot relation because \((\zeta^k)^N=1\). The physical gauge-electric realization of this character and finite-cost reclosure remain additional obligations.
+Thus the matter transition character is \(q\mapsto\zeta^{kq}\). It is compatible with the periodic coroot relation because \((\zeta^k)^N=1\). The physical gauge-electric realization of this character and finite-cost reclosure are additional steps, supplied by [endpoint-descent.md](endpoint-descent.md).
 
 ## Conditional tangent consequence
 
@@ -232,4 +232,4 @@ The coefficient in (18) is then \(-2(\beta_{\mathrm u,0}-b)\tan(\pi/(2N))/g\). T
 
 Equation (18) is a conditional upper envelope. If the centered neutral response vanishes, it would force every first tension coefficient to vanish. A nonzero negative neutral response allows a positive upper envelope but does not force sector separation. Equality requires proving that the cup image of a neutral minimizing tangent is itself minimizing in each target sector, or an equivalent lower bound excluding competing tangent branches. The local character calculation supplies no such minimizing property.
 
-The established part of this note is (5)–(13): all-rank local positive cups, their finite current envelopes, and their calibrated matter characters. Equations (17)–(19) are rigorous consequences of the explicit physical tangent-map hypotheses (15)–(16), which remain to be established for these cups.
+The established local part of this note is (5)–(13): all-rank positive cups, their finite current envelopes, and their calibrated matter characters. Equations (17)–(19) follow from the explicit physical tangent-map hypotheses (15)–(16). The [subsequent construction](endpoint-descent.md) now supplies those hypotheses; it does not supply saturation or neutral nonvanishing.
