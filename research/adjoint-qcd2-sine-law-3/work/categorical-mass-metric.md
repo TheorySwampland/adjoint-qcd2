@@ -1,6 +1,6 @@
 # Categorical Ramond mass metric
 
-Date: 2026-11-01. Status: a derivation inside the canonical unitary conformal-embedding spin TQFT, with its standard reflected sewing convention. It does not identify the gauge theory with that TQFT. It identifies the metric of the categorical mass insertion in the same Cartan-normalized branching basis used by the physical current calculation, and gives an exact reciprocity relation for the fundamental cup column. Nonvanishing of the off-diagonal cup coefficients is not proved here. The categorical sewing identification described below is a load-bearing input and should remain visible when this result is used.
+Date: 2026-11-01. Status: a derivation inside the canonical unitary conformal-embedding spin TQFT, with its standard reflected sewing convention. It does not identify the gauge theory with that TQFT. It identifies the metric of the categorical mass insertion in the same Cartan-normalized branching basis used by the physical current calculation, and gives an exact reciprocity relation for the fundamental cup column. The subsequent oriented-mass-cap.md proves nonvanishing of reflected coefficient pairs and folded connectivity; individual oriented coefficients remain unevaluated. The categorical sewing identification described below is a load-bearing input and should remain visible when this result is used.
 
 ## Algebraic input
 
@@ -132,7 +132,7 @@ $$
 \tag{9}
 $$
 
-This is a reciprocity relation, including the possibility that both sides vanish. It does not prove any individual off-diagonal coefficient nonzero. In particular, one cannot divide the two coefficients without that additional input. A connected set of nonzero coefficient pairs would make zero physical leakage force the sine ray, but its nonvanishing still requires an explicit recoupling calculation or another algebraic argument.
+This is a reciprocity relation, including the possibility that both sides vanish. It does not by itself prove any individual off-diagonal coefficient nonzero, and one must not divide by an unproved nonzero coefficient. The subsequent [oriented mass-cap theorem](oriented-mass-cap.md) supplies the required nonzero reflected-pair bound without evaluating individual coefficients.
 
 There is a useful weighted-graph formulation that does not divide by an unknown coefficient. Put
 
@@ -150,10 +150,10 @@ t_v c_{N-v,u}-t_u c_{N-u,v}
 \tag{11}
 $$
 
-The squared pair-leakage norm is therefore a positive graph Dirichlet form in the ratios \(t_u/s_u\), with edge weights \(|d_{uv}|^2\), up to the common Clifford normalization factor. Zero leakage makes these ratios constant on every connected component of the nonzero-edge graph. The conjugation constraint identifies \(u\) with \(N-u\). Connectivity after those identifications would force a single sine ray. Neither connectivity nor any individual nonzero edge is assumed here.
+The squared pair-leakage norm is therefore a positive graph Dirichlet form in the ratios \(t_u/s_u\), with edge weights \(|d_{uv}|^2\), up to the common Clifford normalization factor. Zero leakage makes these ratios constant on every connected component of the nonzero-edge graph. The conjugation constraint identifies \(u\) with \(N-u\). The oriented mass-cap theorem now proves that the graph after those identifications is complete, and gives a quantitative bound. Thus zero scalar-source leakage forces a single sine ray under the reflected-sewing premise used here.
 
 ## Scope
 
 The physical mass Gram matrix remains dynamical. Equation (6) fixes the categorical pairing, not the physical current-state expectation. Equation (9) constrains the recoupling constants because those constants are shared by the two representations. It does not establish nonzero physical mass overlap, deterministic physical cup output, or exhaustion of target-sector minimizing phases.
 
-The construction also leaves the precise oriented Hecke cap calculation useful: it can prove that the coefficient pairs in (9) are nonzero and fix their phases. The known two-fundamental cap kernel and its Fourier spectrum must not be substituted for that remaining diagram identification.
+The oriented mass-cap theorem uses the fundamental–adjoint monodromy's exact Hermitian part and a typed Yang–Baxter identity, retaining the conjugate cup phase. It proves the reflected-pair nonzero statement needed for rigidity. The separate two-fundamental cap kernel is not substituted for an individual mass coefficient. The resulting [charged-cup stationarity criterion](center-resolved-mass.md#charged-stationarity-is-the-relevant-premise) remains distinct from automatic global neutral stability and does not identify the physical Gram matrix with the categorical one.

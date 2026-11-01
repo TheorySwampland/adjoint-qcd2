@@ -1,6 +1,6 @@
 # Center resolution of the induced mass matrix
 
-Status: new all-rank center decomposition and sector trial estimate, 2026-11-01; awaiting independent review. The antisymmetric source-current multiplicity has an explicit cyclic-subset center action. For the fundamental cup, each center character occurs once. This determines the source mass block and removes its scalar-vacuum leakage exactly. Combining that selection rule with the categorical pairing calculation gives a positive Dirichlet form in the ratios \(t_j/\sin(\pi j/N)\), and an improved charged-sector trial bound. The individual nonzero edge weights and their connectivity remain unresolved. Scalar-current inputs are kept distinct from the general matrix-valued neutral minimum.
+Status: new all-rank center decomposition, source rigidity, and sector trial estimate, 2026-11-01; awaiting independent review. The antisymmetric source-current multiplicity has an explicit cyclic-subset center action. For the fundamental cup, each center character occurs once. This determines the source mass block and removes its scalar-vacuum leakage exactly. The subsequent oriented-cap theorem makes the leakage coercive in the deviation of \(t_j/\sin(\pi j/N)\) from a constant. Consequently stationarity of the charged scalar cup forces sine weights. Global neutral stability does not imply that stationarity. Scalar-current inputs are kept distinct from the general matrix-valued neutral minimum.
 
 ## Input
 
@@ -265,9 +265,42 @@ $$
 \tag{21}
 $$
 
-Thus this source leakage is a graph Dirichlet form in the physical sine-normalized weights. In particular it vanishes on the sine ray. The converse requires connectivity through nonzero \(d_{uv}\), after the exact charge-conjugation relations are imposed. Neither a nonzero edge nor connectivity is inferred merely from (20).
+Thus this source leakage is a graph Dirichlet form in the physical sine-normalized weights. In particular it vanishes on the sine ray.
 
-The [fundamental cap calculation](fundamental-cap-kernel.md) gives evaluated all-rank Hecke caps and a quantum-dimension kernel with Fourier eigenvalues proportional to \(-s_j\). It is useful input for evaluating \(d_{uv}\), but the oriented dual-leg rotation relating those caps to (13) has not yet been completed. Substituting that different cap kernel for \(|d_{uv}|^2\) would be unjustified.
+The new [oriented mass cap](oriented-mass-cap.md) proves the additional nonzero bound needed for the converse. With \(\theta=\pi/(2N)\), it retains both monodromy orientations and proves
+
+$$
+|d_{uv}|^2+|d_{-u,-v}|^2
+\geq8\sin^4\theta\,s_us_v
+\qquad(u\ne v,\ u+v\not\equiv0\pmod N).
+\tag{21a}
+$$
+
+Thus the graph is complete after the exact identification \(u\sim N-u\). Individual oriented edge weights may still vanish; the reflected pair cannot. Summing the reflected pairs in (21) gives the quantitative estimate
+
+$$
+\boxed{\displaystyle
+\mathcal L_\rho(t)
+\geq\sin^4\theta\left[
+C\sum_j\frac{t_j^2}{s_j}-T^2
+\right]
+=\sin^4\theta\,C
+\sum_j\frac{(t_j-\eta s_j)^2}{s_j},}
+\tag{21b}
+$$
+
+where \(C=\cot\theta=\sum_js_j\), \(T=\sum_jt_j=2a\), and \(\eta=T/C\). In particular,
+
+$$
+\boxed{\mathcal L_\rho(t)=0
+\quad\Longleftrightarrow\quad
+t_j=\eta\sin(\pi j/N)\ \text{for every }j.}
+\tag{21c}
+$$
+
+The one-conjugation-class cases are included: their center-compatible weight space already is one dimensional. Equations (21a)–(21c) retain the reflected categorical pairing premise used in (20). They do not set the physical Gram matrix equal to that pairing.
+
+The separate [fundamental cap calculation](fundamental-cap-kernel.md) gives evaluated parallel Hecke caps. Those caps are not substituted for \(|d_{uv}|^2\). The oriented proof instead uses the exact Hermitian part of fundamental–adjoint monodromy and a typed Yang–Baxter identification of its inverse orientation, including the cup phase.
 
 ## A stronger charged-sector trial bound
 
@@ -285,6 +318,34 @@ $$
 
 This improves the one-point trial value whenever the explicitly resolved leakage is nonzero. It is an exact finite mass-matrix bound; it requires no inference from a spectral gap.
 
+Inserting (21b) makes this a strict shape-dependent improvement:
+
+$$
+\boxed{\displaystyle
+b_{1,\rho}(t)
+\leq-r_1a
+-\frac{\sin^4\theta\,C}{a(1+r_1)}
+\sum_j\frac{(t_j-\eta s_j)^2}{s_j}.}
+\tag{22a}
+$$
+
+For the actual cup-to-minimum defect
+\(\delta_\rho=-r_1a-b_{1,\rho}(t)\geq0\), set
+\(\varepsilon^2=C\sum_jt_j^2/(T^2s_j)-1\). Then
+
+$$
+\boxed{\displaystyle
+\frac{\delta_\rho}{a}
+\geq\frac{4\sin^4\theta}{1+r_1}\varepsilon^2,
+\qquad
+\sum_j\left|\frac{t_j}{T}-\frac{s_j}{C}\right|
+\leq
+\sqrt{\frac{(1+r_1)\delta_\rho}{4a\sin^4\theta}}.}
+\tag{22b}
+$$
+
+The second inequality uses weighted Cauchy–Schwarz. This controls the scalar weight profile when the charged cup defect is small, at fixed rank.
+
 Now take a normalized scalar positive current tangent family with
 \(t_j(L)/L\to\kappa_j\) along a subsequence and
 \(a/L\to A_X>0\), in the inherited ordered physical-band limit. Its repeated-current source vectors have the same massless energy and moments, so the established source reclosure supplies actual target tangent trials. Equation (22) yields
@@ -299,10 +360,52 @@ $$
 
 Here \(A_X\leq-\beta_0\). Equality with the optimized neutral amplitude is not assumed at general rank. Thus (23) is a stronger bound from this particular microscopic tangent family; it need not improve the already optimized neutral upper envelope.
 
+Its explicit correction is at least
+
+$$
+\frac{\sin^4\theta}{A_X(1+r_1)}
+\left[C\sum_j\frac{\kappa_j^2}{s_j}
+-\left(\sum_j\kappa_j\right)^2\right].
+\tag{23a}
+$$
+
+Writing \(A=-\beta_0\), this scalar-family estimate beats the optimized neutral cup mean \(-r_1A\) only when the correction in (23) is larger than \(r_1(A-A_X)\). No exact higher-rank scalar minimizing reduction is assumed.
+
 For a general positive matrix amplitude, use (11)–(12) and its full current-component response matrix instead. The same elementary spectral-variance bound applies to its cup vector inside the correct sector, with the actual matrix variance and upper spectral bound. Formula (21) is the scalar specialization and is not promoted to an expression for that general matrix variance.
+
+## Charged stationarity is the relevant premise
+
+Let \(\psi=e_1\otimes\Omega\), \(\mu=-r_1a\), and suppose \(\mathcal L_\rho(t)>0\). The normalized direction
+
+$$
+w=\frac{(M_{1,1}-\mu)\psi}{\sqrt{\mathcal L_\rho(t)}}
+$$
+
+is orthogonal to \(\psi\), has the same actual center and parity, and remains in the same current-amplitude block. For
+\(\psi_\epsilon=(\psi-\epsilon w)/\sqrt{1+\epsilon^2}\),
+
+$$
+\left.\frac{d}{d\epsilon}
+\langle\psi_\epsilon,M_{1,1}\psi_\epsilon\rangle
+\right|_{\epsilon=0}
+=-2\sqrt{\mathcal L_\rho(t)}<0.
+\tag{24}
+$$
+
+These source vectors have identical massless current and rotor energy. On a tangent family their reclosed physical vectors have the same vanishing excess density, with only the established bounded collar cost. Consequently a scalar charged cup that is stationary under these allowed mass-response variations must have \(\mathcal L_\rho(t)=0\), and (21c) forces the sine ray. If \(a/L\to A_X>0\), an asymptotic stationarity residual \(L^{-1}\|(M_{1,1}-\mu)\psi\|\to0\) forces the corresponding normalized shape error to vanish. A vanishing amplitude supplies no normalized shape conclusion.
+
+This stationarity is a condition on the *charged cup image*. The global neutral no-improvement inequality
+
+$$
+M_{\mathrm s}(t)\geq-aI
+$$
+
+holds automatically for every positive \(t\), by [complete order domination](source-mass-channel.md). It is compatible with a nonzero direction (24), because the cup mean \(-r_1a\) lies above \(-a\). Thus global neutral stability does not force sine weights.
+
+Conversely, sine weights make this particular cup vector an eigenvector. That alone does not prove it is the lowest vector in the sector, or exclude another physical tangent branch with a lower response. Even stationarity of a scalar fundamental cup does not establish minimization of every antisymmetric cup. The conjecture's coefficient is unspecified, so an envelope deficit does not by itself refute a sine profile with a smaller coefficient.
 
 ## Remaining calculation
 
-The center representation, every block projector, and the allowed fundamental pair-leakage channels are now explicit at arbitrary rank. Canonical reflected sewing supplies the sine-weighted reciprocity, and the resulting sector trial inequality is (22)–(23).
+The center representation, every block projector, and the allowed fundamental pair-leakage channels are explicit at arbitrary rank. Canonical reflected sewing supplies the sine-weighted reciprocity, and the oriented cap supplies folded completeness and the quantitative rigidity (21b). The resulting sector trial and stability estimates are (22)–(24).
 
-What is still missing is quantitative physical selection. The off-diagonal recoupling edge magnitudes require the correct dual-leg cap calculation. Even a connected positive graph would only turn zero leakage into a sine-weight condition for scalar inputs; zero physical leakage, a minimizing scalar representation at general rank, and coverage of target minima are not established. The full matrix-valued response and inequivalent-current source ground channels remain present. No equality of the physical coefficients or nonzero common coefficient is claimed.
+What is still missing is physical charged-cup stationarity or minimization, an appropriate treatment of the general matrix-valued neutral optimum, and exclusion of competing target minima. Individual oriented recoupling coefficients remain unevaluated, but they are no longer needed for folded connectivity or the stated coercive bound. The full matrix-valued response and inequivalent-current source ground channels remain present. No equality of the physical coefficients or nonzero common coefficient is claimed.

@@ -2,6 +2,8 @@
 
 Status: normalized imaginary-time evolution turns a fixed-density packet refresh into an actual neutral scalar-current tangent family, with an explicit energy-density bound and no spectral-gap assumption. The argument retains the physical gauge domain and the common scalar convention. It does not prove that the created primary Gram survives cooling. The exact Gram evolution and the available energy-speed estimate expose that remaining dynamical issue.
 
+Follow-up: the [ground-normalized pairing](doob-primary-pairing.md) identifies the primary Gram as a ratio of positive two-leg functionals and proves a quantitative conditional-amplification constraint on the actual refreshed family. The [electric heat calculation](electric-mass-heat.md) retains the physical band's electric edge/connection leakage. These results do not provide the missing nondecaying lower bound.
+
 ## Input and the empty refresh branch
 
 Let $X_L\geq0$ be the normalized unique current-factor ground amplitude at fixed $N,L,g$, and put
