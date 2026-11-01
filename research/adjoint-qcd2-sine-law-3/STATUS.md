@@ -80,6 +80,10 @@ The variance is an ordered, spatially averaged two-point function at fixed bound
 
 The same note proves that antisymmetric cups already maximize the adjoint mass multiplier among all positive fusion operations with the same N-ality. More one-point fusion identities cannot improve this neutral-state trial bound. A fusion identity for the variance also shows that a deterministic first cup can require a noisy return cup; a deterministic inverse on every phase would be too strong.
 
+The new [source mass-channel calculation](work/source-mass-channel.md) retains the entire finite current–Clifford response matrix, including arbitrary matrix-valued neutral tangent amplitudes. On the source copies carrying the same affine module \(\rho\), that matrix is a unital completely positive image of the original response. Its global neutral stability is therefore automatic and cannot impose sine ratios. The calculation retains the center-resolved leakage matrix and a separate rectangular-current polar comparison for inequivalent affine modules. Neither yields the missing charged-sector minimum or a uniform source gap.
+
+The spatially invariant vectors in the actual mass-variance expression can be identified more precisely: stationary ergodic ground disintegration makes them joint zero-energy and zero-momentum vectors. This [cyclic-channel argument](work/null-spectral-bridge.md) uses the inherited physical tangent construction and needs no boost hypothesis. It directs the selection problem toward an additional source ground component, rather than toward ordinary positive-energy excitations.
+
 For nonvanishing, the new [primary-affinity theorem](work/primary-affinity.md) replaces a global relative-entropy bound by a strict binary information deficit. For a normalized Majorana involution \(U\), chiral density \(\rho\), and \(\chi=D(\rho\Vert(\rho+U\rho U)/2)\),
 
 $$
@@ -89,6 +93,41 @@ $$
 
 A local inner/collar factorization gives \(\chi_{\rm full}\leq\chi_{AB}+I_\rho(A:C\mid B)\), with an exact sharper expression using the exterior information about the single primary flip. The all-rank Clifford identity identifies \(\Gamma\) with the actual scalar-current mass Gram witness; holonomy is conditioned before averaging. A uniform strict deficit for one tangent family would prove a nonzero neutral response. The needed dynamical information bound is still missing.
 
+## Current information bound
+
+The [current/zero-mode bridge](work/chiral-information-dynamics.md) now excludes one concrete way to lose primary overlap at **every rank**. Its exact Casimir identity gives
+
+$$
+\sum_A\{B_{-n}^A,B_n^A\}
+\geq\frac{N(N^2-1)}3 I.
+$$
+
+With the actual Coulomb coefficients, wall domain and neutral center projection retained, it implies a uniform extensive penalty for support in one fixed nonzero-oscillator-parity block. More quantitatively, a normalized positive neutral amplitude of excess at most \(\delta g^2L\) satisfies
+
+$$
+\|X-p_\pm Xp_\pm\|_2+\sqrt\delta\geq\eta_N>0.
+$$
+
+Here \(p_\pm\) are support tests in the fixed Ramond chart, not newly asserted physical symmetries. The result excludes exact parity support and its Hilbert–Schmidt approximation on the tangent class. It does not classify more general primary codes or control their exterior information. The [local-current estimate](work/local-current-information.md) also shows why finitely many isolated smooth current directions cannot supply the missing bound: at fixed physical width and time their parity leakage can be only \(O((gL)^{-1})\). Those test inputs are not asserted to be tangent states.
+
+The [screening analysis](work/current-primary-screening.md) proves that every ergodic phase in a physical fusion orbit has the same local current/gauge restriction as its input. The [returned-cup entropy bound](work/current-screening-affinity.md) therefore concerns extension information; it is not a primary-flip entropy bound. For an actual global chiral density decomposition, postselection cannot increase the probability-weighted primary Gram. Equality of bulk local restrictions alone does not identify that full chiral density, so these statements are kept distinct.
+
+The [Clifford-correlated variation](work/neutral-mass-instability.md) proves an all-rank obstruction to a stronger scalar shortcut. For every \(N\geq3\), an actual neutral finite-energy zero-mode amplitude can improve its mass Gram linearly through Clifford correlations while its root-mean-square scalar replacement changes only quadratically. These amplitudes are not shown to be tangent. The inherited scalar witness criterion for **nonvanishing** remains valid, but an exact scalar replacement of the optimized bulk minimum needs additional dynamics and cannot follow from the CAR alone.
+
+## Constructed primary coherence
+
+A different route now creates an actual positive mass-band witness from a massless ground family. The [packet refresh](work/primary-variation.md) mixes a chiral density with its color-averaged Majorana conjugates. Its primary affinity is at least \(2\sqrt{t(1-t)/(N^2-1)}\). Its screened current defect has a local inverse-square scalar cost, but the complete energy bound also needs the mixed term and gauge mean.
+
+The [physical refresh estimate](work/primary-refresh-energy.md) supplies that complete comparison. Anchored Wilson paths give contraction of the exterior electric form; an ordinary collar workspace and the actual mean/Dirichlet decomposition control the interval form with its common scalar. Convexity of the square-root energy then bounds one packet's cost by \(O_N(tg)\). Disjoint packets have additive cost and do not erase one another's affinities. After the inherited scalar reduction, the construction gives normalized neutral scalar-current families satisfying
+
+$$
+\frac{q_0[P_t]-E_*}{L}\leq K_Ng^2t+o_L(1),
+\qquad
+\frac{\Gamma_{Q(t)}(P_t)}{L}\geq b_Ng\sqrt t-o_L(1).
+$$
+
+Here \(K_N,b_N>0\) are packet-estimate constants, not the proposed sine coefficient. For each \(t>0\), the physical band \(Q(t)\) is fixed before the circumference limit. This is a constructive energy–Gram tradeoff, including the changed correlations and physical gauge domain. Its guaranteed witness vanishes as the excess-density allowance tends to zero. It therefore does not prove a nonzero tangent response. No off-tangent identification with the renormalized derivative or strict finite-mass quadratic energy gain is inferred.
+
 ## Complementary result
 
 * The [finite-circle bridge](work/bulk-tangent.md) gives a sufficient source-specific criterion for recovering the bulk derivative from the exact finite-circle mass matrix without assuming a uniform spectral gap. It requires both an extensive reduced susceptibility and a diagonal bound excluding competing branches with subextensive energy and a lower extensive mass response. Neither bound has been proved for this Hamiltonian.
@@ -96,6 +135,7 @@ A local inner/collar factorization gives \(\chi_{\rm full}\leq\chi_{AB}+I_\rho(A
 * The [Dirac spectral route](work/mass-spectral.md) gives a conditional shrinking-window mode-count criterion for neutral nonvanishing. It also quantifies why positive untwisted spectral information does not determine electric-sector tensions: their Fourier projection can require exponentially accurate cancellations.
 * The [cyclic generator calculation](work/mass-overlap.md) identifies the sine vector exactly with the spectrum of one half of a cyclic square-root Laplacian and computes its positive jump kernel at arbitrary rank. Extracting that generator from the physical theory is an additional dynamical problem; positivity alone allows other profiles.
 * An [auxiliary affine realization](work/affine-source-realization.md) embeds the required current modules into a general-rank free-fermion theory and identifies the global coset energy shift. Local coset leakage prevents replacing the physical source by that auxiliary free theory.
+* The [continuous-current investigation](work/continuum-mass-channel.md) derives a fixed physical annulus occupation bound for actual scalar tangent amplitudes. It obstructs an identification that preserves their equal-time current quadratic forms while treating the same currents as annihilators of a null Sugawara vacuum. A nontrivial polarization/zero-mode map and appropriate uniform integrability would be needed. Its [spectral companion](work/null-spectral-bridge.md) retains the vacuum atom that positive-null-momentum estimates cannot determine.
 * A [focused literature check](work/literature-scan.md) found no replacement for the missing dynamical argument in the sources inspected. This is not an exhaustive open-status claim.
 
 ## Requirement status
@@ -114,6 +154,6 @@ A local inner/collar factorization gives \(\chi_{\rm full}\leq\chi_{AB}+I_\rho(A
 
 ## Next direction
 
-The immediate targets are dynamical. For nonvanishing, seek a strict binary entropy deficit at a fixed physical packet scale on one scalar-current tangent family, with the source-specific exterior leakage retained. For the profile, estimate the mass channel into additional invariant source vectors and prove that the relevant cup outputs reach a minimizing phase in each target sector. A source-specific estimate is sufficient; a uniform gap for the entire theory is not required by these formulations.
+The immediate targets are dynamical. For nonvanishing, the constructed \(\sqrt t\) witness must be strengthened to survive vanishing excess energy density, or replaced by a strict binary information deficit directly on a tangent family. General primary/exterior information must be retained rather than only oscillator parity. For the profile, control the center-resolved mass coupling to additional source ground vectors and prove that the relevant cup outputs reach a minimizing phase in each target sector. The automatic same-module completely positive contraction is not that selection estimate. A source-specific result is sufficient; a uniform gap for the entire theory is not required by these formulations.
 
 The physical source and output endpoint construction should be retained rather than reopened without new evidence. Another computation of category minima, a fixed-small-rank example, or positivity of an abstract finite Markov kernel would not address the remaining gaps. No numerical Hamiltonian diagonalization or tension fitting was used. The entry, supplied input, preceding units, and repository guide are unchanged.
