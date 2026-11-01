@@ -2,6 +2,8 @@
 
 Status: an exact source-intertwining lemma, an all-rank obstruction to identifying mixed-source object fusion with normalized cup fusion, and explicit projection and environment terms required for a physical phase module. The accepted source and reclosure construction is retained. Finite source instruments give physical tangent branches and hence a stationary ground positive-operator-valued measure. They do not yet give integer fusion multiplicities on physical phases. No spectral gap, infrared topological theory, or completeness of the physical phase list is assumed.
 
+Follow-up: [normal-source-correspondence.md](normal-source-correspondence.md) uses the faithful Haar support to construct a normal junction-invariant envelope, with exact vertical products and a coherent right action for the admitted common-character local matrix maps. Under explicit physical covariance that generated envelope is at zero energy. The original cyclic compression need not already have this property, and full tensor descent retains a separate support-return term.
+
 ## Actual source junction
 
 Write

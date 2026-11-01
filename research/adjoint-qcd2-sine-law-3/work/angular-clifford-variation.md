@@ -2,6 +2,8 @@
 
 Status: a general-rank physical variational construction. Smooth matrix-valued functions of the normalized commuting cubic coordinates produce actual tangent vectors, including Clifford-correlated neutral vectors and definite charged vectors. Their response defines a bounded, center-resolved angular trial operator. A scalar neutral minimizer must be stationary for this operator; a nonzero angular mixed response gives an explicit improving tangent trial. The construction neither proves that the scalar family is minimizing nor computes the trial operator. A separate exact result makes scalarization mass preserving within the strongly joint-cubic-reduced class, up to finitely many zero-frequency terms. The available angular family is only approximately reduced, so that result is not promoted to an unrestricted bulk scalarization theorem. These derivations await independent review.
 
+The subsequent [primary-kernel calculation](angular-primary-kernel.md) evaluates the Clifford structure for the Gaussian-reduced input: all its macroscopic bivector mixed responses vanish, and scalar optimization is exact inside that angular model. This refinement does not cover the raw exact-ground input without angular reduction or establish full-tangent exhaustion.
+
 ## Input and admissible symbol
 
 Use the actual commuting coordinates from [primary-code-energy.md](primary-code-energy.md):
