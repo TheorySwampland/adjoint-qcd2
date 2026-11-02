@@ -134,6 +134,16 @@ In particular a theorem restricted to \(g^2\beta L<a_0\), with \(a_0>0\), would 
 
 The statement is componentwise for the center-twined amplitudes. The finite electric-sector Fourier projection is applied after the appropriate rotation of each twist; it does not identify a rotated twist with the same sector projector by fiat. Finite network identities follow in the same way when their relative insertion positions are held fixed and every heat segment remains positive.
 
+There is a useful normalized version. Let \(F_1(z)\) and \(G_1(z)\) be the corresponding ordinary canonical traces, which are positive at real \(z>0\). If only
+
+\[
+\frac{F(\beta)}{F_1(\beta)}
+=\frac{G(\beta)}{G_1(\beta)}
+\tag{12a}
+\]
+
+has been established on the weak-area interval, apply the identity theorem to the holomorphic function \(F(z)G_1(z)-G(z)F_1(z)\). It vanishes throughout the right half-plane. Positivity of the ordinary real-time denominators then proves (12a) for every real \(\beta>0\), without requiring that either denominator be zero-free at complex parameters. A source-independent finite scalar within each orientation cancels in this ratio; a different field law or source-dependent factor does not.
+
 ## What remains physical
 
 The local determinant probability limit and the weak-noise moment estimate in [massless-determinant-amplitude.md](massless-determinant-amplitude.md) do not yet establish (11). They still require the full source/ordinary matching, the common finite scalar, the gauge and spin gluing, and the actual horizontal insertion. A localized Coulomb-chart amplitude is not a completed torus network.

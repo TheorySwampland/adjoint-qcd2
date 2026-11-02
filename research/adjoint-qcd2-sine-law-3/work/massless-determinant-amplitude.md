@@ -1,6 +1,6 @@
 # Massless determinant amplitude on an NSNS torus
 
-Status: an inverse-free massless amplitude construction for a specified elliptic rough-gauge representative. Regularized Fredholm continuity gives a limit in probability at arbitrary coupling, including determinant zeros. A canonical unnormalized two-fermion estimate gives a polynomial cofactor bound and, under an explicit weak-noise margin, uniform positive \(L^p\) bounds and a two-cutoff Cauchy estimate. The ordinary untwisted determinant is treated first. No bounded-defect source trace, representative-independent Yang–Mills functional, or canonical axial/isotropic regulator matching is inferred.
+Status: an inverse-free massless amplitude construction for a specified elliptic rough-gauge representative. Regularized Fredholm continuity gives a limit in probability at arbitrary coupling, including determinant zeros. A canonical unnormalized two-fermion estimate gives a polynomial cofactor bound and, under an explicit weak-noise margin, uniform positive \(L^p\) bounds and a two-cutoff Cauchy estimate. The ordinary untwisted determinant is treated first. The companion [orientation theorem](massless-pfaffian-orientation.md) identifies its Majorana square root, and [rough gauge sewing](rough-gauge-sewing.md) supplies the subsequent continuum-torus construction. Actual source estimates are supplied separately in [local-source-amplitude.md](local-source-amplitude.md). Canonical axial/isotropic regulator matching is not inferred from this determinant argument.
 
 ## Free inverse and the amplitude
 

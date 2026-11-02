@@ -1,6 +1,6 @@
 # A horizontal current operator and the Euclidean rotation limit
 
-Status: a general-rank construction of a bounded horizontal operator in the ordinary massless NS gauge theory, together with an exact free-matter rotation identity and a concrete criterion for extending it through gauge integration. A common interacting Euclidean defect functional has not yet been constructed. In particular, positive temporal source traces and their exact junction identities do not alone prove quarter-turn equivalence. The present result does not establish a nonzero bulk mass response or a physical defect-network Ward identity.
+Status: a general-rank construction of a bounded horizontal operator in the ordinary massless NS gauge theory, together with a free-matter rotation identity and a criterion for extending it through gauge integration. The subsequent [calibrated spin construction](calibrated-spin-rotation.md) identifies the actual same-sign source and proves the smooth-background identity; [weak-area geometric sewing](weak-area-geometric-network.md) integrates it under the constructed continuum Yang–Mills law. Matching that law to both canonical transfers remains open. Positive temporal source traces alone do not prove that comparison, and no nonzero bulk mass response is established here.
 
 ## Horizontal operator in the canonical current theory
 
