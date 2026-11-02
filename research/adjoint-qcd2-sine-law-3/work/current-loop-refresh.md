@@ -39,6 +39,24 @@ $$
 
 Thus every common gauge-dependent scalar in the form has the same expectation before and after the operation.
 
+The current calibration in (1) can be fixed without a chart-dependent scalar ambiguity. The free-normal-ordered chiral current transforms affinely; adding its local connection counterterm gives
+
+$$
+J_{\mathrm{cov}}=J_{\mathrm{cons}}\pm\kappa A,
+\tag{3a}
+$$
+
+with the sign fixed by chirality and the actual gauge convention. This cancels the gauge Schwinger term, so the anchored covariant current transforms by coefficient-frame conjugation and anchor color rotation exactly. The cancellation is explicit in [Langmann–Semenoff, equations (15)–(16)](https://arxiv.org/html/hep-th/9404159); the coefficient here is the actual affine central coefficient. Equivalently, define the current by normal ordering the anchored CAR fields in their local axial frame and transport that operator. In constant Cartan gauge \(A=h/L\), the counterterm in the packet is
+
+$$
+\pm\kappa\int f(x)
+\langle\operatorname{Ad}W_A(x,r)n,h/L\rangle\,dx
+=\pm\kappa\langle n,h/L\rangle\int f.
+\tag{3b}
+$$
+
+It vanishes for the zero-mean packets used in the extracted-current arguments, so those packets already agree with this covariant calibration. The same local cancellation handles their spectral-flow transitions. A nonlinear function of a current must use this calibrated operator; scalar cancellation in a linear-loop congruence alone would not fix such a function. Under a smooth electric-mean variation the remaining connection scalar is local and bounded by the fixed profile and mean norms, and it is zero for an exterior variation. The proof below only uses its cancellation from (12), and requires no nonlinear functional-calculus inequality.
+
 For a fixed orientation, $U_{s,n}XU_{s,n}^{\dagger}$ need not be a physical section: a residual gauge transformation rotates $n$. It can be used as a covariant branch in the estimates. The physical trial section is $X_t$ after (2). The construction is a nonlinear variational operation on positive amplitudes, not a claimed unitary or linear channel on the full physical density $|X\rangle\langle X|$.
 
 ## Anchor independence and exterior locality

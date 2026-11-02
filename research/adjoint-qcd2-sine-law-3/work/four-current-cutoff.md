@@ -219,7 +219,7 @@ For \(|\gamma|<\kappa/N\), the absolutely convergent series is
 $$
 \mathcal R_{R,S}(\gamma)
 =\sum_{r\geq2}\frac{(-1)^r\gamma^r}{2r}
-\operatorname{Tr}(A_{R,S}^{,r}).
+\operatorname{Tr}(A_{R,S}^{r}).
 \tag{16}
 $$
 
