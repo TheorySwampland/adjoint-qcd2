@@ -1,5 +1,7 @@
 # Polar comparison for fixed gauge transport
 
+Update, 2026-11-15: [electric-infrared-tightness.md](electric-infrared-tightness.md) controls the full radial energy of actual tangent families, beyond the infinitesimal polar defect alone. The calibrated loop and kernel argument in [polar-finite-transport.md](polar-finite-transport.md) consequently supplies finite transport comparison in the canonical matter equality case. The finite-form obstruction below is retained with its original scope; it is not a tangent counterexample.
+
 Status: exact state-comparison formulas for bounded gauge/current kernels, and an explicit limitation of infinitesimal radial polar control. The calibrated Haar-fixed operator contains both the flux factor and the inverse winding channel. Their order is retained. A general-rank finite-form construction shows that zero polar energy defect alone need not preserve this fixed restriction. The construction is not shown to be tangent; its actual excess energy is an explicit weighted holonomy-capacity quotient. No counterexample to the conjecture or to a possible stronger tangent theorem is claimed.
 
 ## The operator field and the transport kernel

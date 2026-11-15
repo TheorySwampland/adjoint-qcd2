@@ -149,4 +149,6 @@ $$
 
 The inherited ordering gives the displayed non-strict inequality. The present return argument does not prove $B<A$, so it does not prove $\alpha_{2,1}>0$ or the original two-color tension proposition. That remains a minimizing-phase selection question.
 
+Subsequent update, 2026-11-15: [pointed-polar-rigidity.md](pointed-polar-rigidity.md) and [polar-finite-transport.md](polar-finite-transport.md) now exclude \(B=A\) using the canonical matter equality case, the calibrated gauge transport, and the actual orbit sign law. This proves strict tension at the pointed boundary within the inherited framework. It is an additional argument, not a consequence of (11) alone, and awaits independent review.
+
 For $N>2$, the even extension is nontrivial and the adjoint primary is noninvertible. The corresponding reduction to (3) is unavailable. The previously identified sector $\mu=J^{-b}\mathrm{adj}$ in the even extension remains an additional module whose normality must be established dynamically. All-rank neutral nonvanishing and the target-sector saturation required for the sine profile remain open.

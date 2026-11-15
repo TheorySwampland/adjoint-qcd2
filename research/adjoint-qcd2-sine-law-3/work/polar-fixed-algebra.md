@@ -1,5 +1,7 @@
 # Polar neutralization and the physical Haar restriction
 
+Update, 2026-11-15: [electric-infrared-tightness.md](electric-infrared-tightness.md) now excludes the radial-capacity degeneration for the admitted positive tangent ensembles, and [polar-finite-transport.md](polar-finite-transport.md) proves the physical Haar comparison when the bounded reflected CAR joining is canonical. The pointed zero-gap case meets that premise and now has a strict positive tension slope. The unrestricted per-orbit comparison and the stronger quantitative lower bound recorded below remain conditional.
+
 Status: exact state comparisons, a physical-packet estimate, and two actual obstructions delimit the proposed orbit-selection argument. The neutral modulus preserves one full chiral marginal and agrees asymptotically on mixed tests with one linear current insertion. Equality on the entire physical Haar-fixed range has not been proved on the tangent class. The missing steps are bounded-current return control and finite gauge-transport control, not the already constructed physical defect lift. The obstructions below are realized in the actual affine and gauge form domains but are not asserted to be tangent counterexamples.
 
 ## The selection question

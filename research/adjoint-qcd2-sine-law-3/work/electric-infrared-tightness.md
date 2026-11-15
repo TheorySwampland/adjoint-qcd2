@@ -186,7 +186,7 @@ $$
 \sum_jp_{L,j}q_{\rm rot}[Z_{L,j}]
 =\frac12\sum_jp_{L,j}
 \left(q_{\rm rot}[|Z_{L,j}|]+q_{\rm rot}[|Z_{L,j}^*|]\right)
-\mathcal D_{\rm rot,L}
++\mathcal D_{\rm rot,L}
 =o(L).
 \tag{15}
 $$
