@@ -215,6 +215,8 @@ If such vectors are dense in a specified source joint-ground subspace, (18) hold
 
 Neither \(H_a\xi=0\) in an infinite-volume source implementation nor finite statistical index proves (16). The source Hamiltonian may have additional spectral directions beyond the energy-preserving cup image. Its finite-circle ground energy has not been identified with the physical \(E_*(L)\). The joint projection \(P_a^0\), the physical absolute-energy convention, the collar moments and the spatial identification in this criterion must all be retained.
 
+Update, 2026-11-15: [source-ground-floor.md](source-ground-floor.md) now supplies the ordinary NS ground floor for the admitted neutral NS source class. For actual finite-circle near-ground families in that class, [source-averaged-moment.md](source-averaged-moment.md) and [source-mesoscopic-reclosure.md](source-mesoscopic-reclosure.md) remove the additional fixed-collar hypothesis: an averaged mesoscopic cut has cost \(O(g^2R+gL/R)=o(L)\), target length \(T_L=L-O(R)\), and preserves full-circle local averages. Thus every such averaged limit is an ordinary periodic tangent state. The identification of that average with the prescribed \(\varphi_\xi\), and the separate intermediate-energy condition below, remain necessary. These new derivations await independent review.
+
 ## Occupied two-sided source word
 
 Part of the analytic extension can nevertheless be proved without a source spectral-order assumption. Let \(\Omega_L\) be a purification of an ordinary physical tangent family, and fix a finite word
@@ -323,6 +325,49 @@ A vector fixed by \(U_{\gamma\beta}\) need not be fixed by \(U_\gamma\). On a co
 In fact the intermediate support projection commutes with the composed covariance: \(e_{\mathcal T}\) is translation invariant, \(\gamma(e_{\mathcal T})\) commutes with \(\gamma(z_\beta)\), and it is fixed under \(U_\gamma\). Therefore the return projection can itself have a joint-ground part. A joint spectral projection does not remove it as a formally positive-energy complement.
 
 One exact sufficient additional result is normality of (22) for every occupied final joint-ground vector. Full preservation of the tangent representation kernel, \(e_{\mathcal T}\leq\gamma(e_{\mathcal T})\), would imply that result but is stronger and is not claimed. Another sufficient route would prove that these intermediate vector functionals satisfy the finite-circle energy, moment and spatial conditions (16)–(18). The accepted final-state reclosure establishes neither intermediate premise automatically.
+
+### Local cocycle and represented stress
+
+The new [averaged source moment](source-averaged-moment.md) does not by itself bound the cocycle difference in (23). This can already be seen before gauging. Let \(\lambda\) be a current-net endomorphism localized in a proper interval \(I\), with the canonical diffeomorphism covariance and a common differentiable stress form core. Choose a smooth nonnegative vector-field profile \(v\), equal to one near \(I\) and supported in a slightly larger proper interval. Since \(\lambda\) is the identity on the remaining local stress, partitioning the circle gives, with the common cylinder scalar retained,
+
+\[
+k_\lambda=H_\lambda-H
+=\lambda(T(v))-T(v).
+\tag{24}
+\]
+
+Both local stress terms have a representation-independent lower bound. This is the local mechanism behind charged-sector energy positivity; see [Weiner, §3](https://arxiv.org/html/math-ph/0507066#S3). A final-source energy bound controls \(\lambda(T(v))\) after a positive local stress shift. It does not control the other term \(T(v)\) in the same vector state. Thus (24) is a localization identity, not an absolute relative-form estimate on the cocycle.
+
+There is an explicit current-only obstruction to constants depending solely on the sector label, statistical index and localization width. Fix a nonzero Cartan direction \(h\) and smooth real profiles \(f_n\) supported in the same physical interval, with \(\int|f_n'|^2\,dx\to\infty\). For example, a fixed nonzero interior cutoff multiplied by \(\sin(nx/\ell)\) has this property. Put
+
+\[
+u_n=e^{iJ^h(f_n)},\qquad
+\rho_n=\operatorname{Ad}u_n,\qquad
+H_n=u_nHu_n^*,\qquad
+\xi_n=u_n\Omega,
+\tag{25}
+\]
+
+where \(H\Omega=0\). Every \(\rho_n\) is a localized representative of the identity sector and has index one. The vector \(\xi_n\) is an exact ground vector of \(H_n\), and every represented source-current moment is its vacuum value:
+
+\[
+\langle\xi_n,\rho_n(A)\xi_n\rangle
+=\langle\Omega,A\Omega\rangle.
+\tag{26}
+\]
+
+The smooth loop adjoint-action formula, applied to the Cartan loop and using the vanishing vacuum current, gives
+
+\[
+\langle\xi_n,H\xi_n\rangle
+=c_{N,h}\int|f_n'(x)|^2\,dx\longrightarrow\infty,
+\qquad c_{N,h}>0.
+\tag{27}
+\]
+
+Here \(c_{N,h}\) is fixed by the current normalization; the formula follows from [Panebianco, Theorem 19 and Corollary 20](https://link.springer.com/article/10.1007/s00220-021-04170-3). With \(k_n=H_n-H\), its sign in the source ground is explicit: \(\langle\xi_n,k_n\xi_n\rangle=-\langle\xi_n,H\xi_n\rangle\). Consequently source-current moments and fixed localization width cannot give a representative-independent upper bound on the intermediate energy.
+
+This example is not a counterexample for the stipulated gauged Hamiltonian, nor does it exclude a bound for a deliberately chosen fixed representative with controlled energy regularity. Such a bound must retain that representative's analytic data. For the noninvertible adjoint or general alpha source, the required comparison with the intermediate local stress has not been supplied. Its extension to the full physical algebra must additionally construct the gauge cocycle with the associated connection, electric term and center action; the current localization identity alone does not provide that lift. This clarification awaits independent review.
 
 ## Consequence
 

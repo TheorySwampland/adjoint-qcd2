@@ -108,6 +108,8 @@ The complex parameters in this step are an analytic device. They are not asserte
 
 Choose once and for all a countable dense set of real smooth compactly supported $h_j$, with support in a countable exhaustion of the cap. Approximation and openness allow the finite family in (9) to be chosen from this set. Hence every admitted rough base lies in at least one of countably many real finite-dimensional curvature families whose bad locus is proper.
 
+In fact two real directions suffice for each witness. Pull the desired complex $(0,1)$ perturbation back to the fixed axial frame and write its coefficient as $h_1+i h_2$, with $h_1,h_2$ valued in the real compact Lie algebra. Approximate these two functions separately from the countable dense set and use the complex parameter $(1,i)$ in (7). A partition of unity is absorbed into the two global compactly supported functions before approximation. Thus the countable family can consist of spans of at most two real Cameron–Martin directions. The uncontrolled quantitative data are the analytic rank-locus complexity and the relative minor amplitude, not a growing dimension of this witnessing noise space.
+
 ## Conditional almost-sure minimality
 
 For clarity, the measure argument is elementary. Let $H_j\subset\mathcal H_\perp$ range over the finite spans just constructed, and let $E_j$ be the set of Gaussian cap realizations whose full affine $H_j$ fiber is not contained in the bad-kernel event. The good set is open along each fiber. Rational parameter witnesses make $E_j$ measurable, and it is invariant under translation along $H_j$.
