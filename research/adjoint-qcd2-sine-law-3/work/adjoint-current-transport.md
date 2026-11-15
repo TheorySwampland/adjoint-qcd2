@@ -183,3 +183,101 @@ There are three distinct objects above: the exact normally ordered primary equat
 There is also a precise Hilbert-space distinction in the nonperturbative fusion construction of [Alekseev--Monnier, Section 5.2](https://arxiv.org/html/hep-th/0702174v2#S5.SS2). The shifted-current highest-weight modules are embedded in an algebraic completion of the current space times the finite evaluation module. Their Hilbert form is transported from the primary module; it is different from the original product form, in which the constructed highest-weight states have infinite norm. That construction therefore cannot be inserted as a product-Hilbert unitary limit in (8) without an additional norm comparison.
 
 The remaining task is specific: retain the singular and finite contacts in (3), identify a regularized open evolution with the actual smeared kernel or charged junction, and prove the corresponding endpoint convergence and nonzero junction normalization in the norm used by (9). The bounded kernel estimate (6) supplies an explicit target, and (14)--(15) supply a quantitative allowance for polynomial endpoint normalization. Neither supplies the missing equality or single-primary return. A current-vacuum bilocal component can survive through a two-primary return even under the zero-response primary-support code.
+
+## The separated-endpoint equation
+
+There is an exact two-sided equation for the actual projected kernel. Work on radially ordered finite-energy matrix elements with $|z|>|w|$, and write
+
+$$
+K^{AB}(z,w)=E\!\left(\psi^A(z)\psi^B(w)\right),
+\qquad
+J_<^a(z)=\sum_{n<0}J_n^az^{-n-1},
+\qquad
+J_\geq^a(z)=\sum_{n\geq0}J_n^az^{-n-1}.
+\tag{16}
+$$
+
+These are operator-distribution identities, interpreted first with current-mode and energy cutoffs. The expectation is current bimodular and preserves the common Sugawara grade, so the corresponding finite-energy matrix-element identities pass to the indicated radial distributions. Define
+
+$$
+\mathcal D^a(z)K=J_<^a(z)K+KJ_\geq^a(z),
+\qquad
+\Omega_{12}=\sum_at_1^at_2^a,
+\tag{17}
+$$
+
+where $t_1,t_2$ act on the first and second color indices. The two Ward sums are
+
+$$
+[J_\geq^a(z),\psi^B(w)]
+=\frac{(t^a)_{BC}\psi^C(w)}{z-w},
+\qquad
+[J_<^a(w),\psi^A(z)]
+=\frac{(t^a)_{AC}\psi^C(z)}{z-w}.
+$$
+
+Applying (2) at each endpoint and retaining these commutators gives
+
+$$
+\boxed{\begin{aligned}
+N\partial_zK
+&=\left[t_1\cdot\mathcal D(z)+\frac{\Omega_{12}}{z-w}\right]K,\\
+N\partial_wK
+&=\left[t_2\cdot\mathcal D(w)-\frac{\Omega_{12}}{z-w}\right]K.
+\end{aligned}}
+\tag{18}
+$$
+
+For matrix notation, $\Omega_{12}K=-\sum_at^aKt^a$, because $(t^a)^T=-t^a$. The vacuum kernel $I/(z-w)$ checks both residue signs. Removing this leading scalar by $G=(z-w)K$ changes the first residue to
+
+$$
+\frac{N+\Omega_{12}}{N(z-w)}G
+=\frac{1}{2N(z-w)}\sum_a(t_1^a+t_2^a)^2G.
+\tag{19}
+$$
+
+This is a color-channel Casimir, not a scalar endpoint factor. Nevertheless (19) alone is not a no-unitarity theorem: rewriting $KJ_\geq$ by its Ward commutator produces the same cross-endpoint term, which cancels the explicit term in (18), leaving the self-contact to be regularized. An asserted one-sided current evolution must demonstrate this cancellation with its actual cutoff and retain the finite derivative contact in (3). Equation (18) supplies that concrete operator test; it does not supply the required norm convergence.
+
+## The endpoint kernel has a module gluing defect
+
+There is also an exact bounded obstruction to treating the endpoint kernel itself as uncompressed unitary parallel transport. Normalize compact real primary packets to involutions $U_f$, and put
+
+$$
+k(f,g)=E(U_fU_g).
+\tag{20}
+$$
+
+In the Hilbert current module $L^2(\mathfrak F,E)$, let $\xi_f=U_f$ and $\langle x,y\rangle_{\mathfrak A}=E(x^*y)$. Then $\langle\xi_f,\xi_f\rangle=1$ and $k(f,g)=\langle\xi_f,\xi_g\rangle$. The rank-one module operator $q_g=|\xi_g\rangle\langle\xi_g|$ is a projection, and
+
+$$
+\boxed{\quad
+k(f,h)-k(f,g)k(g,h)
+=\langle\xi_f,(1-q_g)\xi_h\rangle_{\mathfrak A}.
+\quad}
+\tag{21}
+$$
+
+In particular, with $Y=U_fU_g$,
+
+$$
+\boxed{\quad
+1-k(f,g)k(g,f)
+=E\bigl((Y-E(Y))(Y-E(Y))^*\bigr)\geq0.
+\quad}
+\tag{22}
+$$
+
+Faithfulness of the finite-index expectation makes this defect zero exactly when $Y\in\mathfrak A$. For every $N>2$, some compact primary pair has a strict defect. Otherwise all even CAR products would lie in the current net, contrary to the proper inclusion $\mathrm{SU}(N)_N\subset\mathrm{SO}(N^2-1)_1$.
+
+The obstruction has a general-rank operator-norm witness. Set $d=N^2-1$. In the NS free-fermion vacuum, the $d(d-1)/2$ states $\psi^a_{-1/2}\psi^b_{-1/2}\Omega$, $a<b$, form an orthonormal weight-one basis of the even fermion net. The current-vacuum subspace at that weight has dimension $d$. Taking $U_a=\psi^a_{-1/2}+\psi^a_{1/2}$, the vacuum-preserving expectation therefore gives the average defect
+
+$$
+\frac{2}{d(d-1)}\sum_{a<b}
+\langle\Omega,[1-E(U_aU_b)E(U_bU_a)]\Omega\rangle
+=\frac{N^2-4}{N^2-2}>0.
+\tag{23}
+$$
+
+Real mode profiles can be approximated in $L^2$ by normalized compact profiles away from the circle cut. CAR norm continuity and contractivity of $E$ preserve a positive fraction of (23) for some actual compact pair. Thus the strict defect is not confined to unsmeared or full-circle tests. The vacuum is used only to witness an operator-norm defect; (23) is not a lower bound in a physical tangent state.
+
+For a contraction $k$ and any unitary $v$, $\|1-kk^*\|\leq2\|k-v\|$. A kernel with the defect above cannot be an operator-norm limit of uncompressed unitaries. A finite-auxiliary compression or dilation is not excluded: it must retain the complementary module projection in (21), and its charged junction normalization still needs control. This is the exact remaining distinction between the bounded endpoint kernel, a unitary current regulator, and a nonzero single-primary return.

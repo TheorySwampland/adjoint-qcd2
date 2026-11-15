@@ -269,3 +269,28 @@ $$
 $$
 
 This strengthens the zero-gap-only argument in polar-finite-transport.md; its former restriction on the quantitative lower bound is removed by the new all-state current theorem. It does not extend to higher rank, where the even CAR extension of the current net is nontrivial. The one-sided distinction following (20) remains necessary there.
+
+## Boundary of the finite-extension continuation
+
+Two exact operator observations delimit a subsequent higher-rank route. First, let \(E:A\to B\) be a faithful normal conditional expectation and \(\psi\) a normal state on \(B\). Then
+
+$$
+s_A(\psi E)=s_B(\psi).
+\tag{23}
+$$
+
+Indeed, put \(q=s_B(\psi)\). The extended state has value one on \(q\), so its support is at most \(q\). If \(x\in qAq\) is positive and \(\psi(E(x))=0\), bimodularity puts \(E(x)\) in \(qBq\); faithfulness of \(\psi\) on that corner gives \(E(x)=0\), and faithfulness of \(E\) gives \(x=0\). Thus the extension is faithful on \(qAq\). If strong current reduction also applies, (23) makes \(q\) central in \(B\), but it need not be central in \(A\). Passing to an expectation-preserving state therefore does not itself return a primary field to that current component.
+
+Second, current bimodularity need not localize a global map, even for an actual proper irreducible finite conformal extension \(B\subset F\). In its vacuum representation let \(e_B\) project onto \(\overline{B_{\mathrm{global}}\Omega}\). Finite branching makes this a nontrivial current-branch projection. It commutes with every global current, and hence
+
+$$
+e_B\in B(I^c)'\cap F_{\mathrm{global}},
+\qquad e_B\notin F(I).
+\tag{24}
+$$
+
+The second assertion follows from local irreducibility: otherwise \(e_B\in B(I)'\cap F(I)=\mathbb C\). Thus the proposed current-relative identity \(B(I^c)'\cap F_{\mathrm{global}}=F(I)\) already fails in this vacuum representation.
+
+More concretely, \(U_t=\exp(it(1-e_B))\) gives globally normal current-bimodular automorphisms. For \(t\notin\pi\mathbb Z\), they do not preserve any local field algebra \(F(I)\). If they did, recurrence of this two-eigenvalue unitary would make the inclusion onto; vacuum preservation would then make \(U_t\) commute with the local modular conjugation \(J_I\). But \(e_B\) is also the vacuum expectation's local Jones projection, so \(J_Ie_BJ_I=e_B\), and anti-linearity gives \(J_IU_tJ_I=U_t^*\ne U_t\).
+
+The branch projection commutes with the conformal Hamiltonian. A faithful density \(f(L_0)>0\), with sufficiently rapid spectral decay, is therefore preserved by these maps and can have every energy moment. A constant such family is trace-norm compact. This shows why local finite index, normal current bimodularity, and energy compactness do not alone put the joining map in the local physical-cup span. It is a conformal-extension obstruction, not a counterexample among the gauged tangent families: their electric infrared tightness and variational tangency have not been supplied for this construction. A higher-rank localization or primary-return argument must use additional actual dynamical information.
