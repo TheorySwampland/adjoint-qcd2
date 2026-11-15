@@ -2,6 +2,8 @@
 
 Status: a sufficient state-specific criterion for upgrading the proved current-vector constraint to strong current reduction. The criterion is domination of positive-energy spectral cutoffs by the original state; a comparison generator in the state's centralizer is a sufficient special case. The actual affine current representation supplies the relevant energy bounds and core theorem, but the required cutoff domination has not been proved for an infinite-volume tangent lift. No strong reduction or mass nonvanishing is claimed.
 
+Update, 2026-11-15: the alternative [finite mixing-slope theorem](current-jensen-support.md) now proves the actual strong current reduction without constructing the comparison cutoffs studied here. This note remains a sufficient criterion, rather than an outstanding prerequisite for that reduction. Primary-sector return is still required for nonvanishing.
+
 ## The input vector constraint
 
 Let \((M,\mathcal H,J,\mathcal P)\) be the canonical standard form of an admitted anchored chiral coefficient lift, let \(\xi=\xi_\varphi\), and write \(p=s(\varphi)\). For each actual Hermitian smooth compact current packet \(S\), the [physical current-loop theorem](current-loop-defect.md) proves

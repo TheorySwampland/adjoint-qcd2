@@ -2,6 +2,8 @@
 
 Status: a strong natural-cone boundary expansion for arbitrary normal positive functionals, including type III algebras and nonfaithful states. An extended positive congruence weight gives the corresponding square-root gain for an unbounded current with a finite state second moment. Strict gain is established when the current has a nonzero component from the state's natural vector to the complementary support. Promoting the vanishing of that component to strong spectral support reduction still requires a domain argument. No physical mass nonvanishing is claimed here.
 
+Update, 2026-11-15: [current-jensen-support.md](current-jensen-support.md) supplies that domain argument using the stronger finite current-loop mixing slope retained by the physical refresh estimate. It proves strong current-support reduction in general standard form. The boundary expansion here remains an input; primary-sector absorption and mass nonvanishing are still open.
+
 ## General boundary expansion
 
 Let \((M,\mathcal H,J,\mathcal P)\) be a standard form, and let \(\varphi,\psi\in M_*^+\). Write \(\xi_\varphi,\xi_\psi\in\mathcal P\) for their canonical vectors, and put

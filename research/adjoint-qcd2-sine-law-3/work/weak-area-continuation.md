@@ -2,6 +2,8 @@
 
 Status: a conditional continuation theorem for the actual canonical source traces. Once a complete, correctly normalized rotation identity is established on a nonempty interval of sufficiently small Euclidean area, holomorphy extends that identity to every positive aspect ratio at the same fixed coupling. This does not construct the missing weak-area network, identify a rough-gauge regulator, or establish an all-coupling probability measure. The distinction permits a trace-identity route that does not first require all-coupling uniform integrability of a Euclidean determinant.
 
+Update, 2026-11-15: [canonical-network-ratio.md](canonical-network-ratio.md) supplies the weak-area ordinary NSNS normalized identity and applies the normalized continuation below to its specified fixed networks. The theorem still does not construct an all-area Euclidean measure or establish center-twisted and Ramond matching.
+
 ## Fixing the circumference dependence
 
 Fix the rank, coupling, spin structure, center twist and one of the finite neutral source words of [temporal-source-trace.md](temporal-source-trace.md). Rescale the spatial coordinate to a unit circle. Its current-module Hilbert space, compact holonomy alcove, residual constraint, wall closure and source-bundle transitions are then independent of the circumference \(\ell>0\).

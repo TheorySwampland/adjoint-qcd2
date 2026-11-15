@@ -1,6 +1,6 @@
 # A weak-area geometric network identity
 
-Status: an integrated rotation identity for the constructed continuum Yang–Mills network in its common weak-area domain. It uses the actual same-sign source, the calibrated smooth spin sewing, the enhanced gauge-orbit comparison and the global source \(L^p\) estimate. This is not yet an identity between the two specified canonical Hamiltonian traces: their noise-law and remaining normalization comparison is still required. The ordinary denominator is strictly positive, so the corresponding normalized geometric source ratio is defined.
+Status: an integrated rotation identity for the constructed continuum Yang–Mills network in its common weak-area domain. It uses the actual same-sign source, the calibrated smooth spin sewing, the enhanced gauge-orbit comparison and the global source \(L^p\) estimate. The ordinary denominator is strictly positive, so the normalized geometric source ratio is defined. The subsequent [canonical network comparison](canonical-network-ratio.md), dated 2026-11-15, supplies the ordinary NSNS canonical ratio matching and its stated continuation. Center-twisted, Ramond, and odd-cap extensions remain outside that comparison.
 
 ## Fixed continuum law and source
 

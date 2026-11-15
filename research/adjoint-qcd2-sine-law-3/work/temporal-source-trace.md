@@ -2,7 +2,7 @@
 
 Status: new finite-circle temporal construction, 2026-11-01; awaiting independent review. Every neutral finite alpha-induced source has a trace-class heat semigroup in the inherited gauge-current realization. Its full field junctions respect that semigroup, the actual center, and parity. This constructs positive temporal coupon amplitudes and exact positive fusion sums with their integer multiplicities. A common Euclidean network admitting a quarter-turn, and its relation to the bulk phase module, remain separate requirements.
 
-The later [calibrated spin theorem](calibrated-spin-rotation.md) supplies the free and smooth-background same-sign network, and [weak-area geometric sewing](weak-area-geometric-network.md) supplies its continuum Yang–Mills rotation. The remaining comparison is with the canonical history law and transfers used here; the bulk phase-module selection does not follow from either trace construction.
+The [calibrated spin theorem](calibrated-spin-rotation.md) supplies the free and smooth-background same-sign network, and [weak-area geometric sewing](weak-area-geometric-network.md) supplies its continuum Yang–Mills rotation. The subsequent [canonical network comparison](canonical-network-ratio.md), dated 2026-11-15, identifies the ordinary NSNS normalized ratios with the canonical transfers used here. The bulk phase-module selection, center-twisted matching, and Ramond conversion remain separate.
 
 ## Neutral source
 

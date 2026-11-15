@@ -2,6 +2,8 @@
 
 Status: exact support and domination consequences of zero neutral response, 2026-11-01; awaiting later independent review. Convexity upgrades the statewise primary code to one universal tangent support. Physical cup closure and the complete current-index bound place that support in the current bidual without first proving that every individual support is current central. Cups and all full-junction instruments preserving their current action leave this support closed, including off-diagonal junction matrix entries. A primary-induced current functional instead lies entirely on the complementary support. A positive domination theorem for that functional would therefore exclude zero response; the existing cup/junction domination is explicitly different.
 
+Update, 2026-11-15: [current-jensen-support.md](current-jensen-support.md) proves strong reduction under every full current loop for each admitted support. Together with the bidual inclusion below, this makes the universal support current central. The primary-induced functional therefore occupies a complementary central component; its return to the tangent current folium remains unproved.
+
 ## The common tangent support
 
 Let \(A=\mathfrak C\) be the actual inductive anchored left CAR algebra of [anchored-coefficient-algebra.md](anchored-coefficient-algebra.md). Let \(\mathcal S\) be the closed convex class of its lifts from translation-invariant neutral physical tangent states. Parity and anchor color are averaged. Convexity here is physical: mixtures of tangent realizations remain tangent, and the lift is affine.
