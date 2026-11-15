@@ -2,7 +2,7 @@
 
 Status: an all-rank necessary condition on exact primary-detecting supports, derived from the actual affine central term and the retained positive electric form. A support which also corrects the band single-fermion errors must carry a logarithmically growing current Gram through its retained exterior modes. The result gives an energy penalty when that exterior contribution is controlled. It does not turn a small mass Gram into an approximate support code and does not establish a positive bulk mass coefficient.
 
-The inherited current-form and energy estimates are used as baseline results, without a new review. The later read-only [source-electric attempt entry](../../../../../research-cache/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/ATTEMPT.md) has also been read in full; its additional results are not needed for the argument below.
+The inherited current-form and energy estimates are used as baseline results, without a new review. The later read-only [source-electric attempt entry](../../../../../research-atlas-cache/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/ATTEMPT.md) has also been read in full; its additional results are not needed for the argument below.
 
 ## Current and support
 

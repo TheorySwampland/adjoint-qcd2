@@ -196,7 +196,7 @@ For a finite physical Haar orbit use the invariant mixture
 \tag{12}
 \]
 
-The accepted [phase-selector realization in the continuation input](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/work/joint-selection.md), now applied to the actual core as in [physical-defect-adjoint.md](physical-defect-adjoint.md), gives mutually orthogonal projections \(P_x\in Z(M)\) with
+The accepted [phase-selector realization in the continuation input](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/work/joint-selection.md), now applied to the actual core as in [physical-defect-adjoint.md](physical-defect-adjoint.md), gives mutually orthogonal projections \(P_x\in Z(M)\) with
 
 \[
 \sum_xP_x=1,

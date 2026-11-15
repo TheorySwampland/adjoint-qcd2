@@ -4,7 +4,7 @@ Status: exact all-rank twisted-Haar identity and a new physical mass-moment cons
 
 ## Imported input
 
-The additional [research-cache attempt](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/ATTEMPT.md), read in full, is an authoritative continuation input under this unit's [input guide](../input/README.md). Its [joint-selection note](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/work/joint-selection.md) proves the local conditional-expectation-valued adjoint identity and identifies its physical flux-lift requirement. Its fixed-rank kernel classification is not repeated here.
+The additional [research-atlas-cache attempt](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/ATTEMPT.md), read in full, is an authoritative continuation input under this unit's [input guide](../input/README.md). Its [joint-selection note](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/work/joint-selection.md) proves the local conditional-expectation-valued adjoint identity and identifies its physical flux-lift requirement. Its fixed-rank kernel classification is not repeated here.
 
 The present unit supplies the [all-rank mixed-induction operations](sine-structure.md), their calibrated local winding normalizer, and the [physical tangent maps](endpoint-descent.md). Write
 
