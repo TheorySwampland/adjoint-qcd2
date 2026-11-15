@@ -1,5 +1,7 @@
 # Canonical current pairing of a positive tangent joining
 
+Subsequent update, 2026-11-15: [current-fixed-algebra.md](current-fixed-algebra.md) now closes the bounded-current passage using the physical finite mixing-slope bound on a Jones basic-construction state. The domain counterexample below is retained: the symmetric fixed-vector statement alone is still insufficient. The additional slope argument proves the actual unitary-group conclusion without dividing by the density.
+
 Date: 2026-11-15. Status: a new retained-defect argument for positive tangent joinings, within the inherited physical block construction. Iterating one-sided canonicalization forces the smooth-current pairing of every positive tangent joining to equal its intrinsic canonical pairing. The uncontrolled second modulus is retained at every step; its possible loss doubles under iteration and cannot remain nonnegative. This identifies the quarter-density pairing needed by a normal joining-map argument. Extending an unbounded fixed current to its bounded functional calculus still requires a separate domain argument; a concrete conditional-expectation example below prevents treating that extension as automatic. No strict sector separation or sine lower bound is claimed. The derivation awaits independent review.
 
 ## Positive joining class with a fixed marginal

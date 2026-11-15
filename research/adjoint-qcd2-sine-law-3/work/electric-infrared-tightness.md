@@ -1,5 +1,7 @@
 # Infrared tightness of the canonical ground electric metric
 
+Quantitative update, 2026-11-15: [electric-infrared-rate.md](electric-infrared-rate.md) strengthens the compactness argument below to a finite-circle power-law bound for every fixed exponent \(0<\gamma<1\), retaining the excess-density term, rotor atom and signed kernel. No endpoint exponent or spectral gap is inferred.
+
 Date: 2026-11-15. Status: a consequence of the sharpened proper-block comparison in [exterior-electric-metric.md](exterior-electric-metric.md), within the inherited continuum construction; awaiting independent review. The complete positive electric covariance of an ordinary neutral positive tangent family cannot accumulate an atom at zero physical momentum. The proof retains translation-averaged positive-amplitude ensembles and their original electric covariance. It uses an exterior electric tangent invisible to the target coefficient channel, then the accepted bulk ground-energy limit. The conclusion includes the rotor component and applies to the positive polar moduli. It does not establish a mass gap, a rate of clustering, or a primary-affinity lower bound.
 
 ## The positive electric covariance

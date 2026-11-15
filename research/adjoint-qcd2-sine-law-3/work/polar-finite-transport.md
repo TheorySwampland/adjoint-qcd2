@@ -1,5 +1,7 @@
 # Finite polar transport from electric infrared tightness
 
+Subsequent update, 2026-11-15: [current-fixed-algebra.md](current-fixed-algebra.md) supplies bounded current-word equality for every charged tangent joining, with the two chiral orientations retained. Applying the transport proof below gives one-sided physical Haar equality at general rank. The [bilateral construction](bilateral-physical-cup.md) combines those identities into joint-orbit neutral orientation. At the pointed boundary, even CAR equals the current net, so both one-sided modulus comparisons hold for every charged phase and the quantitative bound \(A/g\leq\alpha_{2,1}\leq2A/g\) is now proved.
+
 Date: 2026-11-15. Status: an all-rank finite-transport estimate for the original charged tangent families, followed by a physical Haar comparison when their bounded reflected CAR joining is canonical. The actual calibrated center and its inverse local winding factor are retained. The estimate removes the earlier weighted radial-capacity obstruction without a lower bound on a polar modulus. Combined with the pointed faithfulness and primary-return results, it excludes a zero charged slope at the dimension-one boundary. These new derivations and their inherited continuum inputs await independent review. No all-rank primary-return theorem or sine profile is inferred.
 
 ## Input and frame
