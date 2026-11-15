@@ -159,6 +159,39 @@ This does not absorb the actual compact Majorana primary. Its induced current co
 
 The new dynamical restriction is (4) together with (13): the retained electric infrared form removes a concrete class of possible representation escape without replacing equal-time currents by null annihilation currents. The remaining primary return must use information beyond this color-rotation class.
 
+## A broad seam transported to infinity
+
+There is a quantitative strengthening for each fixed admitted state; this addition awaits independent review. Choose the smooth step with $\theta(x)=0$ for $x\leq1$ and $\theta(x)=1$ for $x\geq2$, and let
+
+$$
+h_R(x)=\exp(iT\theta(x/R)),\qquad R\geq1.
+\tag{14a}
+$$
+
+Let $V_R$ now denote the canonical standard implementer of this already constructed normal asymptotic rotation. This notation is confined to this subsection. For two scales, $\theta(x/S)-\theta(x/R)$ is compactly supported, so the same commuting-color and central-phase cancellation gives
+
+$$
+\|(V_R-V_S)\xi\|^2
+\leq\int\frac{|a(Rp)-a(Sp)|^2}{p^2}\,d\nu_{\varphi,T}(p),
+\qquad a=\widehat{\theta'}.
+\tag{14b}
+$$
+
+The right side tends to zero as both scales grow, by the inverse-square moment, absence of a zero atom, and Schwartz decay used in (9). The inverse implementers satisfy the same estimate. On every fixed local algebra the automorphisms in (14a) are eventually exactly the identity. The dense-vector argument (12) therefore gives mutually inverse strong limits implementing the identity normally on the represented central support. Since these are standard implementers, uniqueness of the cone-preserving implementation makes their limit the identity operator. Taking $S\to\infty$ in (14b) yields
+
+$$
+\boxed{\quad
+\|(V_R-I)\xi\|^2
+\leq\int\frac{|a(Rp)|^2}{p^2}\,d\nu_{\varphi,T}(p)
+\longrightarrow0.
+\quad}
+\tag{14c}
+$$
+
+In particular the corresponding transformed current states converge to the original state in predual norm, with distance at most twice the square root of the displayed integral. Both the position and width of the seam grow here; translating a fixed-width seam would leave an oscillatory Fourier factor without the vanishing $a(Rp)$ and is not covered by (14c).
+
+This is a fixed-state conclusion. A bound on the total inverse-square moment alone does not make the convergence uniform over a changing family of states: their weighted measures can concentrate at ever smaller nonzero momenta. Applying (14c) to a finite-circle thermodynamic family requires a justified diagonal approximation. Moreover, compact-loop approximants contain the compensating return at the far end. Their canonical current implementation does not by itself identify a one-sided physical electric-sector transport or the winding phase in polar-transport.md. Those global data cannot be removed by local convergence of the current automorphism.
+
 ## Central endpoint and the averaging obstruction
 
 The central-endpoint case does identify a particular rational current sector. Compactifying the line, a path from $1$ to $z^b\in Z(\mathrm{SU}(N))$ is the usual discontinuous-loop spectral flow. Its current action is the same affine transformation as that of the local cutoff loops above. At level $N$, its vacuum-sector label is the invertible simple current $J^b=N\Lambda_b$, with $b$ possibly replaced by $-b$ according to the orientation convention. Changing the interpolating path changes this action only by a compact current-loop inner automorphism. The conformal-vacuum statement that a discontinuous-loop soliton extends to a DHR sector exactly when its endpoint is central is [Panebianco, *Loop Groups and QNEC*, Theorem 30 and the following sector comparison](https://arxiv.org/html/2011.10491v2#S4). This identifies the algebraic action used here; it does not identify the bulk state with the conformal vacuum.

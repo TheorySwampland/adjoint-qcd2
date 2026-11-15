@@ -154,6 +154,56 @@ This is an upper bound on the cofactor magnitude: its vanishing order is at leas
 
 With a smooth compact choice of direction-dependent metrics, the same spectral-window argument is uniform on the projective direction space, using finitely many charts. A finite direction average therefore still tends to zero. All local connection and curvature norms can remain bounded through this degeneration. Thus neither a compact direction average nor bounded collar regularity makes the single-modification comparison constant positive.
 
+## First variation at the split limit
+
+There is a further cancellation at the split bundle in (5), which makes the proposed Gaussian coefficient extraction more restrictive. This additional all-rank calculation awaits independent review. Put $r=N-1$ and $L=\mathcal O_X(p)$. The chiral kernel at $E_*=L\oplus\mathcal O_X^{\oplus r}$ is
+
+$$
+K=H^0(\operatorname{End}_0E_*\otimes S)
+=H^0(L\otimes S)\otimes\mathbb C^r.
+\tag{13a}
+$$
+
+Choose its basis $\phi_i$ as the upper-row maps from the $i$th trivial summand into $L$, multiplied by the unique section of $L\otimes S$. Their products vanish pointwise, so $[\phi_i,\phi_j]=0$.
+
+Serre duality identifies the Dolbeault cokernel with $K^*$ through the trace pairing and $S^2=K_X$. For any smooth variation $a^{0,1}$ of the gauge connection, the first kernel-to-cokernel obstruction is therefore
+
+$$
+\begin{aligned}
+\mathsf M^{(1)}_{ij}
+&=\int_X\operatorname{tr}
+\bigl(\phi_i[a^{0,1},\phi_j]\bigr)\\
+&=\int_X\operatorname{tr}
+\bigl(a^{0,1}[\phi_j,\phi_i]\bigr)=0.
+\end{aligned}
+\tag{13b}
+$$
+
+This holds for every direction, not only for a Cartan or a Hecke-parameter variation.
+
+For the linear analytic family $D_t^+=D_*^++tV$, choose a complementary inverse $G$ of $D_*^+$, with $P$ the kernel projection and $Q$ the cokernel projection. The compatible finite skew Schur reduction gives
+
+$$
+\boxed{
+\mathsf M(t)
+=-t^2QVGVP+O(t^3).
+}
+\tag{13c}
+$$
+
+The linear term $tQVP$ is zero by (13b). The trace-dual skew pairing can be retained in the reduction, so $\mathsf M(t)$ is the actual odd skew matrix controlling the chiral small-mode block. For a general $C^2$ family the quadratic coefficient also contains its second connection variation, but $\mathsf M(t)=O(t^2)$ still follows from (13b).
+
+For even $N$, the block has odd complex dimension $r$. Every chiral Pfaffian minor uses $(r-1)/2$ entries of this $O(t^2)$ matrix. Its magnitude is therefore $O(t^{r-1})$, and the real mass cofactor pairs the two chiral minors. With the finite nonzero complementary-spectrum factor and a bounded scalar profile retained,
+
+$$
+\boxed{C_{A_t}(w)=O\!\left(|t|^{\,2(N-2)}\right).}
+\tag{13d}
+$$
+
+Equation (13) remains a valid coarse estimate. Equation (13d) sharpens it for a $C^2$ connection family through the split datum. Neither statement asserts that its displayed power is attained; higher cancellations are possible. The coefficient in (13c) contains the complementary Green operator, so it retains global exterior information rather than a universally normalized ordinary cap coefficient.
+
+This is Taylor/Fredholm vanishing order, not Wiener-chaos order. Real Gaussian Hermite coefficients mix Taylor orders through Wick contractions; a quadratic Taylor term already has a nonzero Gaussian constant coefficient. Gaussian orthogonality therefore cannot be applied by simply identifying these Taylor minors with independent chaos coefficients. Any attempted ordinary-determinant extraction must compute those contractions and their Green-return normalization explicitly.
+
 ## Relative determinant line
 
 The local algebra also shows exactly what a determinant-line construction retains. Put

@@ -238,6 +238,17 @@ $$
 
 Repeating this for each charged phase would orient the *individual* orbit by its neutral minimum. This is stronger than the currently known global reference-sector ordering, and would remove one competing-orientation ambiguity in the selection problem.
 
+At the dimension-one two-sector boundary, this conditional orientation already suffices for strict tension. The [exact orbit law](../../adjoint-qcd2-sine-law-2/work/defect-kernel.md) is \(f|_{\mathcal O\cap X_k}=(-1)^k c_{\mathcal O}\). Equation (19) therefore forces \(c_{\mathcal O}\leq-c_{\mathcal O}\), hence \(c_{\mathcal O}\leq0\), on every orbit. It follows that \(\beta_1=\inf_{\mathcal O}(-c_{\mathcal O})\geq0\). Combining this with the new [pointed primary-return result](pointed-primary-return.md), \(A=-\beta_0>0\), and the existing sine upper envelope would give
+
+$$
+\boxed{\qquad
+\frac{A}{g}\leq\alpha_{2,1}\leq\frac{2A}{g}.
+\qquad}
+\tag{20}
+$$
+
+Thus full polar Haar-restriction equality would prove strictness there without a uniform lower bound on every orbit amplitude. Equation (20) remains conditional on that equality; primary-sector normality alone does not establish it.
+
 The average of both moduli matters in this implication. Equality for only the right modulus does not combine with (4) to give (19), because the other neutral modulus can have a different mass response. Likewise equality only on local current observables is not equality of the full Haar images.
 
 The established results are (6), the physical-packet consequence (10), the exact word and transport remainders, and the finite-ground support mechanism. The full restriction equality (5), and therefore the per-orbit conclusion (19), remain unproved on the actual tangent class.
