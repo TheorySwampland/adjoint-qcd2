@@ -1,6 +1,8 @@
 # Odd-flux cofactor and the bulk mass response
 
-Date: 2026-11-01. Status: a new inverse-free reduction for every even $N$, awaiting later independent review. The linear positive-mass cofactor in an odd center-flux bundle is a sum of squared chiral Pfaffian minors, including for a nonnegative local mass profile. Its matched canonical trace constructs an explicit positive tangent trial. A uniform local cap comparison would therefore prove $\beta_0<0$ by adding local cofactors, without independence of vortex containers or exchanging the mass derivative with a thermodynamic limit. The required cap comparison, parity-changing sewing, and canonical Euclidean matching are not established here. A positive finite-volume cofactor alone gives no nonzero bulk bound.
+Date: 2026-11-01; flux scope updated 2026-11-15. Status: an inverse-free reduction for every even $N$, awaiting later independent review. The linear positive-mass cofactor in an odd center-flux bundle is a sum of squared chiral Pfaffian minors, including for a nonnegative local mass profile. Its matched canonical trace constructs an explicit positive tangent trial. A uniform local cap comparison in **primitive flux** would therefore prove $\beta_0<0$ by adding local cofactors, without independence of vortex containers or exchanging the mass derivative with a thermodynamic limit. The required cap comparison, parity-changing sewing, and canonical Euclidean matching are not established here. A positive finite-volume cofactor alone gives no nonzero bulk bound.
+
+The subsequent [torus kernel theorem](torus-kernel-multiplicity.md) restricts the usable flux: if $d=\gcd(N,b)$ and $N/d$ is even, every smooth connection with nontrivial torus spin has at least $d$ zero-mode doublets. Thus for even $N$ and nonprimitive odd $b$, every linear cofactor below is identically zero. The [canonical Clifford selection rule](center-mass-selection.md) independently gives the corresponding trace zero. The minor identity remains valid in these components, but a strictly positive comparison such as (20), (22), or (25) is impossible there. The choice $b=1$ remains available at every even rank and is used for the strict background construction below.
 
 ## The positive local cofactor
 
@@ -198,7 +200,7 @@ This is stronger than a formal pressure-derivative criterion: (14) explicitly re
 
 ## An additive local comparison
 
-Suppose a matched Euclidean representation has been constructed on the physical torus, with common local subtraction and relative topological normalization. Denote its ordinary and odd-flux positive gauge reference measures by $d\mu_0$ and $d\mu_b$. The fermions are retained in the following weights, rather than silently absorbed into a new Markov law:
+Fix a primitive odd flux $b$ and suppose a matched Euclidean representation has been constructed on the physical torus, with common local subtraction and relative topological normalization. Denote its ordinary and flux-$b$ positive gauge reference measures by $d\mu_0$ and $d\mu_b$. The fermions are retained in the following weights, rather than silently absorbed into a new Markov law:
 
 $$
 Z_{\rm u}(0)=\int W_0(A)\,d\mu_0(A),
