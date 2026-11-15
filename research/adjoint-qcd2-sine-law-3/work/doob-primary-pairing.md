@@ -228,3 +228,76 @@ The all-rank [current-ground moment theorem](current-ground-moment.md) controls 
 Although $X$ commutes with grade and Cartan charge, its eigenvalues inside their joint blocks are additional data. An inverse-grade estimate does not bound those conditional density eigenvalues, and hence does not bound (14). Local current variance likewise controls actual current moments, rather than these modular ratios.
 
 The present calculation therefore preserves a precise positive structure but obtains no nondecaying lower bound. A successful continuation must control the conditional primary-pair weight under the normalized two-leg flow, or prove a positive ground Gram by another mechanism. Replacing that task by unitality, a formal inverse-density formula, or an assumed primary-flip covariance would lose the essential dynamical information.
+
+## Frequency-dependent modular quadratic
+
+Update, 2026-11-15; awaiting independent review. The preceding unit's [thermal barrier calculation](../../adjoint-qcd2-sine-law-2/work/current-barrier.md) already excludes a global two-sided comparison of the actual ground with a scalar thermal exponential. Its actual ground has an algebraic integrated grade tail. A frequency-dependent modular quadratic avoids that particular scalar ansatz, but its non-Abelian commutator must be retained.
+
+Work first in one affine current chart on the finite-grade core, with the present normalization
+
+$$
+[J_n^a,J_m^b]=if^{abc}J_{n+m}^c+\kappa n\delta^{ab}\delta_{n,-m},
+\qquad \kappa=N/2,
+\qquad
+L_0=\frac1N\left(\frac{J_0^2}{2}+\sum_{n>0}A_n\right),
+\quad A_n=\sum_aJ_{-n}^aJ_n^a.
+\tag{18}
+$$
+
+For a bounded real sequence \(b_n\), define the grade-preserving quadratic form
+
+$$
+B=\frac{b_0}{2}J_0^2+\sum_{n>0}b_nA_n.
+\tag{19}
+$$
+
+For nonnegative \(b_n\) its positive closure is well defined; the finite-grade blocks also define it directly. No trace-class assertion for \(e^{-B}\) is needed here. For \(m>0\), put
+
+$$
+F_p^b=if^{abc}J_{m-p}^aJ_p^c,
+\qquad C_0=J_0^2/2.
+$$
+
+At a finite current cutoff the exact identity is
+\([B_R,J_m^b]=b_0[C_0,J_m^b]+\sum_{n=1}^Rb_n(F_{m+n}^b-F_n^b)-\kappa m b_m\mathbf1_{m\leq R}J_m^b\).
+Thus its upper-cutoff terms are retained before the cutoff is removed. On any fixed finite-grade vector the rearranged sums stabilize. Using
+\(F_p^b+F_{m-p}^b=NJ_m^b\) and
+\(F_m^b=[C_0,J_m^b]+(N/2)J_m^b\), one obtains
+
+$$
+\boxed{\begin{aligned}
+[B,J_m^b]={}&-\left(\kappa m b_m+\frac N2\sum_{p=1}^m b_p\right)J_m^b+R_m^b,\\
+R_m^b={}&(b_0-b_m)[C_0,J_m^b]
++\sum_{p>m}(b_{p-m}-b_p)F_p^b
+-\frac12\sum_{p=1}^{m-1}(b_p-b_{m-p})F_p^b.
+\end{aligned}}
+\tag{20}
+$$
+
+For a constant sequence this reduces to \([B,J_m^b]=-NbmJ_m^b\), exactly the Sugawara relation. Thus the additional linear Casimir term in (20) is necessary, even before considering the quadratic remainder.
+
+For example, the commuting-oscillator proposal with modular frequencies proportional to \(2\operatorname{arsinh}(cn/K)\), \(K\asymp gL\), suggests
+
+$$
+b_n=\frac{2\operatorname{arsinh}(cn/K)}{\kappa n},
+\qquad b_0=\frac{2c}{\kappa K}.
+\tag{21}
+$$
+
+These coefficients are bounded by \(C_N/K\), and their discrete differences over a displacement \(m\leq K\) are bounded by \(C_Nm/K^2\). This gives an actual form estimate, not an absolute sum of raw creation norms. Write \(E(\psi)=\langle\psi,(L_0+1)\psi\rangle\). Sugawara and Cauchy–Schwarz give
+
+$$
+\boxed{\quad
+|\langle\phi,R_m^b\psi\rangle|
+\leq C_N\frac m{K^2}
+\sqrt{\bigl(E(\phi)+m^2\|\phi\|^2\bigr)E(\psi)},
+\qquad 1\leq m\leq K.
+\quad}
+\tag{22}
+$$
+
+For the infinite tail \(p>m\), move \(J_{m-p}\) to the left vector; both resulting current factors are annihilation modes. Their squared norms sum to at most \(C_NE\), so the tail converges absolutely as a bilinear form. For \(1\leq p<m\), the corresponding creation sum on the left is at most \(C_N(E(\phi)+m^2\|\phi\|^2)\), by its affine central term. The zero-mode commutator has the same two-current form bound. These estimates extend (20)'s remainder from the finite-grade core to the displayed energy-form domain. They do not assert that its operator action is defined on every vector of that domain.
+
+On the known occupied scale \(E\asymp K^2\), (22) is \(O_N(m)\). The linear current term has that same available energy-bound scale: its coefficient is \(O_N(m/K)\), while the current norm is bounded by \(O_N(K)\). In particular, for physical frequencies \(m\asymp K\), neither the added linear term nor the bound on the quadratic remainder carries a vanishing circumference factor. This does not prove that the remainder is large in the actual ground; it shows that the accepted first-grade control alone does not justify discarding it. Additional cancellation or a stronger conditional estimate would be needed for a modular comparison.
+
+The nonconstant quadratic (19) is a chart calculation, not a constructed global gauge reference. Its coefficients are not automatically compatible with the inherited spectral-flow transitions; a covariant root-frequency completion would also have to retain the rotor and connection. No products of different \(A_n\)'s have been assumed to commute. Consequently (20)–(22) neither identify the physical Doob generator with a bosonic Ornstein–Uhlenbeck generator nor exclude other useful reference states or primary-specific modular estimates. They isolate the non-Abelian information missing from this frequency-dependent Gaussian attempt.

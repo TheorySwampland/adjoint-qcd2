@@ -233,6 +233,90 @@ is thus finite and strictly positive for almost every exterior sampled from the 
 
 No positive constant uniform in exterior or torus size follows. In particular, for each fixed finite volume one can find a positive-measure set with a lower ratio bound simply by decomposing the positive random variable into its superlevel sets, but the bound and the set's probability can deteriorate as the volume grows. The bulk nonvanishing criterion still needs their quantitative control.
 
+## Annular transfer and conditional likelihood
+
+This further annular consequence is new and awaits independent review. Fix the torus, a primitive $b$, and nested caps $D_r\subset D_R$. Keep one nonzero nonnegative mass profile $w$ supported in the smallest cap throughout. Localize the center clutching there as well, so the two bundle components have the same identified exterior for every larger cap. Enlarging the cap then integrates a zero-flux annulus; it does not move or add mass insertions.
+
+First, the actual matter transfer across such an annulus preserves its affine channels. At each smooth cutoff its generators are the Sugawara stress and gauge-coupled currents. The actual periodic gauge identifications on the annulus also act within current modules. Thus, with $P_\lambda$ the chiral affine-module projection and with the boundary circles identified in the usual unit-circle convention, every fixed-history transfer obeys
+
+$$
+K_A P_\lambda=P_\lambda K_A.
+\tag{18}
+$$
+
+The opposite chirality has the corresponding relation. Common scalar subtractions do not alter it, and it passes to the admitted transfer limit. In particular, gauge integration retains the support relation
+
+$$
+\mathcal T(P_\lambda QP_\lambda)
+=P_\lambda\mathcal T(Q)P_\lambda,
+\qquad
+\mathcal T(Q)=\int K_AQK_A^\dagger\,d\mu_{\rm ann}(A),
+\tag{19}
+$$
+
+on its admitted positive forms. No unitality or boundedness on every boundary vector is assumed in (19). The ordinary cap occupies $\mathcal V_0$, whereas the one-mass flux cap occupies $\mathcal V_{J^b\star\mathrm{adj}}$, as established in [sphere-cap-selection.md](sphere-cap-selection.md). For $N>2$ these are distinct. Annular positivity improvement within either module therefore cannot create an initially missing inserted-channel component. A boundary-energy upper bound alone does not exclude concentration on the ordinary vacuum face.
+
+The correctly normalized probability statement is separate from this support relation. Write $\Lambda$ for the common deterministic scalar conversion in [canonical-primitive-cofactor.md](canonical-primitive-cofactor.md), and retain its pure-gauge normalizations $Z_b^{\rm rad}$. On their respective full bundle components, define the ordinary probability and the unnormalized positive inserted measure by
+
+$$
+d\Pi_0
+=\frac{\Lambda Z_0^{\rm rad}}{Z_{\rm u}}F_{A,0}\,d\mu_0(A),
+\qquad
+d\Xi_{b,w}
+=\frac{\Lambda Z_b^{\rm rad}}{Z_{\rm u}}C_{A,b}(w)\,d\mu_b(A).
+\tag{20}
+$$
+
+Their total masses are $1$ and
+
+$$
+M_w=\Xi_{b,w}(1)
+=\frac{\mathcal C_b^{\rm can}(w)}{Z_{\rm u}}>0,
+\tag{21}
+$$
+
+respectively. Here $\mathcal C_b^{\rm can}(w)$ is the matched time-ordered local mass insertion; it is the uniform mass derivative only when $w=1$. Its finiteness follows from $C_A(w)\leq\|w\|_\infty C_A(1)$. The profile in this annular argument is fixed, rather than enlarged with $D_r$.
+
+Push both measures to the common exterior of $D_r$, and call the resulting Radon–Nikodym derivative $L_r$. If
+
+$$
+F_{0,r}(\eta)=\mathbb E_{\mu_0}[F_{A,0}\mid\eta],
+\qquad
+F_{b,r}^{w}(\eta)=\mathbb E_{\mu_b}[C_{A,b}(w)\mid\eta],
+$$
+
+then the exact pure-gauge marginal ratio, including its normalizations, gives
+
+$$
+\boxed{
+L_r(\eta)
+=
+\frac{K_{g^2|D_r|}(\zeta^bH_\eta)}
+{K_{g^2|D_r|}(H_\eta)}
+\frac{F_{b,r}^{w}(\eta)}{F_{0,r}(\eta)}.
+}
+\tag{22}
+$$
+
+Indeed, $d\mu_{b,r}/d\mu_{0,r}$ equals $Z_0^{\rm rad}/Z_b^{\rm rad}$ times the heat-kernel ratio in (22); the constants in (20) cancel it. The common $\Lambda$ cancels as well. The raw cap ratio alone is not the likelihood when this heat-kernel factor is omitted.
+
+Let $\mathcal F_r$ be the exterior sigma-algebra, viewed on the ordinary gauge probability space. Since $\mathcal F_R\subset\mathcal F_r$, consistency of the two exterior pushforwards yields
+
+$$
+\boxed{
+L_R=\mathbb E_{\Pi_0}[L_r\mid\mathcal F_R],
+\qquad
+\mathbb E_{\Pi_0}L_r=M_w.
+}
+\tag{23}
+$$
+
+For a bounded $\mathcal F_R$-measurable test $f$, both sides of the first identity integrate against $f\,d\Pi_0$ to $\int f\,d\Xi_{b,w}$, which proves it without identifying the two full bundle spaces. Thus these likelihoods form a reverse martingale as the caps grow.
+
+Conditional Jensen contracts convex functions of $L_r$, when their expectations exist. Equivalently, after normalizing the inserted measure by $M_w$, forgetting an annulus contracts the relative entropy of its exterior law against the ordinary fermion-weighted exterior law. No full-mass $L^2$ estimate is needed or inferred. These contractions preserve the total mean (21); they cannot furnish an absolute lower bound on it.
+
+Equations (19) and (23) record the limit of the fixed-width annulus route. It may regularize a component already present and reduce fluctuations of its likelihood. It supplies neither the incoming $J^b\star\mathrm{adj}$ weight nor a lower scale for $\mathcal C_b^{\rm can}(w)/Z_{\rm u}$. The [free-exterior decay](free-exterior-cap-decay.md) is compatible with this conclusion even after any fixed physical collar is included. The missing estimate concerns the actual thermodynamic distribution of that incoming channel, not positivity improvement across affine modules.
+
 ## Scope
 
 The actual gain is almost-sure minimal kernel and hence positive conditional primitive-flux cap weight on the admitted geometric law, with the complete finite enhancement retained. It replaces a formal full-support assumption by boundary-preserving Gaussian curvature directions and finite analytic rank loci. It does not replace those curvature directions by arbitrary smooth connection additions.

@@ -158,3 +158,60 @@ on each represented component where $P$ is defined. Thus escape from the tangent
 This does not absorb the actual compact Majorana primary. Its induced current correspondence is not identified with an automorphism $\alpha_h$ of the form above. In particular, normality for color-loop automorphisms does not establish normality of a noninvertible affine primary endomorphism or of its physical full-field junction. Such an identification or a further module estimate would be additional input. No KMS statement, full spectral gap, positive primary affinity, or sine lower bound is concluded.
 
 The new dynamical restriction is (4) together with (13): the retained electric infrared form removes a concrete class of possible representation escape without replacing equal-time currents by null annihilation currents. The remaining primary return must use information beyond this color-rotation class.
+
+## Central endpoint and the averaging obstruction
+
+The central-endpoint case does identify a particular rational current sector. Compactifying the line, a path from $1$ to $z^b\in Z(\mathrm{SU}(N))$ is the usual discontinuous-loop spectral flow. Its current action is the same affine transformation as that of the local cutoff loops above. At level $N$, its vacuum-sector label is the invertible simple current $J^b=N\Lambda_b$, with $b$ possibly replaced by $-b$ according to the orientation convention. Changing the interpolating path changes this action only by a compact current-loop inner automorphism. The conformal-vacuum statement that a discontinuous-loop soliton extends to a DHR sector exactly when its endpoint is central is [Panebianco, *Loop Groups and QNEC*, Theorem 30 and the following sector comparison](https://arxiv.org/html/2011.10491v2#S4). This identifies the algebraic action used here; it does not identify the bulk state with the conformal vacuum.
+
+A positive average cannot use noncentral endpoints to manufacture a localized CP map while cancelling their exterior action. Indeed, let
+
+$$
+\Phi(a)=\int\alpha_h(a)\,d\mu(h)
+\tag{15}
+$$
+
+be a normalized positive average and suppose $\Phi(a)=a$ for every $a$ in the exterior current algebra of a fixed interval. For each exterior unitary $a$,
+
+$$
+\boxed{\quad
+\int(\alpha_h(a)-a)^*(\alpha_h(a)-a)\,d\mu(h)
+=2I-\Phi(a)^*a-a^*\Phi(a)=0.
+\quad}
+\tag{16}
+$$
+
+Applying a faithful normal functional and then a countable generating set of exterior current unitaries shows that $\alpha_h$ fixes that exterior algebra for almost every $h$. The faithful affine current action forces $\operatorname{Ad}h(x)=I$ there. Smoothness and discreteness of the center then make the endpoint central. Thus a genuinely localized average of this form reduces to the $J^b$ actions, up to compact current operations.
+
+In the rational current category, their tensor, direct-sum and subobject closure is pointed. The adjoint quantum dimension is
+
+$$
+d_{\rm adj}=d_{\rm fund}^2-1
+=\cot^2\!\frac{\pi}{2N}>1\qquad(N>2),
+\tag{17}
+$$
+
+so adjoint is absent from that closure. Equivalently, a CP branch with the adjoint current correspondence cannot be dominated by a channel whose Stinespring correspondence is a sum of $J^b$ correspondences: Stinespring Radon--Nikodym domination would make it a subcorrespondence. Compact-current Kraus words and their algebraic direct-sum closure do not alter this conclusion. This is an obstruction to such a channel identity in the rational category, or in a realization retaining that correspondence decomposition. It is not an obstruction to new dynamical screening or to adjoint normality in the bulk folium.
+
+There is an additional limitation on (16): it requires equality of CP maps on the exterior algebra. Equality only of exterior state expectations is weaker and does not force the endpoint to be central. A state-dependent comparison may therefore evade this computation, but the current rotation theorem supplies no such comparison with the actual primary functional.
+
+## The even extension step
+
+The finite-index conformal extension makes the missing operation explicit. Write $\mathcal A=\mathrm{SU}(N)_N\subset\mathcal B=\mathrm{SO}(N^2-1)_1$, with $\mathcal B$ the even fermion net, $\iota$ the inclusion, $\theta=\bar\iota\iota$ its canonical current object, and $v$ its fermion-vector sector. The general adjoint-fermion branching is described in [Komargodski--Ohmori--Roumpedakis--Seifnashri, Section 7 and Appendix D](https://arxiv.org/abs/2008.07567).
+
+One can see the relevant parity directly. The crossing-root product
+
+$$
+\prod_{1\leq i\leq b<j\leq N}\psi^{ij}_{-1/2}|0\rangle
+\tag{18}
+$$
+
+has highest weight $N\Lambda_b$, grade $b(N-b)/2$, and parity $(-1)^{b(N-b)}$. The crossing-root subspace is abelian, giving the affine highest-weight condition. Consequently, at even $N$ and odd $b$, $J^b$ lies in the vector branch and induction gives
+
+$$
+\theta J^b=\operatorname{Res}_{\mathcal A}(v)\supset\mathrm{adj},
+\qquad
+\mu:=J^{-b}\mathrm{adj}\subset\theta.
+\tag{19}
+$$
+
+For odd $N$, all these simple currents instead have even parity and induce the vacuum branch. Equation (19) is a genuine algebraic route from the seam to adjoint, but it explicitly uses the nonpointed even-extension object $\mu$, whose quantum dimension is $d_{\rm adj}$. Once the sectors are coherently realized, composing with the already normal invertible $J^b$ shows that normality of $\mu$ is equivalent to normality of adjoint. The finite index provides no estimate for this step. Passing through the extension's conditional expectation therefore imports the missing module rather than deriving its normality from the color rotations.
