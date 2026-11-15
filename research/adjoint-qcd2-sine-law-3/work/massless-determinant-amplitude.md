@@ -322,6 +322,8 @@ Equation (27) is not nonexistence of an axial fermion amplitude. A stochastic ga
 
 ## Canonical replica heat bound
 
+Update, 2026-11-15: [canonical-primitive-cofactor.md](canonical-primitive-cofactor.md) now identifies the actual closed Ramond/NS history with its geometric probability limit and applies the replica bound below, including bounded mass insertions. This proves all-area integrability and a single common deterministic normalization for the ordinary amplitude and primitive-flux cofactor. It does not turn this ordinary replica argument into a theorem for arbitrary full-field source networks.
+
 There is an all-coupling moment bound for the already constructed canonical, white-time regulator. Its scope should be kept separate from the elliptic or temporally colored family above.
 
 Take \(r\) adjoint Majorana copies coupled to the same gauge field, and let

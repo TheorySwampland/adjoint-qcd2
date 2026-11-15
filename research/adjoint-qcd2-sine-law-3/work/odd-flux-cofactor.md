@@ -1,10 +1,10 @@
 # Odd-flux cofactor and the bulk mass response
 
-Date: 2026-11-01; flux scope updated 2026-11-15. Status: an inverse-free reduction for every even $N$, awaiting later independent review. The linear positive-mass cofactor in an odd center-flux bundle is a sum of squared chiral Pfaffian minors, including for a nonnegative local mass profile. Its matched canonical trace constructs an explicit positive tangent trial. A uniform local cap comparison in **primitive flux** would therefore prove $\beta_0<0$ by adding local cofactors, without independence of vortex containers or exchanging the mass derivative with a thermodynamic limit. The required cap comparison, parity-changing sewing, and canonical Euclidean matching are not established here. A positive finite-volume cofactor alone gives no nonzero bulk bound.
+Date: 2026-11-01; flux and matching scope updated 2026-11-15. Status: an inverse-free reduction for every even $N$, awaiting later independent review. The linear positive-mass cofactor in an odd center-flux bundle is a sum of squared chiral Pfaffian minors, including for a nonnegative local mass profile. Its canonical trace constructs an explicit positive tangent trial. The subsequent [canonical primitive-cofactor theorem](canonical-primitive-cofactor.md) now supplies the closed-torus parity-changing sewing, original Ramond mass normalization, and finite inserted integrals at arbitrary fixed area. A uniform local cap comparison in **primitive flux** would therefore prove $\beta_0<0$ by adding local cofactors, without independence of vortex containers or exchanging the mass derivative with a thermodynamic limit. That uniform comparison remains open; finite-volume strict positivity gives no nonzero bulk bound.
 
 The subsequent [torus kernel theorem](torus-kernel-multiplicity.md) restricts the usable flux: if $d=\gcd(N,b)$ and $N/d$ is even, every smooth connection with nontrivial torus spin has at least $d$ zero-mode doublets. Thus for even $N$ and nonprimitive odd $b$, every linear cofactor below is identically zero. The [canonical Clifford selection rule](center-mass-selection.md) independently gives the corresponding trace zero. The minor identity remains valid in these components, but a strictly positive comparison such as (20), (22), or (25) is impossible there. The choice $b=1$ remains available at every even rank and is used for the strict background construction below.
 
-The later [sphere cap theorem](sphere-cap-selection.md) also restricts the *boundary test space*: for $N>2$, the ordinary cap and the once-inserted flux cap occupy different affine current modules. Thus (25) cannot hold on the whole boundary Hilbert space or a test space containing the ordinary vacuum cap. The viable target is (22), or a comparison paired only with the actual torus exterior cone. The [Hecke investigation](hecke-cofactor-obstruction.md) rules out a single elementary modification as a universal spanning construction, but constructs a positive primitive-flux completion for every fixed smooth exterior. That pointwise positivity has not been made uniform in the physical exterior ensemble.
+The later [sphere cap theorem](sphere-cap-selection.md) also restricts the *boundary test space*: for $N>2$, the ordinary cap and the once-inserted flux cap occupy different affine current modules. Thus (25) cannot hold on the whole boundary Hilbert space or a test space containing the ordinary vacuum cap. The viable target is (22), or a comparison paired only with the actual torus exterior cone. The [conditional Gaussian theorem](conditional-cap-positivity.md), combined with canonical integrability, now gives a finite strictly positive cap ratio almost surely under the ordinary fermion-weighted exterior law. The [free-exterior estimate](free-exterior-cap-decay.md) excludes a pointwise all-exterior constant at higher even rank. A lower bound on a set of uniformly positive probability remains viable and unproved.
 
 ## The positive local cofactor
 
@@ -58,7 +58,7 @@ $$
 
 Equivalently, the local cofactor density is the total cofactor times one half of the real kernel-projector density. It is nonnegative and integrates to $C_D(1)$. This is a special property of the scalar mass insertion. General zero-mode-saturating source minors need not have a sign.
 
-A positive real local renormalization factor preserves (3). Its mass derivative contributes nothing at $m=0$, since the odd-flux uninserted Pfaffian vanishes there. A common scalar subtraction consequently cannot create or remove the linear cofactor. Constructing its rough limit and matching its mass normalization still require the corresponding inserted-amplitude theorem; the ordinary uninserted convergence alone is insufficient.
+A positive real local renormalization factor preserves (3). Its mass derivative contributes nothing at $m=0$, since the odd-flux uninserted Pfaffian vanishes there. A common scalar subtraction consequently cannot create or remove the linear cofactor. The rough inserted limit and physical mass normalization are now supplied by [odd-cofactor-variation.md](odd-cofactor-variation.md) and [canonical-primitive-cofactor.md](canonical-primitive-cofactor.md); they do not follow from ordinary uninserted convergence alone.
 
 ## Finite-volume strictness at every even rank
 
@@ -80,7 +80,7 @@ $$
 
 For NSNS spin, a zero momentum requires both eigenvalues to be $-1$. At every even $N$, the unique color label is $(a,b)=(N/2,N/2)$. Its complex line is stable under adjoint conjugation and is the complexification of one real color line. The two real spin components therefore give exactly one $J$-complex zero mode. With periodic spatial and antiperiodic temporal spin, the same argument uses $(a,b)=(N/2,0)$, after assigning the spatial cycle to $P$. All other modes have nonzero momentum.
 
-Hence (4) is strictly positive at this smooth flat connection, and remains positive in a sufficiently small smooth neighborhood. An appropriately matched finite-volume gauge law with support on such a neighborhood therefore has a strictly positive integrated cofactor. This conclusion is conditional on that support and amplitude matching; it is not an all-coupling integrability theorem for the rough gauge law.
+Hence (4) is strictly positive at this smooth flat connection, and remains positive in a sufficiently small smooth neighborhood. This is a smooth strictness witness. The later conditional Gaussian and canonical replica theorems supply the stronger almost-sure positivity and all-area finite integrals; those conclusions are not inferred from this background alone.
 
 The normalized zero mode at the flat connection has constant density $1/\mathcal A$, where $\mathcal A$ is the torus area. Consequently a fixed disk captures only its area fraction in (5). A nonzero cofactor and zero classical curvature cost do not supply a lower bound for its density as the torus grows. Index information controls the parity of the kernel, not the extensive normalization of the inserted gauge integral.
 
@@ -134,7 +134,7 @@ $$
 \tag{11a}
 $$
 
-The factor $j=N/2$ vanishes. Consequently $\operatorname{Tr}(R_b F(H_L(0)))=0$ for every trace-class spectral function for which the displayed product is defined. This is stronger than the partition identity and requires no new Euclidean matching. The second identity in (11) uses the full parity/sector trace and the chiral mass-sign transformation. Matching the positive cofactor integral to the derivative (12), including its component phase, remains a separate requirement.
+The factor $j=N/2$ vanishes. Consequently $\operatorname{Tr}(R_b F(H_L(0)))=0$ for every trace-class spectral function for which the displayed product is defined. This is stronger than the partition identity and requires no Euclidean matching. The second identity in (11) uses the full parity/sector trace and the chiral mass-sign transformation. The separate canonical-primitive-cofactor.md theorem now matches the positive integral to (12), fixing $\epsilon_b=-1$ for primitive flux in the stated Ramond/NS convention.
 
 Assume that the matched derivative
 
@@ -202,7 +202,7 @@ This is stronger than a formal pressure-derivative criterion: (14) explicitly re
 
 ## An additive local comparison
 
-Fix a primitive odd flux $b$ and suppose a matched Euclidean representation has been constructed on the physical torus, with common local subtraction and relative topological normalization. Denote its ordinary and flux-$b$ positive gauge reference measures by $d\mu_0$ and $d\mu_b$. The fermions are retained in the following weights, rather than silently absorbed into a new Markov law:
+Fix a primitive odd flux $b$. The matched Euclidean representation on the physical Ramond/NS torus is now supplied by canonical-primitive-cofactor.md, with common local subtraction and relative topological normalization. In (18), use $d\mu_0,d\mu_b$ for its **unnormalized** positive gauge references, including their exact gauge-sector normalization and common deterministic canonical conversion. If normalized probability measures are used instead, the factors $\lambda Z_{0,T}^{\rm rad}$ and $\lambda Z_{b,T}^{\rm rad}$ in that theorem must remain explicit. The fermions are retained in the following weights, rather than silently absorbed into a new Markov law:
 
 $$
 Z_{\rm u}(0)=\int W_0(A)\,d\mu_0(A),
@@ -255,7 +255,7 @@ F_b^D(\eta)
 \tag{21}
 $$
 
-All full-operator exterior dependence remains in these integrands. If the common-exterior disintegration and relative normalizations are supplied, the sufficient conditional statement is
+All full-operator exterior dependence remains in these integrands. With the matched common-exterior disintegration and relative normalizations retained, the sufficient conditional statement is
 
 $$
 \boxed{\displaystyle
@@ -265,6 +265,17 @@ F_b^D(\eta)\geq\frac{c_N}{g}F_0(\eta).
 $$
 
 It suffices for (22) to hold on a set carrying a uniformly positive fraction $p_N$ of the ordinary fermion-weighted exterior measure; (3) lets one discard its complement and replaces $c_N$ by $p_Nc_N$. Pure Yang–Mills probability of that set does not establish its probability after the ordinary Pfaffian reweighting.
+
+The new matching fixes these conditional normalizations explicitly. With a common unnormalized exterior reference, the measures $d\mu_b^\eta$ in (21) include the disk heat-kernel factor. In terms of normalized disk bridges, the two conditional weights are proportional to
+
+$$
+K_{g^2a_0}(H_\eta)\,\mathbb E_0^\eta W_0,
+\qquad
+K_{g^2a_0}(\zeta^bH_\eta)\,\mathbb E_b^\eta C_A(w_D),
+\tag{22a}
+$$
+
+with the same common exterior factor; the opposite boundary convention inverts the holonomies. The ratio of these two heat-kernel factors is bounded above and below by positive constants on the compact group at the fixed cap area. Thus the almost-sure positivity and the positive-probability-set criterion are equivalent in the normalized-bridge convention of conditional-cap-positivity.md and the matched convention of (21). No component-dependent constant is freely adjusted.
 
 There is a concrete inverse-free boundary formulation of (22). Suppose parity-changing chiral determinant-line sewing has been established in a common boundary space. For an exterior chiral amplitude $e$, an ordinary cap amplitude $a_0$, and the flux-$b$ cap amplitudes $a_{b,j}$ with one chiral insertion in the profile $w_D$, Pfaffian Laplace expansion gives
 
@@ -310,4 +321,4 @@ The sewing qualification is essential. The odd-dimensional spectral-minor identi
 
 Even after this interface is supplied, positivity of both operators in (24) does not imply (25). At finite boundary dimension, one needs at least $\ker Q_b^D\subseteq\ker Q_0$ and a quantitative positive generalized-eigenvalue bound. Strict positivity at every finite cutoff could still have a comparison constant tending to zero as the boundary modes grow. The mod-two index gives a global zero mode, whereas (25) controls its inserted cap overlap against every relevant exterior amplitude. The massive local-resolvent estimates in [local-pfaffian-variation.md](../../adjoint-qcd2-sine-law-2/work/local-pfaffian-variation.md) do not supply this massless cofactor bound; their inverse constants deteriorate at zero mass and they vary within a fixed bundle.
 
-The usable target is therefore the fixed-scale actual-exterior conditional estimate (22), or a relative minor-Gram estimate (25) on a justified restricted exterior cone, together with the stated sewing and canonical matching. The full-boundary version is excluded by sphere-cap-selection.md at $N>2$. The unrestricted cap's pointwise positivity for each smooth exterior is supplied by hecke-cofactor-obstruction.md under its integration hypotheses; the missing issue is a volume-uniform lower comparison on a set of positive ordinary fermion-weighted exterior probability. Once supplied, positivity and additivity complete the bulk-first mass-response argument through the explicit state (14). For odd $N$, the adjoint torus mod-two index is zero for these center twists, so this particular forced linear-cofactor mechanism does not apply.
+The remaining target is the fixed-scale actual-exterior estimate (22), or a relative minor-Gram estimate (25) on a justified restricted exterior cone. The canonical closed-torus matching and almost-sure finite cap positivity are now supplied by the cited follow-up theorems. The full-boundary version is excluded at $N>2$, and free-exterior-cap-decay.md excludes a pointwise volume-uniform comparison in the natural smooth-exterior extension. What is still needed is a lower comparison on a set of uniformly positive ordinary fermion-weighted exterior probability. Once supplied, positivity and additivity complete the bulk-first mass-response argument through the explicit state (14). For odd $N$, the adjoint torus mod-two index is zero for these center twists, so this particular forced linear-cofactor mechanism does not apply.

@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Status: a deterministic extension of the smooth cap construction to regular gauges of negative Hölder class, awaiting independent review. A unitary connection in $C^{-\epsilon}$, $0<\epsilon<1/2$, determines an ordinary holomorphic bundle through local invertible $C^{1-\epsilon}$ complex frames. Its holomorphic sections identify the kernel of the closed symmetrized Dirac realization. Every fixed such torus exterior at even rank admits a flux-one completion with exactly one zero-mode doublet, whose local scalar mass pairing is positive. Positivity of the complete renormalized cofactor additionally requires the finite nonzero-spectrum normalization, including its quadratic enhancement. No conditional gauge-law support or uniform bulk comparison is asserted.
 
+Continuation: [conditional-cap-positivity.md](conditional-cap-positivity.md) uses these completions to prove minimal kernel almost surely under the actual conditional cap law. [canonical-primitive-cofactor.md](canonical-primitive-cofactor.md) supplies its calibrated finite cofactor normalization and all-area integrability. The exterior-uniform bulk comparison remains open.
+
 ## Local complex frame
 
 Let $A_{\bar z}$ be a matrix-valued distribution of class $C^{-\epsilon}$ on a disk, with $0<\epsilon<1/2$. Set $s=1-\epsilon$. The dyadic product estimate
