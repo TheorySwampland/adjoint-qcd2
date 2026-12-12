@@ -1,0 +1,138 @@
+\section{由热力学极限下的联合态推出带电下界}\label{sec:charged-bound}
+
+\begin{lemma}[各通量扇区的响应]\label{lem:profile}
+采用主定理的通量约定及\partref{response}的切线响应，下面推导
+\begin{equation*}
+\boxed{\ \beta_k=r_k\beta_0,\quad
+ \alpha_{N,k}=\frac{2(-\beta_0)}{g}\tan\!\frac{\pi}{2N}\sin\!\frac{\pi k}{N}
+ \quad(N\ge3).\ }
+\tag{1}\label{eq:charged-bound:1}
+\end{equation*}
+这里 $r_j=1-2\tan\theta\sin(\pi j/N)$，$\theta=\pi/(2N)$。当 $g=1$ 时，归一化如上式所示。对其他 $g$，使用带量纲的响应 $\beta_k(g)=g\beta_k(1)$。这一部分容许 $\beta_0=0$，严格不等式另行证明。
+当 $N=2$ 时，结论为 $0\le\beta_1\le-\beta_0$。
+\end{lemma}
+
+\subsection{此步所需的结论}
+
+\begin{proof}
+证明用到前文的三项结论。
+
+\begin{enumerate}
+\item \partref{regulator}、\partref{arc}和\partref{response}给出按指定次序所取的极限、关系 $\alpha_{N,k}=(\beta_k-\beta_0)/g$ 及质量项的符号。每个固定的 $Q$ 对应乘子 $\eta_Q=Q^2/(p^2+Q^2)$，两侧共用的实波包在每一侧的 Fourier 变换均为 $\sqrt{\eta_Q}$。其紧支撑逼近在 $L^2$ 中收敛，因而在 CAR 范数下也收敛。\partref{response}式 (9)–(10) 中的频带截断在取热力学极限之后才去掉。
+
+\item 作费米宇称平均和空间平移平均，并取共同的局域收敛子序列。对每个带电切线序列，用 $\varphi_R,\varphi_P$ 表示其两个手征边际态，它们是经过颜色平均的局域正规偶态。由\partref{comparison}式 (11)，这两个态各自使典范能量达到最小值。由\partref{mixing}和\partref{support}可知，支撑投影 $p_i=s(\varphi_i)$ 与实际的流酉群对易。令 $M_i=p_i F^{**}p_i$，相应的反射联合态为
+\begin{equation*}
+\chi_Z(x,y)=q_{\varphi_R}(p_R x p_R,\mathcal{J}(p_P y p_P)),
+    \quad q_\varphi(x,y)=\langle h_\varphi^{1/4} x h_\varphi^{1/4},h_\varphi^{1/4} y h_\varphi^{1/4}\rangle .
+\tag{2}\label{eq:charged-bound:2}
+\end{equation*}
+由\partref{comparison}式 (3) 和\partref{support}式 (13)，$\mathcal{J}:M_P\to M_R$ 是正规保幺完全正映射，满足 $\varphi_R\mathcal{J}=\varphi_P$，并对所有流满足 $\mathcal{J}(p_P b)=p_R b$。这一配对关于第一个变量是共轭线性的。联合态在两侧同时作平移、宇称和颜色变换时不变，故由忠实角代数上配对的非退化性得到 $\mathcal{J}$ 的协变性。
+
+\item \partref{comparison}式 (12)–(15) 给出宽绕行及试探态上界 $\beta_k\le r_k\beta_0$。\partref{response}的极分解不等式给出 $\beta_0\le0$，并给出与试探态的特征标无关的比较结论。下文讨论归一化的中心分量时将用到\partref{comparison}的式 (16)。
+\end{enumerate}
+
+\subsection{联合态映射的绕行本征算子}
+
+在一个固定区间内取手征绕行的生成元 $u$。在一列逐渐增大的区间内，存在紧支撑的流酉算子 $x_s$，使得 $u_s=x_su$ 满足
+\begin{equation*}
+\chi_Z(u_s,u_s)\longrightarrow \zeta^{\pm k},
+ \qquad q_{\varphi_i}(u_s,u_s)\longrightarrow1 .
+\tag{3}\label{eq:charged-bound:3}
+\end{equation*}
+
+这就是\partref{comparison}式 (13) 中校准过的绕行，取向也可相反。由收缩不等式及两个典范对角值都不超过 1 这一事实，便得它们的极限。
+
+对 $i=P,R$，记 $v_i=p_i u p_i$，$u_{s,i}=p_i u_s p_i=x_{s,i}v_i$。起初只知这些算子是收缩算子。由式 (2) 中对称实现的收缩性，或对两个典范范数使用 Cauchy–Schwarz 不等式，得到
+\begin{equation*}
+|\chi_Z(u_s,u_s)|^2
+ \le q_{\varphi_R}(u_{s,R},u_{s,R})\,q_{\varphi_P}(u_{s,P},u_{s,P})
+ \le1 .
+\end{equation*}
+因此两个典范范数的平方都趋于一。由于
+\begin{equation*}
+q_\varphi(w,w)\le\tfrac{1}{2}\varphi(w^*w+ww^*),
+\end{equation*}
+
+可得 $\varphi_i(v_i^*v_i)=1$，再由忠实性得 $v_i^*v_i=p_i$。故 $(1-p_i)u p_i=0$。此外，由单流融合可知，$u^N$ 在相差一个相位的意义下是流酉算子。因此支撑子空间在 $u$ 的正向作用下不变，就蕴含它在逆作用下也不变。于是 $v_i$ 和 $u_{s,i}$ 在各自的角代数上都是酉算子。对酉算子 $w$，有 $\|w h_\varphi^{1/2}-h_\varphi^{1/2}w\|_2^2=2(1-q_\varphi(w,w))$。现在可将式 (2) 的第一个变量 $u_{s,R}$ 移过半密度，由 Hilbert–Schmidt 内积的 Cauchy–Schwarz 不等式，误差以 $\sqrt{2(1-q_{\varphi_R}(u_{s,R},u_{s,R}))}\,\|\mathcal{J}(u_{s,P})\|$ 为界，从而
+\begin{equation*}
+\zeta^{\pm k}
+ =\lim_s\varphi_R(u_{s,R}^*\mathcal{J}(u_{s,P}))
+ =\varphi_R(v_R^*\mathcal{J}(v_P)).
+\end{equation*}
+
+最后一个等号利用了流代数包含在乘法域中这一事实。若一个收缩算子在忠实态下的期望的模为一，则它等于该相位乘以恒等算子。因此
+\begin{equation*}
+\mathcal{J}(v_P)=\zeta^{\pm k} v_R.
+\tag{4}\label{eq:charged-bound:4}
+\end{equation*}
+
+\subsection{同一区间上的两种操作}
+
+应用\partref{localization}的结论，在 $M_R$ 中考察 $C(x)=p_R x p_R$ 及 $D(x)=\mathcal{J}(p_P x p_P)$。在该引理给出的 $e$ 上写成 $C(\psi)=a\lambda(\psi)$，$D(\psi)=b\lambda(\psi)$，其中 $a>0$，$b$ 是实中心元。在 $e$ 上的等式均按压缩后的等式理解。商
+\begin{equation*}
+z=e v_R\lambda(u)^*
+\end{equation*}
+在该角代数上是偶酉算子。两个酉算子实现相同的谱流，故此商与流代数对易。又因 $\tau_t u=w_tu$，其中 $w_t$ 属于流代数，且\partref{localization}式 (6) 给出这些输运算子的一致性，故此商平移不变。由渐近对易的论证可知，$z$ 是中心元。此外，$z^N=e$，因为 $u^N$ 属于流代数。在每个中心分量 $q_i$ 上，若 $z=\zeta^i$，则相对于 $\lambda$ 的两个绕行系数分别为 $\zeta^i$ 及 $\zeta^{i\pm k}$。
+
+对任意非零中心子投影 $q\le q_i$，取一个从 $qM_R$ 到 $q\lambda(F(I))$ 的保幺完全正投影，其中区间 $I$ 包含该绕行的支撑。由有限模逼近，局域 CAR 因子超有限，从而具有内射性，故这样的投影存在。由于 $F(I)$ 是因子，且限制后的表示非零又正规，该表示忠实。分别对 $qC$ 和 $qD$ 的结果施以该投影，再用局域同构的逆映射拉回。由此得到两个真正的局域保幺完全正映射，均逐点固定 $B(I)$。该投影是关于其像代数的双模映射，把每个输入的中心元送到介于其谱上下界之间的标量。无须投影本身正规，因为由\partref{local-operation}中的序估计，所得两个映射都是正规的。在任意联合谱截断上应用该节的定理，得到
+\begin{equation*}
+0\le a\le r_i,\qquad b\le r_{i\pm k}\quad\text{限制到 }q_i .
+\end{equation*}
+
+这一步容许两种操作具有不同的中心相位。不能仅凭一个边际态来自中性的算子模就令 $i=0$。
+
+当 $N=3$ 时，$r_1=r_2=0$。当 $N\ge4$ 时，$2\tan\theta\le2\tan(\pi/8)<1$。因此，只要 $N\ge3$，每个 $r_j$ 就都非负。此外，$r_j r_l\le r_{j-l\bmod N}$。事实上，对满足 $0<A\le B<\pi$ 且取自 $\pi j/N$ 的两个角，有
+\begin{equation*}
+\sin A+\sin B-\sin(B-A)
+ =\sin A\sin B\big(\tan(A/2)+\cot(B/2)\big)
+ \ge 2\tan\theta\,\sin A\sin B .
+\end{equation*}
+
+若有一个角为零，直接得到等号。因此，在中心的序关系下有 $ab\le r_k e$。无须证明 $b$ 的绝对值不超过 $r_{i\pm k}$。
+
+\subsection{可实现的中性比较态}
+
+若 $e=0$，式 (2) 中所有初级场的对角值均为零，由 $\beta_0\le0$ 即得所需下界。否则构造如下正泛函，它通常未经归一化。
+\begin{equation*}
+\sigma(x)=\varphi_R(\lambda(x)),\qquad t=\sigma(1)=\varphi_R(e)>0 .
+\end{equation*}
+
+这是偶泛函，在平移和锚点处的颜色变换下不变。事实上，由\partref{localization}式 (1)–(2) 及两侧同时作颜色变换时的协变性，得到 $a,e$ 的不变性及归一化场的协变性。由流的一致性得 $\sigma|_B\le\varphi_R|_B$。更确切地，由\partref{comparison}式 (16) 中限制到中心分量的论证可知
+\begin{equation*}
+e_{\mathrm{ch}}(\sigma/t)=e_* .
+\tag{5}\label{eq:charged-bound:5}
+\end{equation*}
+因此，它的完整典范配对可由一个物理切线序列实现。无须知道该试探态所属的扇区。由\partref{response}式 (12)–(13) 中有限周长下的两个正算子模可知，即使尚未选取中性比较态，其质量响应也以 $\beta_0$ 为下界。
+
+对实紧支撑波包 $y=\psi(f)$，由式 (2) 及中心系数的界可得
+\begin{equation*}
+\operatorname{Re}\chi_Z(y,y)
+ \le r_k\,q_{\varphi_R}(\lambda(y),\lambda(y))
+ \le r_k\,q_\sigma(y,y).
+\tag{6}\label{eq:charged-bound:6}
+\end{equation*}
+在第一个不等式中，对称嵌入的两侧可使用同一中心因子，且 $C(y)=0$ 在 $e$ 以外成立。第二个不等式通过限制到所表示的 CAR 代数得到。具体地，取 $eM_R$ 上的未归一化态及其由 $\exp(iu\lambda(y))$ 给出的共轭态，沿映入该角代数的保幺表示 $\lambda$ 限制这两个态。典范亲和度在限制下不减。比较 $u^2$ 项时，通常的二阶矩相同，余下的就是式 (6) 中的不等式。归一化关系为 $q_\sigma=tq_{\sigma/t}$。无须假设 $\sigma$ 在原代数上忠实。
+
+由本节所列第 1 项中的范数逼近，在每个固定的物理频带上，可将式 (6) 用于质量滤波器的平方根。中性比较态与频带无关。计入物理质量项的负号并去掉频带截断后，每个带电切线响应 $f_Z$ 都满足
+\begin{equation*}
+f_Z\ \ge\ r_k\,t\, f_{\mathrm{can}}(\sigma/t)
+       \ \ge\ r_k\,t\,\beta_0
+       \ \ge\ r_k\,\beta_0 .
+\end{equation*}
+
+取下确界，再用本节所列第 3 项，式 (1) 得证。在前述引理的基础上，这个结果确定了 $N\ge3$ 时关于通量的完整函数形式。无须假设物理相只有有限多个，也无须将有限圆周上的导数与体区导数互换。当 $N=2$ 时，$r_1=-1$，最后一步利用正性的比较不再适用。
+
+\subsection{双色情形}
+
+此时只需确定一个系数，确定符号就够了。对三个 Majorana 场，$SU(2)_2$ 网就是 CAR 的偶子网。生成绕行是奇的，代表该网唯一的非平凡 Neveu–Schwarz 单流。三费米子 Neveu–Schwarz 分支分解只有 $1$ 和自旋一这两个直和项，由此也可推出上述结论。对任一奇元 $y$，只要其所在区间包含 $u$，就有 $yu^*\in B$。因此由支撑投影的约化性质及式 (4) 得
+\begin{equation*}
+\mathcal{J}(p_P y p_P)=\mathcal{J}((p_P yu^*)v_P)
+       =-(p_R yu^*)v_R=-p_R y p_R .
+\end{equation*}
+
+式 (2) 中每个实单腿场的对角值均非正。去掉频带截断得 $\beta_1\ge0$。有限周长的极分解估计或反对称试探态给出 $\beta_1\le-\beta_0$。因此若 $A=-\beta_0>0$，则
+\begin{equation*}
+A/g\le c_2=(\beta_1-\beta_0)/g\le2A/g .
+\end{equation*}
+由于 $\sin(\pi/2)=1$，这恰好证明了所需的函数形式及严格正性。
+\end{proof}

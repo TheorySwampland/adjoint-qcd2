@@ -1,0 +1,186 @@
+\section{Energy, momentum and exact propagation on the massless circle}\label{sec:stress}
+
+Use the continuum Hamiltonian identified in \partref{regulator}. It treats periodic fermions and, with the same local calculation, antiperiodic fermions. It does not start with a Lorentzian net satisfying the spectrum condition.
+
+\begin{lemma}[Propagation at fixed circumference]\label{lem:propagation}
+For the massless continuum form of \partref{regulator}, the identities (7) hold as weak commutators on the common domain (4). The evolution of local invariant observables has propagation speed at most one. On two circles the local identifications below intertwine the evolutions as long as the swept arc stays in their common interior.
+\end{lemma}
+
+\subsection{Conventions and chart}
+
+\begin{proof}
+Use $d=N^2-1$, $\kappa=N/2$, $c=d/2$ per chirality and
+\begin{equation*}
+a=\frac{\kappa d g^2}{4\pi^2},\qquad C=\frac{c}{12\pi}.
+\end{equation*}
+
+Write $K=T_R+T_L$, $P=T_R-T_L$ for the covariant fermion densities including the cylinder vacuum term, and $V$ for the electric energy density with local subtraction. Put $H=K+V$. A function in parentheses denotes spatial smearing, and a total generator has test 1. Our signs are $i[P,H(f)]=H(f')$ and $i[H,H(f)]=P(f')$. We use
+\begin{equation*}
+L(f)=K(f)-V(f)-a\int f
+\tag{1}\label{eq:stress:1}
+\end{equation*}
+for the pressure observable. Here $L(f)$ does not denote the circumference. The additive $a$ is forced by the electric logarithm. Constant choices of a common vacuum density can be absorbed in $V$.
+
+Use the based gauge bundle before reducing constant conjugation. Its base is the full compact group of holonomies. On a base chart choose a smooth path to each holonomy, flat off a small seam. Locally this is $L^2(G,dU;\mathcal{H}_{\mathrm{Fock}})$ with smooth periodic loop transitions. The physical space is obtained by the residual compact group projection. The center may be retained or summed. On an arc $I$ disjoint from the seam, in the parallel frame, $K,P$ are the free stresses. On a different trivialization transport them by the actual vector gauge action, including its affine terms. Constant frame changes do not affect them.
+
+For clarity the local electric variables can be obtained without a point generator on the Fock space. Place the based point just to the left of $I$. Transport to that point and consider one fixed color direction $A$. A real smooth smearing $b$ in $I$ integrates to a smooth rotation with profile $B(y)=\int_{-\infty}^y b(x)\,dx$. On the tree it rotates the downstream fermions and translates the final holonomy by its endpoint. This follows from the left derivative on each link excluding that link from its own transport. In the smooth chart the rotation returns through the exterior seam by the change of chart for the translated holonomy. Its infinitesimal generator $E^A(b)$ is a first order invariant holonomy derivative times $\int b$, plus a smooth vector current. On $I$ the latter has profile $-B$ in the convention $\partial_x E^A=Q^A=J_R^A+J_L^A$ with the initial constant determined by the anchor. The exterior return depends smoothly on the holonomy and linearly on $\int b$. This is obtained by differentiating the path to the holonomy before and after its translation. No sharp jump at the seam is left. For a smearing of zero integral this is just the integrated Gauss law. The generator is self-adjoint by the finite flow consisting of Haar translation and a unitary smooth loop. The two chiral scalar cocycles cancel, including along composition.
+
+More explicitly take $p_U=1$ up to the right end of the protected arc, increasing to $U$ through a seam. For a smooth path $k$ from 1 to $v$, constant except in a compact subarc, use
+\begin{equation*}
+(W(k)\Psi)(U)=\Gamma(p_U^{-1}k^{-1}p_{vU})\Psi(vU),\qquad
+ W(k_1)W(k_2)=W(k_2 k_1).
+\end{equation*}
+
+Here $\Gamma$ is the paired vector representation of smooth periodic loops. The formula on overlapping charts holds by the very transition law. For $k(y)=\exp(it T^A B(y))$ it gives the indicated $-B$ profile. For $A_U=p_U^{-1}dp_U$ the gauge transform of $A_{vU}$ by this compensator is
+\begin{equation*}
+(kp_U)^{-1}d(kp_U)=A_U+\operatorname{Ad}(p_U^{-1})(k^{-1}dk).
+\end{equation*}
+
+In particular the change of the covariant free stress is just the smooth current and quadratic scalar of the last, compactly supported term, by the affine transformation law.
+
+In particular for $x\in I$ one can use the distributional representation
+\begin{equation*}
+E^A(x)=D^A+S^A(x)+
+     \sum_{n\ne0}\frac{e^{2\pi inx/L}}{2\pi i n} Q_n^A .
+\tag{2}\label{eq:stress:2}
+\end{equation*}
+
+The sign of the Fourier index is chosen so that the derivative gives $Q$. Here $D^A$ differentiates the holonomy and $S^A(x)$ consists of smooth current profiles, including the linear-in-$x$ zero-mode term. To obtain (2), subtract the periodic primitive of $Q-Q_0/L$ from the Gauss equation and determine the remaining constant by one smooth unit-mass average. A smooth fixed average contributes rapidly decreasing Fourier coefficients. This avoids using a sawtooth current as a connection coefficient. The vacuum contraction of the last term at two points has the singular part
+\begin{equation*}
+\frac{g^2}{2}\sum_A\langle E^A(x)E^A(y)\rangle_{\mathrm{sing}}
+ =a\sum_{n>0}\frac{\cos(2\pi n(x-y)/L)}{n}
+ =a\log\frac{1}{|x-y|}+O(1).
+\tag{3}\label{eq:stress:3}
+\end{equation*}
+
+The equality concerns the universal contraction, not the complete expectation. We subtract the physical logarithm at a fixed inverse length, which we take to be $g$. Its finite local convention only adds a multiple of $\int f$. The same conversion from angular to physical momentum is made after (6) of \partref{regulator}. On the constant-Cartan slice, the longitudinal part of (2) is the covariant primitive and the free integration constant is the horizontal rotor. Thus the unsmeared integral of $V$ is the Gauss-reduced electric form. In checking this identity the rotated high Fourier kernel has principal coefficient $(2\pi n)^{-2}$, with an $O(|n|^{-3})$ error in its square, so changing from a smooth point split to the hard covariant cutoff leaves just the difference of the scalar logarithm conventions. One can equally mollify the same covariant inverse before changing charts. The smooth frame change gives only summable remainders after removing (3). These are comparisons of the massless form, with no change of the lattice operator.
+
+For more detail, test on finite-grade smooth Cartan-neutral sections supported in the open alcove. Rotate $E(x)u$ back to the constant $h/L$ gauge. The possible mismatch at the cut is the residual Gauss generator on $u$, hence zero. The covariant equation $D_x(Eu)=Qu$ determines every root component and every nonconstant Cartan component with divisor $i(2\pi n+\alpha(h))$ in angular coordinates. The Cartan average gives the radial derivative by the horizontal variation $\delta h/L$. This is an identity of squared norms under the radial Haar weight and does not require self-adjoint radial first derivatives. Parseval with a physical mollifier gives the same form since the frame difference $O(x)^t O(y)-1$ is $O(|x-y|)$ in parallel coordinates against a singularity of at most logarithmic size. Use the periodic covariant extension at the cut. Comparing hard and smooth multipliers, the $O(|n|^{-3})$ error just described multiplies at most a linear central term on these test vectors. Equality extends by closure. For the radial form core a conjugation-invariant wall cutoff has vanishing first-order cost by quadratic Haar vanishing, first on smooth sections. This is only a form-core argument.
+
+\subsection{Graph bound and core}
+
+Here are details needed for weak commutators. Write $D_0=1+L_{0,R}+L_{0,L}$. At fixed circumference the common graph space in each smooth group chart is
+\begin{equation*}
+\mathcal{D}=H^2_U(\mathcal{H}_{\mathrm{Fock}})\cap L^2_U(\operatorname{Dom}D_0).
+\tag{4}\label{eq:stress:4}
+\end{equation*}
+
+All estimates in this section may depend on $L,g,N$ and the fixed smooth smearings. Smooth loop transitions preserve (4). First and second base derivatives of a smooth loop implementer insert one and two smooth currents, respectively. The Sugawara estimates bound these by $D_0^{1/2}$ and $D_0$. The mixed derivative is controlled by (4) by the inequality $2\sqrt{D_0}|\partial_U|\le D_0+|\partial_U|^2$ in local Fourier coordinates. The smooth section core uses smooth vectors of all grades, not just a finite set of grades in a favored chart.
+
+The following estimates apply on the full based bundle. A smooth current is bounded by a constant times $D_0^{1/2}$, and the commutator with $D_0$ has the same bound by differentiating the profile in each chirality. A fixed current mode at absolute frequency $n$ on grade $b$ has norm at most $C\sqrt{1+b+n}$ by Sugawara and the affine bracket. The normal product of two such modes at $n,m$ has norm at most $C(1+b+|n|+|m|)$ there. Contractions from commuting modes are retained as scalars or lower modes. Smooth Virasoro smearings are bounded by $C_f D_0$. For $n>0$ iterate the squared-norm bound for $L_n$ at grade $b$ using the adjoint norm at $b-n$ and $[L_n,L_{-n}]$. This gives $C(1+n)^3(1+b)^2$ for either sign, sufficient by orthogonality of fixed shifts and rapid decay.
+
+For $V(f)$ in an axial patch the double-series coefficients of the singular part of (2) are bounded by
+\begin{equation*}
+C_r\langle n+m\rangle^{-r}/(|nm|),\qquad nm\ne0 .
+\end{equation*}
+
+After subtracting (3) the part with at least one high frequency is small as an operator from the graph of $D_0$ to the Hilbert space, except for the explicitly retained derivative and smooth terms in (2). For a fixed shift $k=n+m$ and $|n|>2|k|+1$, split the input into grades $b\ge |n|/4$ and below. For the former, division by $D_0$ gives norm $O(1)$ for the mode product, by orthogonality of outputs at distinct input grades for each fixed chiral pair. The coefficient sum above $R$ is $O(1/R)$. In the latter part annihilators vanish after reordering, and only opposite-chirality simultaneous creators remain. Their total-grade shifts are $|n|+|k-n|$, at most two equal for each shift. For a fixed input grade the norm of the sum is consequently at most $C(\sum_{|n|>R}n^{-2})^{1/2}$ times its input norm. Sum in $b$ by Cauchy–Schwarz with $(1+b)^{-1}$ square summable. The region $|n|\le 2|k|+1$ costs a polynomial in $k$ and the sum in $k$ is rapidly convergent. The terms with a smooth leg have rapidly decaying coefficients on integration in $x$. This proves graph convergence and the analogous estimates with smooth parameter derivatives. The quadratic-form tail is small relative to $D_0$ as well, by interpolating the graph estimate with its adjoint.
+
+For precision about the based point, here is a global chart argument for the total operator. Keep the same based point at $0$ throughout one chart. In the axial tree frame the derivative coefficient of the transported field is a constant invariant group derivative $D^A$ for $0<x<L$. If $p_U(y)$ is the chosen path from $1$ to $U$, varying a cut at $x$ by left multiplication at the endpoint gives as compensator a product of the paths to the original and varied holonomies and a step acting on $y>x$. The infinitesimal current profile is, up to the common sign, $O_U(y)1_{y>x}-B_U(y)$, with $O_U=\operatorname{Ad}(p_U^{-1})$, $B_U$ the logarithmic derivative of the path for this endpoint motion. At $0,L$ the two contributions cancel in the periodic extension. The path is flat near both ends. Fourier integration by parts gives for $n\ne0$ a coefficient
+\begin{equation*}
+e^{2\pi inx/L}\big(O_U(x)/(2\pi in)+R_n(x,U)\big)+S_n(U)
+\end{equation*}
+up to index and common sign conventions, where $R_n$ is $O(n^{-2})$ in every fixed finite smooth norm on the closed cut interval, and $S_n$ is rapidly decreasing. To see derivative uniformity, integrate by parts additional times before taking any given number of $x$ derivatives. The zero coefficient is smooth on the cut interval. No periodic smoothness of $O_U$ at the based point is assumed. The leading product in the electric square is color diagonal because $O_U^tO_U=1$. Every cross term with one remainder has coefficient bounded by
+\begin{equation*}
+C\big(|n|^{-1}|l|^{-2}+|n|^{-2}|l|^{-1}\big)
+          \langle n+l\rangle^{-1}
+\end{equation*}
+for the oscillatory parts, by a single integration by parts in $x$. This is summable even after multiplication by $\sqrt{(1+|n|)(1+|l|)}$, a bound for the two-current product relative to $D_0$ obtained by commuting an annihilator to the right when necessary (the mode product at grade $b$ is bounded by $C\sqrt{(1+b+|n|)(1+b+|l|)}$ after this reordering, with the commutator estimated separately). Terms with a smooth or zero leg satisfy the corresponding one-variable $O(n^{-2})$ bound. The mean in $x$ also has $O(n^{-2})$ coefficients. The same estimates hold for base derivatives. This explains why an abrupt sawtooth based connection never enters (4).
+
+In this chart first truncate the input current modes in the electric fields to $|n|\le R$, keeping the derivative coefficients. Integrate their positive squares and subtract the scalar. The preceding estimates give for the remainder
+\begin{equation*}
+\varepsilon_R\big(\|D_0u\|+\|D_0^{1/2}\partial_U u\|\big)+C_R\|u\|,
+ \qquad \varepsilon_R\to0 ,
+\end{equation*}
+where the mixed term uses the mean coefficients. The constant can absorb the choice of scalar convention. One may localize this truncation by a smooth square partition in the base charts, or use the following local elliptic argument for the full weak equation with the truncation as reference.
+
+For the operator with a finite number of squares write $B_i$ for the corresponding first order derivatives plus smooth currents, with the positive coefficients absorbed. Its form controls a positive multiple of $D_0$ and the group $H^1$ norm up to $C_R$. This remains so for $H-vP$, $|v|<1$, since the kinetic coefficients are $1\mp v$. Testing the equation on $D_0 u$ gives
+\begin{equation*}
+c_v\|D_0 u\|^2+\tfrac{1}{2}\sum_i\|D_0^{1/2}B_i u\|^2
+ \le |\langle D_0u,H_{v,R}u\rangle|+C_R\langle u,D_0u\rangle .
+\tag{5}\label{eq:stress:5}
+\end{equation*}
+
+In fact commuting $D_0$ past $B_i$ costs at most $C_R\|D_0^{1/2}u\|\|B_i u\|$, absorbed by Young's inequality. The kinetic lower-order currents are infinitesimal relative to $D_0$, so $c_v>0$ can be chosen independently of $R$. This is an estimate on the finite-sum form operator, not the unproved assertion that its square commutes with the grade. To justify the test for weak solutions, localize in the group chart by a smooth cutoff. The commutator with the cutoff is first order and in $L^2$ on the form domain. Extend the localized problem to a torus chart with a uniformly elliptic positive base symbol and add a large constant. Compress the form to grades $\le b$, retaining the squared norms after application of each $B_i$. Standard finite-system elliptic regularity allows the test $D_0u_b$ there. Coercivity gives a uniform form bound, and (5) gives a uniform graph bound in $D_0$ and mixed first derivatives. The weak limits solve the localized form equation by density. The second group derivatives then belong to $L^2$ by scalar principal ellipticity, since all smooth-current products and mixed derivatives are now in $L^2$. Smooth extension outside the chart can use added ordinary derivative squares away from the original cutoff. Conversely (4) places every displayed term in $L^2$. This proves the domain assertion for the finite sum. The same proof on compactly supported chart pieces gives the global estimate $\|D_0u\|\le C_v\|H_{v,R}u\|+C_R'\|u\|$ in local norms with $C_v$ independent of $R$ because cutoff commutators cost first derivatives and are absorbed by interpolation or the form bound. Local grade comparisons under chart transitions have relative leading coefficient one.
+
+The mixed derivative estimate also has leading coefficient independent of $R$. Average the finitely truncated electric fields in $x$ to obtain each invariant derivative plus a current whose mode coefficients are uniformly $O(n^{-2})$. For each fixed mode $D_0^{1/2}Q_n$ is bounded by $C\|D_0u\|+C_n\|u\|$ with common leading constant by splitting grades at $2|n|$. Summing the finite series and using the second term of (5) gives the claimed estimate. Thus the remainder has relative operator bound less than one for large $R$. One can apply Kato–Rellich in the extended chart, cutting off the perturbation outside the original chart by surrounding it by a smooth bump. The constants from the principal estimates can be kept fixed in this extension by extending the coefficients on a slightly larger chart and adding ordinary derivative squares away from the support. The localized full weak equation has an $L^2$ right side because the commutator with the base cutoff is of first order. Equality with the form sum gives (4) locally. Conversely the same bounds place every term of the full operator on (4) in $L^2$. Patching gives the asserted graph core without a global choice of smooth paths. All $H(f),P(f),K(f),V(f)$ are symmetric on this common domain for real tests and bounded from it to $L^2$ (in the full chart the leading product for $V(f)$ uses the Fourier coefficients of the periodic smooth $f$). Compact gauge averaging and center projection preserve the smooth domain by smooth loop covariance, so the graph core descends. This argument uses full holonomy charts precisely to avoid claiming that cutting away an alcove wall is a graph-core approximation for a second order operator.
+
+\subsection{Cell approximation to the electric term}
+
+A second regularization proves locality. Divide the circle into $m$ cells of width $h=L/m$. Let $r_i$ be a smooth real unit-integral rescaling of a fixed shape supported strictly inside cell $i$, centered at $x_i$. Put
+\begin{equation*}
+V_h(f)=h\sum_i f(x_i)\left(\frac{g^2}{2}\sum_A E^A(r_i)^2
+                     - a\log(1/(gh))-c_r\right).
+\tag{6}\label{eq:stress:6}
+\end{equation*}
+
+Each cell square denotes the operator of its sum-of-squares form. The finite scalar $c_r$ matches the logarithmic convention in (3) by averaging $a\log(1/|s-t|)$ against the two copies of the reference shape, with the same fixed density offset. Keep the anchor on the left and exterior to the cell. Moving it through an exterior path rotates the color indices by the same matrix independent of the derivatives in that cell and leaves the quadratic form unchanged. If a whole-circle trivialization puts the cut inside the protected region, first move the based point on the residual invariant space. The two choices differ by the path to the new base and the residual global action. One can keep the same seam away from the two bases and the protected region, so that both coordinates use the same holonomy and the same invariant section. In particular this argument does not change variables by a holonomy-dependent conjugation in Haar measure. When the cut is moved past a cell the infinitesimal expressions on physical sections differ by a frame rotation and a residual generator on the section. The sum of squared norms is unchanged. The bounded functional calculi for disjoint cells commute. Indeed for $I<J$ the displayed product law conjugates the $J$ flow by $W(k_I)$ to the flow for $v_I^{-1}k_Jv_I$. Thus the $J$ square commutes strongly with every $I$ flow. Its spectral projections reduce the closed sum-of-squares form for $I$. This proof uses only that earlier flows preserve later invariant operators. Equivalently $[E_i^A,E_j^B]=-i f^{ABC}E_j^C$ for ordered disjoint normalized averages $i<j$. Exponentiating by the smooth tree flows proves invariance of the second sum-of-squares form and hence commutation of the Casimirs. No same-cell Lie bracket for a non-idempotent scalar profile is required.
+
+For the base comparison on closed forms, smooth sections are a joint form core of any finite family of these squares. To check this on a group chart put $T=1-\Delta_U+D_0$ with smooth extensions to a slightly larger compact chart. For each $E$ the commutator $[T,E]$ is bounded from $\operatorname{Dom}T$ to $L^2$. Its mixed term is bounded by $\sqrt{D_0}|\partial_U|$, since each profile and its derivatives are smooth. Thus $[E,(1+\epsilon T)^{-1}]$ extends boundedly with a common norm bound and tends strongly to zero, by the resolvent commutator formula first on the graph core. This formula on the single-generator domain follows by testing against smooth sections and using the smooth finite-flow core of $E$. The resolvents approximate in the joint graph norm of the finite family. Smooth approximation on $\operatorname{Dom}T$, a partition in group charts (cutoff commutators are bounded), and compact averaging give the assertion, including the invariant part of the sum over all colors. Hence the equal quadratic norms under an exterior base change give the same spectral calculus, not just matching core matrix elements.
+
+On the smooth section core $V_h(f)\to V(f)$ in norm. The only extra issue beyond (2)–(3) is sampling. In a fixed axial support patch the two-mode term has coefficients proportional to
+\begin{equation*}
+\frac{\widehat{r}(n/m)\widehat{r}(l/m)}{nl}
+       \sum_{b\in\mathbb{Z}} e^{i\theta_b}\widehat{f}(n+l-bm)
+\end{equation*}
+with harmless grid phases and Fourier convention. At fixed $n+l$ the ordinary mollified term converges by the graph bound above. To control aliases, fix a finite input grade. After reordering, high annihilators vanish. On a shell $n+l=u$ with two high creators of the same chirality, each color treated separately is a Heisenberg algebra. The created vectors for different unordered mode pairs are orthogonal when both frequencies exceed the input grade, and their squared norm is $O(|nl|)$. For opposite chiralities the two grade shifts give the same orthogonality. The squared shell bound is therefore at most
+\begin{equation*}
+C_b\sum_{n\ne0,u}\frac{1}{|n|\,|u-n|}
+ \le C_b'\frac{\log(2+|u|)}{1+|u|}.
+\end{equation*}
+
+Here $b$ in $C_b$ denotes the input grade. Restoring the mollifier gains an arbitrary further power of $\langle u/m\rangle^{-1}$. The finitely many low legs give the same bound with polynomial dependence on the input grade. For terms with a smooth coefficient and one high creation mode the bound is $O((1+|u|)^{-1})$ in squared norm, with rapid mollifier decay as above. The scalar is treated by (3) and ordinary quadrature. Thus the sum of nonzero grid aliases tends to zero by the triangle inequality and Schwartz decay, first on single grades and then on rapidly decreasing smooth sections by the polynomial bounds. A partition of the test function keeps all cells in axial arcs for small $h$. To see explicitly why moving a base in this last argument gives the same global operator, compare smooth physical matrix elements first on small arcs outside both cuts. The path formula gives the same local flow there after putting the seam outside the arc and using the residual invariance just described. On each cut circle the subtracted square in such matrix elements is a piecewise bounded density up to the cut. The leading equal-color contraction is removed, the smooth-vector remainders are regular, and the central cross remainder is bounded by $C\sum n/(n^2 n)$. There is no delta term at a base. This proves equality across the cuts by integration. The grids can be chosen with the original cut at a cell boundary.
+
+\subsection{Commutator on the common domain}
+
+On the physical part of $\mathcal{D}$ the following are weak commutators, meaning differences of inner products of the operators applied once on each side.
+\begin{equation*}
+\begin{aligned}
+ i[P(f),P(b)] &=P(fb'-f'b),\\
+ i[P(f),K(b)] &=K(fb'-f'b)+C\int f''' b,\\
+ i[P(f),V(b)] &=V((fb)')+a\int f'b,\\
+ i[H(f),H(b)] &=P(fb'-f'b).
+\end{aligned}
+\tag{7}\label{eq:stress:7}
+\end{equation*}
+
+The first two are the two oppositely oriented Virasoro relations on the parallel arc, with the Schwarzian coefficient for the cylinder stress. The third follows by transporting both points of (3) by $x\mapsto x-t f(x)$ because the unsplit electric field is a scalar under spatial reparametrization by the integrated Gauss law. The logarithm changes by $t a f'(x)$. This calculation is a weak derivative on smooth core matrix elements. After removal of the same-color central contraction the two-current matrix elements are smooth at coincidence there. The one-current pole is absent for equal colors. The fourth relation uses three facts. The free stresses have that bracket. The electric-electric bracket is zero, by taking the same disjoint-cell grid for both arguments in (6) and passing to the weak limit. Finally $i[K(f),E^A(r_i)]$ is a difference-current smearing with profile $\pm f r_i$ by the weight-one current transformation and differentiation of the primitive. The symmetrized product of this current with $E^A(r_i)$ has no singular contraction. The two symmetric chiral contractions cancel between the difference and the sum, and the antisymmetric contact cancels in the anticommutator. The remaining smooth matrix elements in the limit depend only on $fb$, so the two mixed terms cancel. One proves these formulas on a common axial arc for the test supports. A partition by short arcs allows each pair to be put in such a chart. Graph continuity then extends them to (4).
+
+In particular $i[H,H(f)]=P(f')$ and $i[H,P(f)]=L(f')$. The smeared operators on the right are form bounded relative to a positively shifted $H$, also directly by interpolating the symmetric graph bound with its adjoint. For $V(f)$ this follows by the form estimates above and for the free stresses by the usual local lower bound on squares applied to $c_0\pm f>0$. Nelson's commutator theorem therefore makes $H(f)$ and $P(f)$ essentially self-adjoint on the common core. Their flows preserve the form domain with locally bounded norms by the same first commutator bound. They also preserve the operator domain by the graph commutator bound. To verify this, regularize the generator by $(1+\varepsilon H_+)^{-1}$ on both sides, with $H_+\ge1$ a shift of $H$, apply the commutator estimate to $\|H_+u\|$ and pass by strong resolvent convergence and lower semicontinuity. On $\operatorname{Dom}H^2$ the weak first commutator puts $H(f)u,P(f)u$ in $\operatorname{Dom}H$. This is the domain statement needed for energy-weighted sums.
+
+\subsection{Exact propagation}
+
+Use the bounded algebra on a proper arc generated before color projection by anchored Wilson–CAR fields and the above smooth electric flows, with the simultaneous compact color invariants taken for observables. Disjoint invariant algebras graded commute by the ordered tree action. Smooth flow words can also be used in the local normal closure. In each smooth chart $K(f)$ consists of the two Virasoro operators, smooth currents and a scalar. Nelson's commutator theorem with $D_0$ gives essential self-adjointness on smooth sections, since $[D_0,K(f)]$ has the same kind of profile bounds. For a smooth packet the commutator differentiates its profile by the half-density Lie derivative and the connection term. Differentiating the inverse characteristic packet between the evolution unitaries proves exact transport, first on the graph core and then by boundedness. On the parallel arc these are opposite flows with speed $|f|$. For an electric flow the comparison with its unevolved action is a pair of local chiral loops obtained by transporting the two downstream rotation profiles along these flows while retaining their constant exterior values. This identity follows in the smooth chart by conjugating the loop implementers by free diffeomorphisms. For a global lapse use the formula for the change of $A_U$ above. In the interaction picture the extra smooth current is transported by the free characteristics, with local scalar, giving the same localized loop by integration of the smooth current action on the graph core. With the seam outside the swept arc the change is the current cocycle of the two profiles inside it. Equivalently differentiate along the flow, using the difference-current bracket just proved and the finite affine current transformation. More explicitly with $W=W(k)$, $K=K(f)$, $\Delta=WKW^*-K$, the change of connection identifies $\Delta$ as a sum of two smooth local currents and a scalar on the common core, with their self-adjoint closures. The product formula gives
+\begin{equation*}
+e^{itK} W e^{-itK} W^*
+   = e^{itK}e^{-it(K+\Delta)}
+   =\mathop{\mathrm{s\!-\!lim}}_{n\to\infty}
+   \prod_{j=n-1,\ldots,0}\exp\big(-i(t/n)\,\tau^K_{jt/n}(\Delta)\big).
+\end{equation*}
+
+The equality follows by expanding $(e^{-i(t/n)K}e^{-i(t/n)\Delta})^n$ and using essential self-adjointness of $K+\Delta$ on the smooth core, since $W$ preserves it. Each factor is a transported smooth current exponential with scalar phase in the swept arc. Thus the free step expands support by the characteristics. A cell step in (6) enlarges an interval by at most one cell on either side for the entire step, since all cell factors commute and disjoint cells act trivially on invariant observables.
+
+For fixed $t$ use a product with step $\delta=t/n$, free factor $\exp(i\delta K(f))$ and electric factor $\exp(i\delta V_{h(\delta)}(f))$, where $h(\delta)=o(|\delta|)$. The derivative at zero on the common smooth core is $iH(f)$. Indeed $V_h(f)u\to V(f)u$ there, and $\exp(is V_h(f))\to1$ strongly for $|s|\le|\delta|\to0$ by the uniform bound on each core vector and density. Apply the contraction product formula as follows. For a positive step $s$ with contraction $F(s)$, $(F(s)-1)/s$ converges on that core. The contraction generator approximation theorem gives convergence of the associated semigroups. With $s=t/n$ the Poisson expansion of this semigroup differs on $u$ from $F(s)^n u$ by at most $\sqrt{n}\|(F(s)-1)u\|$, tending to zero on the core. For negative time change the common sign. This gives the exact unitary and its adjoint strongly. Relative to the characteristics of $|f|$ the cumulative front error is at most $2 e^{\operatorname{Lip}(f)|t|}n h$, which tends to zero. All claims use an arbitrary open enlargement of the closed reachable set. In particular the full constant Hamiltonian has propagation speed at most one. The same proof works for signed compact lapses including a boost cutoff. If two lapses agree on a neighborhood of the swept support, their adjoint actions agree there by using the identical grid at each step. This is a statement about invariant observables, including smooth electric Casimirs. It does not localize an individual open-color endpoint.
+
+\subsection{Local representation}
+
+Here is more detail about comparing normal completions on different circles. Use an interval $I$ strictly between the base and the seam. Write $F(I)$ for the paired CAR factor in its locally standard representation. Off the seam the compactly supported fields in the formula for $W$ are independent of $U$. Choose a measurable family $k_v$ of paths changing only within $I$ (by smooth sections on group patches). Write $W_v\Psi(U)=w(U,v)\Psi(vU)$. Trivialize fibers by $S(U)=w(1,U)$. A local field now acts by multiplication with its rotation by $k_U^{-1}$ on $I$. The multiplier of the new translation by $v$ is
+\begin{equation*}
+w(1,U)w(U,v)w(1,vU)^* .
+\end{equation*}
+
+By the path product it is the implementer of an endpoint-one loop supported in $I$, hence lies in $F(I)$. Indeed the paths and the common compensators cancel outside $I$. Such an implementer is in the CAR algebra's local von Neumann closure by generation by smooth local currents, with the paired phases canceled. Arbitrary paths with endpoint $v$ differ by such a loop. The result is the same representation by operator-valued multiplication and left translations on $L^2(G)$ for every circle, up to normal equivalence of the representation of $F(I)$. This equivalence follows also from local free-fermion quasi-equivalence by identifying the open interval with the same arc and comparing the smooth difference of the local two-point kernels, including any finite-dimensional change at zero frequency. The difference of compressed covariances on the interior arc is trace class by smoothness, so the square root differences are Hilbert–Schmidt by Powers–Størmer and the CAR quasi-equivalence criterion applies. The cyclic local vacuum representation has full central support in the full restriction because a complementary central projection kills the vacuum and then the dense joint orbit of the interior and twisted exterior CAR. In these coordinates one can apply the normal equivalence to the tensor product with $\mathcal{B}(L^2(G))$. For the stress use the same local point splitting with the physical free $1/(x-y)^2$ subtraction, including the cylinder constant. For a single Majorana with right positive-frequency convention, $i\cot(\pi z/L)/(2L)$ and $i\csc(\pi z/L)/(2L)$ give respectively $+\pi/(12L^2)$ and $-\pi/(24L^2)$ in $-(i/2)\psi(x)\partial_y\psi(y)$ after removing the common line singularity. Smear both legs first in the same interior chart. The integrated, subtracted bounded products converge on finite grades by Fourier expansion, so their resolvents identify the local self-adjoint operators. Local current implementers for endpoint-one paths have no undetermined scalar because the paired vector level is zero and the based $SU(N)$ loop group is connected.
+
+Taking invariants and restricting to the physical Hilbert space does not lose any part of this local invariant algebra when all center sectors are kept. To see faithfulness, a nonzero invariant projection contains a finite-dimensional irreducible residual multiplet $(\xi_i)$ by compactness. This is a representation of $PSU(N)$ since the paired center is neutral. Before $I$ and after the base take disjoint compact CAR packets, with carrier frequencies tending into the creation half-line. Even products can be chosen in the dual multiplet $(B_i)$ because the adjoint is faithful on $PSU(N)$ and self-dual, and occurs in its own tensor square. Use distinct orthonormal spatial slots and orthonormal color tensors. They commute with the invariant projection by the ordered action, and $B_i^* B_j\to\delta_{ij}$ weakly. For the latter relation reorder by the CAR on a dense set of finite-particle vectors in the seam chart. The wrong-frequency part and all contractions with fixed test packets tend to zero. Uniform boundedness gives the general case. Then $\sum B_i\xi_i$ has nonzero limiting norm and is invariant in the projection's range. Normality and faithfulness give the required equivalence. This step does not assert faithfulness in an arbitrary single global sector.
+
+Here is an explicit verification for a change of base through the protected arc, needed also for bounded words. Put the old base $c$, the interval $I$, the new base $c'$ and the common seam in that order. In a common physical chart the old path is one between the two bases and the new path is $U$ there. They use the same connection elsewhere. Order a local word as $A W(k)$ by the covariance law and take its simultaneous constant-color average. Write $v$ for the endpoint of the unrotated $k$, $a=U^{-1}$, $v_a=ava^{-1}$, $g=v_a^{-1}$, $\widetilde{U}=v_a U$. Then $vU=g\widetilde{U} g^{-1}$. Use equivariance
+\begin{equation*}
+\Psi(vU)=\Gamma(p_{vU}^{-1}g\,p_{\widetilde{U}})\Psi(\widetilde{U}).
+\end{equation*}
+
+In the new path convention the flow multiplier on the segment from $c$ to $c'$ is $U^{-1}k^{-1}vU$. After the equivariance substitution its value there is $a k^{-1}a^{-1}$, and on the other segment the multiplier is $p_U^{-1}v_a^{-1}p_{\widetilde{U}}$. These are precisely the old multipliers for the color-rotated path. The CAR part rotates by the same $a$ in the two parallel frames. At every fixed $U$ the average over constant color absorbs this rotation. One can do the calculation on smooth equivariant sections first and pass by boundedness. This avoids any claim of Haar invariance of a nonlinear change of variables depending on $U$. Together with ordinary seam changes it identifies the invariant algebras independently of cuts.
+
+For incommensurate circumferences first replace the lapse on each by a common compact extension on the swept arc. Use an identical straight grid of arbitrary small spacing $h$ on this support. The sampling formula above then uses the continuous Fourier transform of the compact lapse at frequencies indexed by $n+l-bL/h$. Summing the Schwartz decay from the nearest integer to $bL/h$ gives the same shell bound, uniformly in the offset. Outside the support there are no electric factors. The local products thus agree at each step, and the normal strong limits agree.
+
+Equation (13) of \partref{arc} intertwines these very flows, as needed for \partref{vacuum}.
+\end{proof}

@@ -1,0 +1,9 @@
+% Portable definitions using the public amsthm interface.
+\newtheoremstyle{paperthm}{\parskip}{\parskip}{\itshape}{}{\bfseries}{.}{ }{}
+\newtheoremstyle{paperremark}{\parskip}{\parskip}{\normalfont}{}{\bfseries}{.}{ }{}
+\theoremstyle{paperthm}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}{Lemma}[section]
+\theoremstyle{paperremark}
+\newtheorem*{remark}{Remark}
+\newtheorem*{fact}{Fact}

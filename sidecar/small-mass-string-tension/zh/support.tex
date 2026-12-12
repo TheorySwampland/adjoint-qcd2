@@ -1,0 +1,172 @@
+\section{有限角斜率与有界流代数}\label{sec:support}
+
+从固定对称实现中的流向量到固定该流的有界函数演算，确有一步需要证明。下面使用两个迹有限的谱窗给出证明，既无须对无界合同变换产生的权求值，也无须预设某个算子定义域不变再在其上求导。斜率的物理上界已在\partref{mixing}中证明。
+
+\subsection{支撑投影的约化性}
+
+\begin{lemma}[支撑投影与酉群]\label{lem:support}
+设 $\varphi$ 是 von Neumann 代数 $M$ 上的正规态，$S$ 是从属于 $M$ 的自伴算子，且 $\varphi(S^2)<\infty$。令 $\alpha_s=\operatorname{Ad}e^{isS}$，$\psi=\varphi\circ\alpha_{-s}$，$p=s(\varphi)$。采用 $\mathcal{E}$ 的定义，见\partref{comparison}式 (2)。假设对每个 $s\in\mathbb{R}$ 均有
+\begin{equation*}
+0\le\mathcal{E}_\varphi(S)-\mathcal{E}_{(1-t)\varphi+t\psi}(S)
+               \le C(s)t+o_s(t)
+\tag{1}\label{eq:support:1}
+\end{equation*}
+且上界系数可由局部有界函数控制。则 $p$ 与每个 $e^{isS}$ 对易。
+\end{lemma}
+
+\begin{proof}
+应用时可先用 $\bigvee_s\alpha_s(p)$ 作约化。这个投影与 $S$ 对易，并且由强连续性可写成可数个投影的上确界。在连续核上取迹 $\tau$ 及对偶作用 $\theta_u$，采用 Haagerup 的约定\cite{hjx}，
+\begin{equation*}
+\theta_u(h_\omega)=e^{-u}h_\omega,\qquad
+ \tau\circ\theta_u=e^{-u}\tau,\qquad
+ \tau(h_\omega^{1/2} A h_\omega^{1/2})
+     =\omega\left(\int\theta_u(A)\,du\right)
+ \quad(A\ge0).
+\tag{2}\label{eq:support:2}
+\end{equation*}
+这里 $h_\omega$ 表示对偶权的密度。用 $\operatorname{tr}_H$ 表示齐次 $L^1$ 上的 Haagerup 迹，$\|\cdot\|_{2,\tau}$ 表示通常的半有限 $L^2$ 范数。对偶作用的平均采用 Lebesgue 测度 $du$，对应的原群 Haar 测度为 $dt/(2\pi)$。这两种迹不能混用。下文中 $\tau$ 可测算子的乘积都在可测算子代数中取。始终无须假定 $S$ 本身是 $\tau$ 可测的。
+
+令 $X=h_\varphi^{1/2}$，$Y=h_\psi$，$S_n=S1_{[-n,n]}(S)$，并令
+\begin{equation*}
+P=1_{[1,\exp(1)]}(X^2),\qquad
+ P_s=1_{[1,\exp(1)]}(Y),\qquad C_s=Y P_s .
+\end{equation*}
+
+以上三个算子都有界，且其支撑的迹有限。由齐次性，端点取舍无关紧要。由于 $\int\theta_u(P)du=p$，式 (2) 给出
+\begin{equation*}
+\tau(P H P)=\operatorname{tr}_H H
+     \quad\text{其中 }H\in L^1(M)_+,\ s(H)\le p .
+\tag{3}\label{eq:support:3}
+\end{equation*}
+
+此外，$C_s=e^{isS}C_0e^{-isS}$，且 $\tau(C_s a)=\psi(a)$ 对任意 $a\in M$ 成立。对正元 $a$，选取 $Y$ 的谱窗，将式 (3) 用于 $H=Y^{1/2}aY^{1/2}$，即可得到上述乘法次序，无须对 $a$ 施加任何对易性要求。特别地，$S C_s^{1/2}$ 属于通常的 $L^2(\tau)$ 空间。
+
+\subsection{单个预解式的估计}
+
+对 $t>0$，令 $Z_t=((X^2+tY)^{1/2}-X)/t\ge0$ 及 $R_\lambda=(X^2+\lambda)^{-1}$。在可测算子代数中定义乘积
+\begin{equation*}
+B_{\lambda,n}=X^{1/2}S_n R_\lambda Y^{1/2},\qquad
+ B_\lambda=\lim_{n\to\infty} B_{\lambda,n}
+       \quad\text{依测度收敛}.
+\end{equation*}
+
+极限存在，因为
+\begin{equation*}
+S_n R_\lambda Y^{1/2}
+   =\lambda^{-1}\big(S_nY^{1/2}-(S_nX)\,X R_\lambda Y^{1/2}\big).
+\tag{4}\label{eq:support:4}
+\end{equation*}
+由二阶矩有限可知，$S_nY^{1/2}$ 和 $S_nX$ 在 Haagerup $L^2$ 中均收敛，因而也依测度收敛。下面证明
+\begin{equation*}
+\|B_1\|_{2,\tau}^2
+    \le \frac{\pi}{2} \big(q_\varphi(S,S)+C(s)/2\big) .
+\tag{5}\label{eq:support:5}
+\end{equation*}
+
+对每个有界的 $S_n$，使用正的预解式差
+\begin{equation*}
+D_{\lambda,t}=
+ \frac{R_\lambda-(X^2+tY+\lambda)^{-1}}{t}
+ =R_\lambda Y^{1/2}(1+tY^{1/2}R_\lambda Y^{1/2})^{-1}Y^{1/2}R_\lambda .
+\end{equation*}
+
+该预解式恒等式在可测算子代数中成立，也可在其中直接乘开两个逆算子来验证。在 $\lambda>0$ 的任意紧子区间上，由正平方根公式得 $\int\lambda^{1/2}D_{\lambda,t}\,d\lambda\le\pi Z_t$。对无界的 $X^2,Y$，先在两端截断标量平方根的积分，得到有界算子，再用两套函数演算的依测度收敛性。对应的部分积分之差为正。以有界算子 $S_nX^{1/2}P$ 作合同变换，再取迹 $\tau$。由式 (3) 和单调积分得
+\begin{equation*}
+\int_0^\infty \lambda^{1/2}
+     \|P B_{\lambda,n}(1+tY^{1/2}R_\lambda Y^{1/2})^{-1/2}\|_{2,\tau}^2\,d\lambda
+ \ \le\ \pi\,\operatorname{tr}_H
+       (X^{1/2}S_n Z_t S_n X^{1/2}).
+\tag{6}\label{eq:support:6}
+\end{equation*}
+
+左边的积分恰为
+\begin{equation*}
+\|B_{1,n}(1+tY^{1/2}R_1Y^{1/2})^{-1/2}\|_{2,\tau}^2.
+\end{equation*}
+
+事实上，$\theta_{\log\lambda}(B_{1,n})=\lambda^{1/4}B_{\lambda,n}$，而正因子也变为在 $\lambda$ 处的相应因子。计入迹的尺度变化后，积分化为以 $d\lambda/\lambda$ 为测度对左侧谱窗 $1_{[1,\exp(1)]}(\lambda X^2)$ 积分。该积分等于 $p$，在所考察的值域上就是恒等算子。这个谱窗计算只用到非负被积函数。在尚未证明平方可积性时，可对 $CC^*$ 作谱截断，其中 $C=B_{1,n}(1+tY^{1/2}R_1Y^{1/2})^{-1/2}$，再用正规性作单调积分，其间用到 $\tau(PCC^*P)=\tau((CC^*)^{1/2}P(CC^*)^{1/2})$。
+
+展开 $q_{\varphi+t\psi}(S_n,S_n)$，将其中两个密度平方根都写成 $X+t Z_t$。两个交叉项各等于 $t$ 乘以式 (6) 右边的迹，二次余项非负。因此式 (6) 的左端以 $\pi(q_{\varphi+t\psi}(S_n,S_n)-q_\varphi(S_n,S_n))/(2t)$ 为界。利用式 (4)、迹的 Fatou 引理以及有限矩的谱截断，令 $n\to\infty$。再用 Fatou 引理令 $t\downarrow0$。式 (6) 中 $\lambda=1$ 处的右因子依测度趋于一，这是因为 $Y^{1/2}R_1Y^{1/2}$ 可测。在斜率估计 (1) 中取混合比例 $t/(1+t)$，再用齐次性和两态的 $S^2$ 矩相等，就得到式 (5)。
+
+\subsection{在第二个谱窗上检验导数}
+
+再对右侧使用同样的对偶尺度变换，得到
+\begin{equation*}
+\int_0^\infty\lambda^{1/2}\|B_\lambda P_s\|_{2,\tau}^2\,d\lambda
+       =\|B_1\|_{2,\tau}^2 .
+\tag{7}\label{eq:support:7}
+\end{equation*}
+
+谱窗积分后等于 $Y$ 的支撑，且由式 (4) 有 $B_1=B_1s(Y)$。令 $r_\epsilon=(X+\epsilon)^{-1}$。由标量 Stieltjes 恒等式和式 (7) 可知
+\begin{equation*}
+\begin{aligned}
+ K_\epsilon&=\lim_n X^{1/2}S_n r_\epsilon C_s^{1/2}
+       =\frac{1}{\pi}\int_0^\infty
+            \frac{\lambda^{1/2}}{\lambda+\epsilon^2}\,B_\lambda P_s\,d\lambda,\\
+ \|K_\epsilon\|_{2,\tau}^2&\le
+          \frac{1}{2\pi\epsilon}\|B_1\|_{2,\tau}^2 .
+ \end{aligned}
+\tag{8}\label{eq:support:8}
+\end{equation*}
+
+第一个极限是依测度极限。在乘上谱窗之前先写成 $S_n r_\epsilon=(S_n-S_n X r_\epsilon)/\epsilon$，就能看出极限存在。式中的积分属于通常的 $L^2(\tau)$ 空间，这由 Cauchy–Schwarz 不等式和 $\int_0^\infty\lambda^{1/2}(\lambda+\epsilon^2)^{-2}d\lambda=\pi/(2\epsilon)$ 可知。为验证等式，取在紧区间上截断所得的标量积分 $f(X)$，以逼近 $r_\epsilon$。在每个这样的区间上使用式 (4)，也可先对被积函数从左侧作谱截断，分别截断 $X^{1/2}$ 以及将 $S_n X$ 换成依测度极限后所得的算子。具体地，在式 (4) 右端左乘 $X^{1/2}$、右乘 $P_s$ 后积分，结果为
+\begin{equation*}
+X^{1/2}\left(f(0)\lim_n S_n C_s^{1/2}
+       +(\lim_n S_n X)\frac{f(X)-f(0)}{X} C_s^{1/2}\right).
+\tag{9}\label{eq:support:9}
+\end{equation*}
+为把这些固定的可测左因子提出紧区间上的积分，可先用一列递增到单位元的投影从左侧截断 $X^{1/2}$ 和 $X^{1/2}\lim_n S_n X$，使其有界。第一项的右因子已经属于 $L^2(\tau)$，第二项则是有界连续乘子后接 $C_s^{1/2}$。可沿一列截断取两个截断投影的交，使补投影的迹趋于零。截断后的表达式在 $L^2(\tau)$ 中连续，这里参数 $\lambda$ 取遍紧区间。只要相应列向量的范数有限，截断后的表达式就在该空间中逐点收敛到这一列向量。结合式 (7)，这就给出了积分所需的强可测性。因此积分恒等式在依测度收敛的意义下成立。当截断区间穷竭 $(0,\infty)$ 时，$f$ 的差商一致以 $\epsilon^{-2}$ 为界，并在 $X>0$ 上逐点收敛。由于 $(\lim S_nX)1_{\{0\}}(X)=0$，差商在零点处的取值无关紧要。右乘有限迹谱窗后即得依测度收敛。这样，式 (9) 就证明了所需的恒等式，无须假定 $r_\epsilon$ 与 $S$ 之间满足任何定义域条件。
+
+令 $p_\epsilon=Xr_\epsilon$ 及 $F_\epsilon=\epsilon Xr_\epsilon^2$。由两个矩有限可知，$\alpha_h(X)$ 在零点处的 Haagerup $L^2$ 导数为 $\delta X=i\lim_n(S_nX-XS_n)$。用精确的预解式差公式，得到弱导数
+\begin{equation*}
+\delta p_\epsilon=\epsilon r_\epsilon\,\delta X\,r_\epsilon
+\tag{10}\label{eq:support:10}
+\end{equation*}
+
+与任一有界算子配对时，只要其支撑投影的迹有限，上式就成立。下面给出验证弱可微性的一个初等估计。对 Haagerup $L^2$ 中的齐次元 $Z$，由尺度变换有 $\tau(1_{|Z|>a})=\|Z\|_{2,H}^2/a^2$。其中的常数可在 $|Z|^2$ 的谱窗上使用式 (3) 来确定。因此
+\begin{equation*}
+|\tau(A Z)|\le a\|A\|_{1,\tau}
+      +2\|A\|_\infty \|Z\|_{2,H}^2/a
+\end{equation*}
+
+对任何有界迹类算子 $A$ 均成立。用 $C$ 作检验时，预解式的差商给出的配对等于将 $X$ 的差商与 $A_h=r_\epsilon C\,\alpha_h(r_\epsilon)$ 配对，再乘以 $\epsilon$。这些 $A_h$ 一致有界，且由预解式的强星收敛性可知，它们在通常的迹范数下收敛。先对 $A_h-A_0$ 和 Haagerup 范数有界的差商使用上述估计，先令 $h\to0$，再令 $a\to\infty$。接着对 $A_0$ 及差商与 $\delta X$ 之差使用该估计，先令 $h\to0$，再令 $a\to0$。这就证明了式 (10)。
+
+函数 $s\mapsto\tau(C_s p_\epsilon)$ 在通常意义下可微，因为 $S C_s^{1/2}\in L^2(\tau)$。其导数与式 (10) 和 $C_s$ 的配对值至多相差一个符号。由式 (8) 得
+\begin{equation*}
+\left|\frac{d}{ds}\tau(C_s p_\epsilon)\right|
+ \le 2\epsilon \|K_\epsilon\|_{2,\tau}
+                 \|X^{1/2}r_\epsilon C_s^{1/2}\|_{2,\tau}
+ \le \sqrt{q_\varphi(S,S)+C(s)/2}\,
+                \sqrt{\tau(C_s F_\epsilon)} .
+\tag{11}\label{eq:support:11}
+\end{equation*}
+
+事实上，在依测度收敛的意义下作乘法可知，两侧夹乘所得的乘积 $C_s^{1/2}r_\epsilon(\lim S_nX)r_\epsilon C_s^{1/2}$ 等于 $K_\epsilon^* X^{1/2}r_\epsilon C_s^{1/2}$，该等式先对有界的 $S_n$ 成立。右边的两个因子都属于通常的 $L^2(\tau)$ 空间。另一项是其伴随。这是唯一需要处理的对易子乘积。
+
+由于 $0\le F_\epsilon\le1/4$ 且在强算子拓扑下 $F_\epsilon\to0$，导数趋于零，并有局部可积的控制函数。在有限角度区间上积分，再令 $\epsilon\downarrow0$，得到 $\psi(p)=\tau(C_sp)=\tau(C_0p)=1$。因此 $\alpha_s(p)\le p$，取相反的角度又得等号。这就对实际选取的自伴延拓证明了命题，也涵盖非忠实态。
+\end{proof}
+
+\subsection{过渡到有界算子的不动点}
+
+\begin{lemma}[从向量到谱演算]\label{lem:bounded}
+下面补充说明，如何从对称实现中的不动向量过渡到实际的酉群。现设态 $\varphi$ 在 $M$ 上忠实，上述假设成立，且正规、保态、保幺的完全正映射 $\Theta$ 的对称实现固定 $\iota_\varphi(S)=h_\varphi^{1/4}S h_\varphi^{1/4}$。由\partref{comparison}式 (3) 之后的插值论证知，这一实现是收缩算子。此时有
+\begin{equation*}
+\Theta(e^{iuS})=e^{iuS}\quad(u\in\mathbb{R}).
+\tag{12}\label{eq:support:12}
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+事实上，由 Schwarz 不等式、忠实性及乘法域判据，其有界不动元构成一个 von Neumann 代数 $B_0$。通过 Cesàro 平均得到映到其上的正规保态条件期望 $E_0$。可以取逐点超弱拓扑下的一个聚点映射。该映射正规，因为它对递增极限的任何正亏量在忠实态下的值都为零。在对称 Hilbert 空间上，平均遍历极限就是投影，所以该条件期望仍固定 $\iota_\varphi(S)$。由 Takesaki 定理\cite{tk}，该条件期望与模群对易。正交投影 $e_0$ 的像空间为 $\overline{B_0\xi_\varphi}$，它既是该条件期望的 GNS 实现，也是其对称实现。
+
+在 $M_1=\{M,e_0\}''$ 中，角代数满足 $e_0M_1e_0=B_0 e_0$，因为 $e_0xe_0=E_0(x)e_0$。由忠实性，压缩所得的向量态 $\vartheta$ 的支撑为 $e_0$，其限制为 $\varphi$。对有界的 $x$，由模相容性，该角代数上的典范配对给出 $q_\vartheta(x,x)=\|e_0\iota_\varphi(x)\|^2$。对 $S$ 作谱截断。由假设中的不动向量性质可得 $\mathcal{E}_\vartheta(S)=\mathcal{E}_\varphi(S)$。将该向量态与其在 $S$ 实际生成的轨道上的态混合，所得态的限制恰是 $\varphi$ 的相应混合态。由\partref{comparison}的信道不等式，式 (1) 中 $\vartheta$ 对应的能量差不大于 $\varphi$ 对应的能量差。因此对 $\vartheta$ 使用支撑定理即得 $[e_0,e^{iuS}]=0$。对 $x\in M$，若它与 $e_0$ 对易，则 $x\xi_\varphi=E_0(x)\xi_\varphi$，故 $x\in B_0$。这就证明了式 (12)。该证法避开了从 $S$ 的某个对称限制直接推断特定自伴延拓性质的步骤。
+\end{proof}
+
+\subsection{在联合态上的应用}
+
+考察\partref{comparison}式 (11) 中任一切线联合态的两个边际态。由\partref{mixing}，每个沿固定实方向的光滑流都满足式 (1)。这样的波包生成各流代数。本节支撑投影引理表明，两个支撑投影 $p_i$ 都与实际的局域流酉算子对易。取两个角代数的直和，配以忠实的平均态，将\partref{comparison}式 (3) 给出的方向相反的两个映射放在 $\Theta$ 的两个非对角位置。由两个边际态的关系可知，这是正规、保幺且保态的完全正映射。现在公共的流 $S$ 指两个限制的直和。该节式 (4) 取等号，恰好意味着 $\iota(S)$ 与其像的内积的实部等于它的范数平方。由收缩性即得不动向量假设。直和上的斜率上界是两个斜率上界的平均值。因此由式 (12) 推出
+\begin{equation*}
+\mathcal{J}(p_2 b)=p_1 b\qquad(b\in B)
+\tag{13}\label{eq:support:13}
+\end{equation*}
+这里用到了乘法域和局域正规性。由边际态配对的唯一性，支撑投影和映射均在平移及颜色变换下协变。这就是\partref{charged-bound}所需的有界流算子结论。

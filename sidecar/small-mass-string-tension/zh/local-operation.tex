@@ -1,0 +1,144 @@
+\section{局域乘子的上界}\label{sec:local-operation}
+
+本节的结论针对实际手征费米子理论的区间因子。它使用共形嵌入的数据，无须假设任何红外对应关系。要将此结论用于热力学极限下的联合态，还需另作局域化论证。
+
+\subsection{绕行相位与费米子乘子}
+
+令 $d=N^2-1$，$B=\mathrm{SU}(N)_N$，$F=\mathcal{F}_d$ 为按伴随表示变换的分级自由手征 Majorana 场网。固定一个真区间 $I$。用 $\psi$ 表示该区间上涂抹后的 Majorana 场，用 $u$ 表示实现中心绕行生成元的局域酉算子。选定荷的取向，使相应单流（simple current）$J$ 上的模特征标为 $\zeta^{p(\lambda)}$，其中 $\zeta=\exp(2\pi i/N)$。反转这一取向会反转所有通量，而上界保持不变。
+
+\begin{lemma}[最优乘子]\label{lem:multiplier}
+设 $\Psi:F(I)\to F(I)$ 是保幺完全正映射，逐点固定 $B(I)$。若
+\begin{equation*}
+\Psi(u)=\zeta^j u,\qquad \Psi(\psi(f))=t\,\psi(f)
+ \quad\text{对 }I\text{ 中一切实测试波包} ,
+\end{equation*}
+
+则
+\begin{equation*}
+t\le r_j,\qquad
+ r_j=1-2\tan\theta\,\sin(\pi j/N),\qquad
+ \theta=\pi/(2N),\quad 0\le j<N.
+\tag{1}\label{eq:local-operation:1}
+\end{equation*}
+
+对 $t$ 的条件也可在宇称对称化后推得。这个上界是最优的。对于偶数 $N$ 的中间通量，关键在于得到 $t$ 本身的上界，取绝对值 $|t|$ 会丢失符号信息。
+\end{lemma}
+
+\subsection{约化为有限超群}
+
+\begin{proof}
+将 $\Psi$ 与其宇称共轭映射取平均，既保持上列两个作用值，也仍逐点固定流代数。由于指标有限，即使构造该局域映射所用的投影只知是完全正的，所得映射仍正规。事实上，对极小条件期望 $E:F(I)\to B(I)$，序估计 $x\le D E(x)$ 对 $x\ge0$ 成立，从而有 $\Psi(x)\le D E(x)$。这就证明了映射对下确界为零的有界递减网连续。
+
+添加一个旁观 Majorana 场，用 $s$ 表示旁观场的偶子网（Ising 网）的费米子扇区。将保持宇称的映射与恒等映射作分级张量积以延拓它，再限制到偶子网。由等变 Stinespring 构造可知，该映射完全正。也可以先在极小 Stinespring 空间上扩张宇称作用，再取分级张量积来说明这一点。所得操作固定下列包含关系中的局域子网
+\begin{equation*}
+\widehat{B}=B\otimes\mathrm{Ising}
+ \ \subset\ \widehat{F}=(F\widehat{\otimes}\mathcal{F}_1)^{\mathrm{even}}
+ =\mathrm{Spin}(N^2)_1 .
+\end{equation*}
+
+对奇算子 $y$，以 $i y\widehat{\otimes} c$ 进行检验，其中 $c$ 是固定的自伴奇旁观酉算子。若算子为偶，则以 $y\otimes1$ 进行检验。因此上述系数在这一过渡中保持不变。这里涉及的全部代数和乘积均可在同一个区间上取。
+
+设 $\mathcal{C}$ 是 $\operatorname{Rep}(B)$ 中由 $N$ 级可积 WZW 模组成的全编织子范畴。用 $A,V$ 依次表示 $\mathrm{Spin}(d)_1$ 的真空表示和矢量表示的限制。作为 $B$ 的对象，$W=A\oplus V$ 的分解中各不可约分量的重数均为一，共有 $2^{N-1}$ 个直和项。稳定化后的真空为 $(A,1)\oplus(V,s)$。用 $a\in W$ 标记其直和项。特别地，费米子分支是 $(\mathrm{adj},s)$，绕行分支是 $(J,s^{N-1})$。绕行在 $B$ 上实现单流谱流，改变绕行的插值路径相当于乘上一个流酉算子。等价地，$J^b$ 的最高权向量由跨过分界的 $b(N-b)$ 个根所对应的费米子模（模式标号为 $-1/2$）的乘积作用于真空得到，宇称为 $b(N-b)\bmod 2$。仿射流通过伴随表示作用在费米子上。对真空而言，更高分级的每个单费米子产生模都是最低产生模的高阶导数，通过共同应力子网中 $L_{-1}$ 的幂得到。因此所有涂抹后的单费米子向量都留在该分支中，再由真空的分离性即得算子层面的结论。这就确定了真区间上的带电通道，包括奇旁观场的约定。
+
+具体地，选取一条两端平坦的绕行路径，所有变化都落在该区间内部。其伴随表示给出一个光滑正交环路，关于极化的非对角块是 Hilbert–Schmidt 算子。故由 CAR 实施判据可知，存在 Neveu–Schwarz 实施算子 $W_0$。匀速的余权代表元将 $N-1$ 个复根平面各平移一个频率单位，因而其宇称为 $\epsilon=N-1\bmod2$。改变绕行路径的形状相当于乘上一个偶的可提升流环路。记整体分级为 $\Pi$，则 $u=W_0\Pi^\epsilon$ 属于 $F(I)$。这是扭转 CAR 对偶性\cite{dual}的推论，因为它与外部代数分级对易。匀速代表元把真空映到由上述各根对应的费米子模相乘所得的向量，其最高权为 $N\omega_1$ 或其对偶。乘以流酉算子仍留在同一分支。此外，由相应幂次的可提升性及分级符号可知，在忽略一个相位的意义下，$u^N$ 属于 $B(I)$。这就是通常的矢量实现中使用的绕行。
+
+共形嵌入方面使用 Edie-Michell–Snyder 的定理 1.5 和 3.8\cite{es}。此处及下文所用的平展代数均来自实际的共形嵌入。关于 WZW 扩张与局域网 Q 系统的相容性，见 Gui 的定理 6.11、6.18 和例 6.19\cite{gui}。只需使用带有上述编织的 WZW 子范畴及其中实际的扩张对象，无须断言所用子范畴到该网全体表示所成范畴的函子本质满。可按约定 $t b=\rho_a(b)t$ 标记带电场的乘子。在真空 Hilbert 空间上采用相反的约定，会同时将所有标号取共轭，其效果仅是反转绕行的取向。$W$ 的系数向量满足
+\begin{equation*}
+S\,\mathbf{1}_W=\mathbf{1}_W,\qquad
+ D=\sum_{a\in W}d_a=1/S_{00}.
+\tag{2}\label{eq:local-operation:2}
+\end{equation*}
+
+事实上，未经投影的 Neveu–Schwarz 手征特征标在模变换 $S$ 下不变。在此恒等式中可保留一个 Cartan 变量来区分互为共轭的特征标。嵌入的级为 $N$ 时，两边的 Gauss 因子相同。等价地，一级自旋模矩阵的真空行与矢量行之和在 $S$ 下不变，而分支矩阵交织 $S$。第二式就是真空分量。
+
+对这个不可约的局域包含，由 Bischoff–Del Vecchio–Giorgetti 的定理 6.4、6.8、6.10、6.11\cite{bdg}，固定流与旁观场的操作构成某个有限超群上的概率单纯形。特别地，只需在一个区间上有这样的固定操作。由于各分支的重数均为一，特征标都是标量值的，由 $a\in W$ 标记，超维数为 $d_a$。超群的点数为 $2^{N-1}$。用 $t_a(P)$ 表示操作 $P$ 在某一分支上的标量。由真空的分离性可知，真空表示各子空间上的这些标量也给出了相应带电场上的算子作用。若两个操作分别由超群各点上的概率 $p_h$ 和 $q_h$ 给出，则由正交性得
+\begin{equation*}
+\left\langle P,Q\right\rangle
+ :=\sum_{a\in W}d_a\,\overline{t_a(P)}t_a(Q)
+ =\sum_h\overline{p_h}q_h/\mu_h ,
+\tag{3}\label{eq:local-operation:3}
+\end{equation*}
+其中 $\mu_h>0$ 是 Haar 概率。事实上，由列正交性，方阵 $(\sqrt{\mu_h d_a}\,t_a(h))_{h,a}$ 是酉矩阵。特别地，彼此正交的正操作具有不相交的支撑。
+
+\subsection{正分解与穷尽性}
+
+即使已知一个融合所得的正操作的特征标，该操作本身也未必是极点，所以还需要以下步骤。记包含映射为 $\iota$。对 $\lambda\in\mathcal{C}$，考虑 $(\lambda,1)$ 的两种诱导。若 $X$ 是 $\iota(\lambda,1)$ 的单直和项，就用同一等距算子实现正负两个限制 $X^\pm$，它们分别来自 $\alpha^\pm_{(\lambda,1)}$。由 Bischoff 引理 5.3\cite{bis}中交换 Q 系统的 Hom 空间等式，这一选取是允许的。这些等式还表明，改变 $X$ 的实现只会使这一对限制同时被同一酉算子共轭。特别地，$X^+\iota=X^-\iota$。以 $\mathcal{L}_{X^+}$ 表示标准归一化左逆，定义
+\begin{equation*}
+P_X=\mathcal{L}_{X^+}\circ X^- .
+\tag{4}\label{eq:local-operation:4}
+\end{equation*}
+
+这些映射保幺、完全正且固定 $\widehat{B}$。归一化维数，使包含映射对应于维数为一的张量单位对象。若 $n_{\lambda X}$ 表示 $X$ 的重数，则
+\begin{equation*}
+d_\lambda\Phi_\lambda=\sum_X n_{\lambda X}d_X P_X,\qquad
+ t_a(d_\lambda\Phi_\lambda)=S_{\lambda a}/S_{0a}.
+\tag{5}\label{eq:local-operation:5}
+\end{equation*}
+
+对第一式，取正号自同态直和的标准左逆。它等于先用各等距算子作压缩，再施以相应直和项的标准左逆，最后以 $d_X/d_\lambda$ 为权求和。用同一组等距算子压缩负号自同态，得到与之配对的 $X^-$。第二式是双重编织的偏迹公式，因为 $\Phi_\lambda=\mathcal{L}_{\alpha^+_{(\lambda,1)}}\alpha^-_{(\lambda,1)}$。具体地，对类型为 $a$ 的带电等距算子，除以 $d_\lambda$ 之前的系数为 $R_\lambda^*\bar{\lambda}(c_{a,\lambda}c_{\lambda,a})R_\lambda$，其中 $R_\lambda^*R_\lambda=d_\lambda$。
+
+这里的 $X$ 恰好是单 $A$ 模。为看清旁观场的作用，先用 $(A,1)$ 扩张，再用二阶玻色子 $(g,s)$ 扩张，其中 $g$ 是 $\mathrm{Spin}(d)_1$ 的矢量模。第二步对 $X\boxtimes1$ 作自由诱导，再限制回来得到 $X\boxtimes1\oplus gX\boxtimes s$。由于第二个直和项的旁观场类型不同，由 Frobenius 互反性可知，这样的诱导对象之间的 Hom 空间恰为原先的 Hom 空间。这就确定了式 (5) 中的标号、维数及自由诱导的重数。$(1,s)$ 的诱导是自同构 $\sigma$，作用在 $\widehat{F}$ 上，正负两个诱导相同，因为它与扩张对象的双重编织平凡。由同样的限制描述，先施行 $X^\pm$ 再复合 $\sigma$，就得到对应于 $gX$ 的一对自同态。故由式 (4) 有 $P_{gX}=P_X$。
+
+以 $S$ 表示 $g$ 作用下的一条轨道，以 $o_S$ 表示其大小，令 $d_S=d_X$，其中 $X\in S$，并记 $m_{\lambda S}=\sum_{X\in S}n_{\lambda X}$。共有 $2^{N-1}$ 条轨道，由 $\{1,\ldots,N-1\}$ 的子集标记，详见下文。式 (2)、(3)、(5) 结合 Verlinde 公式及 Frobenius 互反性给出
+\begin{equation*}
+\begin{aligned}
+ \langle d_\lambda\Phi_\lambda,d_\eta\Phi_\eta\rangle
+ &= \sum_{\nu}N_{\bar{\lambda}\eta}^{\nu}
+       \sum_{a\in W}d_a S_{\nu a}/S_{0a}\\
+ &= D\sum_{\nu\in W} N_{\bar{\lambda}\eta}^{\nu}\\
+ &= D\sum_X n_{\lambda X}(n_{\eta X}+n_{\eta,gX})\\
+ &= D\sum_S (2/o_S)m_{\lambda S}m_{\eta S}.
+\end{aligned}
+\tag{6}\label{eq:local-operation:6}
+\end{equation*}
+
+事实上，$V$ 是 $g$ 的限制，将自由模与 $g$ 作张量积，就把真空的 Hom 项换成了矢量的 Hom 项。左端矩阵的秩为 $|W|$，这是完整的模矩阵 $S$ 可逆的结果。因此 $m$ 列满秩，把式 (5) 代回式 (6) 就证明了
+\begin{equation*}
+\langle P_S,P_{S'}\rangle=\delta_{SS'}\frac{2D}{o_S d_S^2}.
+\tag{7}\label{eq:local-operation:7}
+\end{equation*}
+由式 (3)，这些两两不交的非空支撑穷尽整个超群，且都是单点集。由此便得到完整的局域单纯形及其正性，无须假定环面缺陷和无穷体积真空的对应关系已经确定。
+
+\subsection{特征标与上界}
+
+由 Edie-Michell–Wenzl 的定义 3.1、3.18，定理 4.16 及推论 4.17\cite{ew}，当 $N\ge4$ 时，偶长度严格分拆所附的两个符号由 $g$ 互换。奇长度分拆则保持不动。分拆中互不相同的各部分组成上述子集 $S$，故 $o_S=2$ 在 $|S|$ 为偶数时成立，在 $|S|$ 为奇数时轨道大小为一。张量单位对象属于空集所标记的轨道。在由归一化轨道和构成的标准正交基下，基本表示的融合矩阵至多相差一次转置，形如
+\begin{equation*}
+T=2\sum_{j=1}^{N-2}\sigma_j^-\sigma_{j+1}^+
+     +\sqrt{2}\,(\sigma_1^++\sigma_{N-1}^-).
+\tag{8}\label{eq:local-operation:8}
+\end{equation*}
+这里 $\sigma_j^+$ 插入尚未出现的部分，$\sigma_j^-$ 删去已有的部分，禁戒跃迁的结果为零。移动一个部分时，若长度为奇数则重数为二，若长度为偶数则对应一个二阶全一矩阵块，故两种情形下系数都为二。在端点添加或删除一个部分给出系数 $\sqrt{2}$。每一步都使 $p(S)=\sum_{j\in S}j\bmod N$ 增加一。
+
+对 $N=2$，三个二级对象给出一对 $0,J$ 和一个保持不动的基本表示。对 $N=3$，有 $A=1\oplus J\oplus J^2$。除去真空和伴随表示，余下的两条非平凡自由轨道在每个非零分级上各给出一个维数为二的模。伴随表示是不动点，其维数为三，故在循环稳定子群的作用下分裂为三个可逆模。它们与单位对象共构成四个局域 $\mathrm{Spin}(8)_1$ 模。与矢量表示作张量积将这四个模两两配对，另外两个模则保持不动。与基本表示融合时，四个可逆模各自变为分级为一的模，后者变为分级为二的模的两份直和，再由互反性，分级为二的模变为全部四个可逆模的直和。这就给出式 (8)，其中分级为零的轨道为 $\emptyset,\{1,2\}$。
+
+为确切说明为何对角化式 (8) 即可求得局域标量，令 $w_S=\sqrt{o_S}\,d_S$ 及 $h_{\lambda S}=m_{\lambda S}/\sqrt{o_S}$。$h$ 的各行是自由模在轨道和上的投影。这些行上的融合交织 $T$ 与 $\mathcal{C}$ 中乘以基本表示的运算，因为自由模函子是张量函子，且 $g$ 与基本表示对易。因此，由式 (5) 和列满秩性可知，各列
+\begin{equation*}
+(w_S t_a(P_S))_S
+\end{equation*}
+
+是共同本征向量。以行标记起点时，基本表示对应的本征值为 $S_{\square a}/S_{0a}$。这些列构成一组基。特别地，$w$ 是共同的正维数向量。此外，对 $J$ 应用式 (5) 得 $t_J(P_S)=\zeta^{p(S)}$。事实上，对每个 $\lambda$，凸平均的模为一，而各系数的模至多为一，故参与平均的各项均有这一相位。分级由基本表示的张量幂确定。
+
+以下谱计算确定归一化。以 $n_j$ 表示占据数，令 $H=-\cot\theta+2\sum_j n_j\sin(2j\theta)$，$d_f=\csc\theta$，$\delta=4\sin\theta$。则 $[T^*,T]=0$ 且
+\begin{equation*}
+[T^*,[T,H]]=\delta^2H .
+\end{equation*}
+
+对移动算子 $e_j=\sigma^-_j\sigma^+_{j+1}$，有 $[e_j^*,e_j]=n_j-n_{j+1}$ 及 $[e_j,H]=2(\sin(2j\theta)-\sin(2(j+1)\theta))e_j$。交叉对易子均为零，两端的贡献给出正弦序列的零边界值和常数 $-8\sin(2\theta)$。将式 (8) 转置不改变二重对易子。因此 $Hw$ 的谱支撑只含落在半径为 $\delta$、圆心为 $d_f$ 的圆上的本征值。在根格分支上，基本表示的特征标等于 $N$ 个不同顶点之和。这些顶点同属一个正 $2N$ 边形，乘积为一，来自移位后的权 $\exp(\pi i(a_i+\rho_i)/N)$，其中 $\sum a_i=0$。真空取遍实部为正的顶点。受乘积条件约束，任何其他允许的顶点集都至少要替换两个顶点。每次替换使实部至少减少 $2\sin\theta$。只作两次替换并取等号时，唯一可能是把正实部一侧最靠两端的两个顶点换成相邻的负实部顶点，所得正是伴随表示。平移后仿射 Weyl 基本室的不同标号给出不同的共轭类。这就证明了在该圆上伴随表示列的唯一性。
+
+由于 $P_\emptyset=\mathrm{id}$，除以对应分量便得
+\begin{equation*}
+t_{\mathrm{adj}}(P_S)=1-2\tan\theta\sum_{j\in S}\sin(\pi j/N).
+\tag{9}\label{eq:local-operation:9}
+\end{equation*}
+
+最后，$|1-\prod_{j\in S}\zeta^j|\le\sum_{j\in S}|1-\zeta^j|$。若凸组合在 $J$ 上的系数是 $\zeta^k$，则只涉及满足 $p(S)=k$ 的轨道，故由式 (9) 得式 (1)。空集和各单点集均能实现等号。这一推导仅确定了局域操作，既无须使用质量系数，也无须把范畴中的真空计数移用到物理真空，更无须预设带电联合态的形式。
+
+\subsection{将达到上界的操作降到直线上}
+
+为满足\partref{comparison}的需要，这些操作必须在分级网的嵌套区间上相容。上引区间定理中的玻色超群操作可延拓为稳定化后的局域网上彼此相容的协变操作。也可直接用子网中的酉算子输运带电场。由于各区间使用相同的标量，这些操作在带电直和项上的作用一致。在一个试验区间上固定自伴奇旁观酉算子 $c$，按下式嵌入分级场因子
+\begin{equation*}
+y_0+y_1\longmapsto y_0\widehat{\otimes}1+i y_1\widehat{\otimes} c .
+\end{equation*}
+
+下标表示两种宇称。由分级乘积法则，这是一个正规星同态。将\partref{localization}中张成相应空间的带电场与上述旁观算子作张量积，所得类型分别为 $(a,1)$ 和 $(a,s)$。后一种情形下，可取 $c$ 为用实函数涂抹并归一化的 Majorana 场，其在旁观偶子网上的伴随作用就是局域化的费米子自同构。其他这样的选取仅相差一个偶旁观酉算子。由带电场的张成性质和正规性可知，标量操作保持上述嵌入的像不变。因此拉回后在 $F(I)$ 上定义了正规保幺完全正映射，且与 $c$ 的选取无关。将较小区间上选定的算子也用于较大区间，即可检验相容性。由此得到的归纳极限代数上的操作保持宇称与平移，逐点固定 $B$，又因流代数包含在乘法域内而与锚点处的颜色变换对易。特别地，每个单点集都给出所需的 $P_j$，两个系数同时达到指定值。当 $N=2$ 时，分级本身即给出所需的两个负系数。
+\end{proof}

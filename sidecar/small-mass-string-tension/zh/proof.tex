@@ -1,0 +1,180 @@
+\section{谱命题与候选证明}\label{sec:proof}
+
+\subsection{有限格点哈密顿量和中心通量}
+
+固定整数 $N\ge2$、$g>0$、$m>0$、周长 $L>0$ 以及偶整数 $M\ge2$。令 $a_{\mathrm{lat}}=L/M$、$G=\mathrm{SU}(N)$、$d=N^2-1$、$\zeta=e^{2\pi i/N}$。格点和链路均按模 $M$ 周期编号，链路 $j$ 从格点 $j$ 指向 $j+1$。取基本表示的 Hermitian 生成元，约定
+\begin{equation*}
+ \operatorname{tr}(T^A T^B)=\delta^{AB}/2,\qquad
+ [T^A,T^B]=if^{ABC}T^C,\qquad 1\le A,B\le d .
+\end{equation*}
+
+对重复的颜色指标求和。施加 Gauss 定律前的 Hilbert 空间，是带乘积概率 Haar 测度的 $L^2(G^M)$ 与维数为 $2^{Md/2}$ 的不可约复 Clifford 模的张量积。该模的 Hermitian 生成元满足 $\{\chi_j^A,\chi_l^B\}=\delta^{AB}\delta_{jl}I$ 和 $\chi_{j+M}^A=\chi_j^A$。保留两种费米宇称。每个 $U_j$ 以乘法作用，且 $(\operatorname{Ad}U_j)^{AB}=2\operatorname{tr}(T^A U_j T^B U_j^{-1})$。
+
+以 $L_j^A,R_j^A$ 表示以下微分算子的闭包。取 $-i$ 乘以光滑波函数在 $t=0$ 处的导数，求导时将自变量 $U_j$ 分别替换成 $e^{itT^A}U_j$ 和 $U_j e^{itT^A}$。在下列算子的共同核上
+\begin{equation*}
+ L_j^A-R_{j-1}^A-Q_j^A,\qquad Q_j^A=-\frac{i}{2}f^{ABC}\chi_j^B\chi_j^C ,
+\end{equation*}
+
+取闭电场二次型与有界跃迁项之和所确定的自伴算子~\cite[第 2.1 节]{more}
+\begin{equation*}
+ H_{N,M,L}(m,g)=\sum_{j=0}^{M-1}\left[
+    \frac{g^2 a_{\mathrm{lat}}}{2} L_j^A L_j^A
+   -\frac{i}{2}\big(a_{\mathrm{lat}}^{-1}+(-1)^j m\big)
+          \chi_j^A(\operatorname{Ad}U_j)^{AB}\chi_{j+1}^B\right].
+\end{equation*}
+
+每条链路保留全部表示，不另加抵消项或独立的四费米相互作用。各链路 Casimir 之和的谱投影与 Gauss 生成元和中心作用对易。将该和截到有限本征值再逐渐放开截断，就能在型范数下逼近每个型域向量，因为跃迁项有界。因此在光滑物理波函数上取变分下确界就够了。
+
+对不可约表示 $r$，以 $D_r(\zeta I)=\zeta^{p(r)}I$ 定义其中心荷。在零号链路的 Peter–Weyl 分解中选取满足下式的闭物理扇区
+\begin{equation*}
+ p(r_0)=s_N+k\pmod{N},\qquad
+ s_N=\frac{N(N-1)}{2}\pmod{N},\qquad k=0,\ldots,N-1 .
+\end{equation*}
+
+用 $\mathcal{E}_k(M,L;m,g)$ 记其中的谱底，略去指标 $N$。参考扇区 $k=0$ 的裸标号在奇数 $N$ 时为零，在偶数 $N$ 时为 $N/2$\cite{atlas}。当 $N=2$ 时，谱底差是裸零减裸一。参考扇区在比较各扇区的极小值之前就已固定。
+
+\begin{fact}
+对每个偶数 $M\ge2$，每个扇区都含有光滑的物理单位向量。各扇区的 Rayleigh 下确界有限，且不依赖于生成元的具体实现。
+\end{fact}
+\begin{proof}
+记 $\Xi_M$ 为\partref{regulator}中偶号链路上二聚体截面的乘积，每根纤维上的范数为一。该节的中心作用计算表明，它的裸标号为 $s_N$。在任意质量下，扇区 $k$ 的一个试探向量为
+\begin{equation*}
+ \Psi_k(U)=\operatorname{tr}_{\wedge^k\mathbb{C}^N}
+ \big(U_0 U_1\cdots U_{M-1}\big)\,\Xi_M(U).
+\end{equation*}
+这个迹规范不变，零号链路上的中心特征标为 $\zeta^k$。乘积和乐服从 Haar 概率律，故由特征标正交性得到单位范数，零次外幂也包括在内。固定 $M$ 时跃迁项有界，故二次型下有界。Haar 概率测度唯一，两组基本表示生成元基之间相差实正交变换，而 $Md$ 为偶数时复 Clifford 不可约表示在酉等价意义下唯一。这些变换保持上述下确界。
+\end{proof}
+
+\subsection{正弦律}
+
+\begin{theorem}[小质量正弦律候选命题]\label{thm:main}
+
+对每个固定整数 $N\ge2$，存在 $\delta_N>0$ 和 $0<c_N<\infty$，使得对每个 $g>0$、每个 $0<m<\delta_Ng$ 和每个 $0\le k<N$，下列极限均存在且有限
+\begin{equation*}
+ \begin{aligned}
+ D_{N,k}(L;m,g)&=\lim_{\substack{M\to\infty\\ M\ \text{为偶数}}}
+       \big(\mathcal{E}_k(M,L;m,g)-\mathcal{E}_0(M,L;m,g)\big),\\
+ T_{N,k}(m,g)&=\lim_{L\to\infty}D_{N,k}(L;m,g)/L
+ \end{aligned}
+ \tag{1}\label{eq:proof:1}
+\end{equation*}
+其中第一重极限对每个固定的 $L>0$ 都成立，第二重极限沿正实周长取。两个差值在 $k=0$ 时均为零。对每个 $1\le k<N$，弦张力在上述质量区间内严格为正，且在固定 $g$ 时满足
+\begin{equation*}
+ \lim_{m/g\downarrow0}\frac{T_{N,k}(m,g)}{gm}
+       =c_N\sin(\pi k/N).
+ \tag{2}\label{eq:proof:2}
+\end{equation*}
+\end{theorem}
+
+在 $g=1$ 时，令 $\beta_k$ 表示扇区 $k$ 中超额能量密度趋零的态序列所能达到的单位长度中心化质量期望的最小值。所用测试及极限次序由\partref{response}给出。记 $A_N=-\beta_0$。候选系数满足
+\begin{equation*}
+ 0<A_N<\infty,\qquad
+ c_N=
+ \begin{cases}
+  \beta_1-\beta_0\in[A_2,2A_2],& N=2,\\
+  2A_N\tan(\pi/(2N)),&N\ge3 .
+ \end{cases}
+ \tag{3}\label{eq:proof:3}
+\end{equation*}
+
+当 $N=2$ 时，只有一个非零特征标，比较符号即已足够。
+
+\begin{proof}
+
+\stephead{第一步。固定尺度并取空间连续极限}在原来的共同光滑芯上，把 $(L,m,g)$ 换成 $(gL,m/g,1)$ 并将哈密顿量乘以 $g$，各项系数均不改变。Haar 测度、Gauss 定律和中心作用也都不变。因此在最后恢复尺度之前，取 $g=1$ 即可。
+
+\partref{regulator}导出精确的 Haar 径向型和协变电场型，给出高频项的同步减除以及校准后的扇区投影。自由二聚体的正质量真空带有裸特征标 $s_N$。沿正质量延拓该真空，就固定了整个自由激发丛的相位。证明对 $M/2$ 的两种奇偶性都保留了交错费米子的能带边缘，并在固定周长下证明了紧收敛。比较谱底时减去的发散量只有公共标量。具体地，\partref{regulator}式 \eqref{eq:regulator:8} 给出了式 \eqref{eq:proof:1} 的第一重极限。以 $E_k(L;m,g)$ 记在直线上作局域减除的约定下所得的连续基态能量。由该节式 \eqref{eq:regulator:10} 中周期零模的 Clifford 重数，对所有扇区都有 $E_k(L;0,g)=E_*(L;g)$，这里 $k$ 任取。
+
+\stephead{第二步。控制长区间}\partref{stress}的前半部分给出了带锚点的电场涂抹所生成的有限流 $W(k)$。只在一条弧上变化的路径会平移端点的和乐并旋转经平行输运的场。在这个矢量作用中，两个仿射相位抵消。\partref{arc}用由此得到的路径乘法律构造普通物理截面，并保持指定的核心区不变。一个独立的封口区内预先备有空模式，其制备能量有限。这些模式吸收剩余颜色表示，代价由该表示的二次 Casimir 均值控制。该节的路径恒等式 \eqref{eq:arc:13} 保留了核心区内的实际中心作用。于是可以得到固定质量下的拼接不等式，并用对齐块表示局域态，每个接缝的代价都有界。由稳定性估计 \eqref{eq:arc:17} 和拼接不等式 \eqref{eq:arc:18}，实周长极限存在
+\begin{equation*}
+e_k(m)=\lim_{L\to\infty} E_k(L;m,1)/L,\qquad e_k(0)=e_* .
+\end{equation*}
+
+因而 $T_{N,k}(m,1)=e_k(m)-e_0(m)$。这里的长度变量是连续的。
+
+\stephead{第三步。求体能量密度的导数}若 $L\to\infty$ 且零质量下平均能量超过 $E_*(L;1)$ 的部分是 $o(L)$，则称此序列为切线序列。固定物理带宽 $Q$，用协变乘子 $Q^2/(p^2+Q^2)$ 作用于质量双线性型并保留通常的标量项，定义 $M_Q$。两条腿上的实波包均取此乘子的平方根。据\partref{response}，一个协变的有理旋转联系了两种质量的型域。沿电场方向求导给出两个经预解式平滑的费米场的乘积。与电场配对后，各高频壳的贡献可求和。由该节式 \eqref{eq:response:7}–\eqref{eq:response:10}，
+\begin{equation*}
+f=\lim_{Q\to\infty}\lim_{L\to\infty}\langle M_Q\rangle/L
+\end{equation*}
+在已有各固定频带极限的每一聚点子列上都存在，并且带宽误差一致可控。每个特征标下的相应下确界 $\beta_k$ 都有限，并由某个切线极限达到。该节式 \eqref{eq:response:11} 的双向变分比较给出
+\begin{equation*}
+e_k(m)=e_*+m\beta_k+o(m)\quad(m\downarrow0).
+ \tag{4}\label{eq:proof:4}
+\end{equation*}
+
+对下界，先固定每个正质量，再选取足够长的圆周。对上界则直接用切线族作试探，无需对有限周长的极小值求导。该节的极分解不等式表明，切线振幅的两个正算子模都是中性切线振幅。由此得到 $\beta_0\le0$，即便试探序列不指定特征标，也能构造可用的中性比较态。
+
+\stephead{第四步。确定带电响应}单独计算特征标只能由试探态得到上界，因此需要详述反向论证。在每个固定特征标内，先对有限圆周上的切线态作费米宇称平均和空间平移平均，再为局域极限和各固定频带值选取共同子列。两种平均都保持能量和每一个积分质量测试不变。Hilbert 空间中仍保留两种宇称，单作平移平均不能保证偶性。由\partref{arc}的对齐块估计 \eqref{eq:arc:19} 和紧性，在平行标架中得到两个手征 CAR 代数的局域正规联合态 $\chi$。作共同颜色平均后，该态在锚点处的颜色作用下不变。这个联合态平移不变且为偶态，在每个固定的局域辅助圆周上都有有限的自由哈密顿量一阶矩。每个手征边际态 $\varphi_i$ 也具有这些性质。用 $q_\varphi$ 表示由态的自然向量定义的典范对称配对。质量密度等于 $\chi$ 的单腿对角值按指定方式滤波、取实部、对颜色求和后的负值。\partref{comparison}比较实际矢量流的能量和两个边际态的典范联合态能量。这里将流的 Wigner–Yanase 型归一化为二阶矩的两倍减去典范配对的两倍，因此所获不等式的方向恰好满足需要。
+
+对任一满足上述不变性、局域正规性和矩条件的联合态，再要求\partref{comparison}的流测度条件 \eqref{eq:comparison:5} 成立。它排除了电荷测度在零频处的原子，并要求在零点以外除以 $p^2$ 后得到局部有限的缓增测度。使各端点旋转在空间无穷远处逐渐回到恒等元，即可构造所需的电场作用。接弧构造随即在普通物理圆周上实现该联合态，故其直线能量至少为 $e_*$。对于实际的切线极限，这一下界迫使两个典范能量都等于 $e_*$，并排除了零频处的残余电场原子。\partref{comparison}式 \eqref{eq:comparison:11} 中的所有不等式都取等号。特别地，宽中心旋转在反射配对中的极限特征标为 $\zeta^k$，其中 $\zeta=e^{2\pi i/N}$。
+
+这里还须处理定义域问题。\partref{mixing}在相互分离的区间内，以随机旋转的紧支撑流酉元扰动使能量最小的手征态。辅助颜色空间抵消了旋转区间中常量剖面的响应。能量比较因此对每个有限角度给出单侧 Wigner–Yanase 混合斜率的上界。\partref{support}先用连续核中两个迹有限的谱窗，证明每个边际态的支撑投影与流酉群强对易。再用不动点论证，从对称流向量相等推出联合态对应的映射逐点固定有界流代数。对无界算子形式地套用乘法域论证不足以作此推断。
+
+记
+\begin{equation*}
+r_j=1-2\tan\!\frac{\pi}{2N}\sin\!\frac{\pi j}{N}.
+\end{equation*}
+
+\partref{local-operation}证明，在绕行系数为 $\zeta^j$ 且逐点固定流的保幺完全正操作中，最大的费米子乘子为 $r_j$。将达到此值的操作作用于中性极小典范联合态的右侧，能量和流测度均保持不变。利用宽绕行与接弧构造，可得到特征标为 $j$ 的物理试探态，故 $\beta_j\le r_j\beta_0$。
+
+反过来，\partref{localization}证明联合态中两个压缩后的单腿场具有中心取值的混合 CAR 矩阵，秩至多为一。借助流输运子，先将渐近分级对易转化为分离支撑上的精确分级对易，再证明每个归一化的非零组合都生成相同的流。在第一场非零的一个中心分量上，将两场写成 $a\lambda(\psi),b\lambda(\psi)$，其中 $a>0$。两条腿相对于此表示的绕行相位之比由物理特征标给出。投影到一个区间因子上，再应用局域乘子定理，得到
+\begin{equation*}
+0<a\le r_i,\qquad b\le r_{i\pm k}
+\end{equation*}
+其中共同偏移量 $i$ 未必为零。当 $N\ge3$ 时，$r_j\ge0$，由\partref{charged-bound}的初等正弦不等式可得 $ab\le r_k$。所表示的态的典范配对可在能量 $e_*$ 处实现，这来自\partref{comparison}的中心限制论证 \eqref{eq:comparison:16}。由有限圆周的极分解不等式，其响应至少为 $\beta_0$。在余下部分，第一场为零。非零部分的权重至多为一，且 $r_k\beta_0\le0$。按物理质量项的符号求和，得到 $\beta_k\ge r_k\beta_0$。当 $N=2$ 时有 $r_1=-1$，已不能使用前面的非负性比较。此时流代数就是偶 CAR 代数，生成绕行是奇元，在另一个特征标中反号。因此该特征标中的单腿对角值非正。这就证明了
+\begin{equation*}
+\beta_k=r_k\beta_0\quad(N\ge3),\qquad
+ 0\le\beta_1\le-\beta_0\quad(N=2).
+ \tag{5}\label{eq:proof:5}
+\end{equation*}
+
+这个论证不要求用共形包含列举物理真空，也容许存在额外的热力学相。
+
+\stephead{第五步。排除零响应}还需证明 $A_N>0$。此步只使用一个普通系综，其中包括两种宇称和所有电通量特征标。中性极小试探态或某个特定带电切线态都不必与这个系综相同。此步可以独立于局域乘子定理和第四步的选择论证来读。
+
+在每个周长上都使用连续圆周的归一化全基态投影。局域期望沿 $v=0$ 下的可微点序列取极限，这个序列由\partref{vacuum}式 \eqref{eq:vacuum:1}–\eqref{eq:vacuum:3} 选出，随后对嵌套区块取共同子列。其他倾斜参数 $v\ne0$ 的极小化序列只用于比较能量密度。\partref{stress}在共同图域上证明了弱意义的等时对易关系，其中包括电场的对数接触项。互不相交的单元平方对电场项的逼近与自由输运一起给出至多为一的传播速度。\partref{vacuum}利用倾斜哈密顿量 $H-vP$ 的能量加权对易子矩阵，证明其体谱底密度等于 $e_*$，适用范围为 $|v|<1$。在对齐块的极限中作局域变分，得到前向谱锥。取一列带空间截断且真空方差趋于零的 Lorentz 推动，即得到平移的 Lorentz 变换律。对中心化的能量和动量向量，在 $p=0$ 以外所得两点测度的列向量为 $(p^2,pE)$，标量测度为 $dp\,d\rho(s)/(2E)$，其中 $E=\sqrt{p^2+s}$。这里用到的向量没有不变分量。并未假定带空间输运的波包具有完整的欧氏旋转不变性，也未假定所有激发都有能隙。
+
+\partref{null-current}证明上述应力测度有隙。在体极限表示中令 $Q_\lambda=\lambda(H+P)/2$、$K_\lambda=(H-P)/\lambda$。在小空间尺度下，等时右行单态波包在谱紧的极限中等距生成一个自由手征空间。利用电场对易子可辨认出其上压缩后的 $K$ 等于 $g^2/\pi$ 乘以下列二次型的 Friedrichs 算子
+\begin{equation*}
+t(F,F)=\frac{1}{2}\int_0^\infty\frac{\|j(p)F\|^2}{p^2}\,dp
+       =\sum_{m,n>0}\frac{\langle J_m F,J_n F\rangle}{\max(m,n)} .
+\end{equation*}
+
+辨认的关键是使用消去仿射偶极项的修正测试向量。这里不假定有限分级上的形式矩阵给出了算子芯。该节式 \eqref{eq:null-current:17}–\eqref{eq:null-current:21} 表明，弱图恒等式已足以给出约化子空间。由流的动量转移和 Sugawara 公式，在手征真空的正交补上有 $t\ge(N/2)P_+^{-1}$。缩放后的应力在这个子空间中达到自由范数上界，且 $2Q_\lambda K_\lambda=H^2-P^2$ 精确不变。于是
+\begin{equation*}
+\rho([0,Ng^2/\pi))=0 .
+ \tag{6}\label{eq:proof:6}
+\end{equation*}
+
+现在假定 $\beta_0=0$。对于每种手征各有一条腿的任意紧支撑实质量波包，有限圆周上的极分解不等式和频带单调性迫使每条切线序列中的空间均值趋零。以 $C_R$ 表示长度为 $R$ 的块上经时间平滑的空间平均。在对齐块的密度矩阵两侧乘以 $1\pm\epsilon C_R$，比较两种符号的结果，可知此平均的二阶矩在极限中也消失。特别地，每个这样的波包作用于真空后，在空间平移不变子空间上的投影为零。\partref{mass-packet}将此结论推广到一个固定的、在范数下收敛的波包正权和 $A$。由式 \eqref{eq:proof:6}，在间距尺度上作时间平滑的空间平移平台算子，其真空向量范数的衰减快于任何逆幂。它只对移位的波包求导。不变投影为零确定了积分常数。作 Fourier 延拓，在严格正的欧氏时间紧区间上，对每个 $j>0$ 有
+\begin{equation*}
+|\langle A(x)\Omega,e^{-\tau H} A(0)\Omega\rangle|
+       \le C_j (1+|x|)^{-j}
+ \tag{7}\label{eq:proof:7}
+\end{equation*}
+此估计在该时间区间上一致成立。
+
+对同一个两点函数，普通热迹却给出不相容的下界。在固定空间流截断下，配对后的费米子历史具有非负权重。在同一条径向桥和同一组流噪声上取两份独立的费米子副本，即能控制加权测度单位欧氏面积的相对熵。在\partref{gauge}，非常量流标架的对角收缩与径向 Haar 漂移抵消。在未加条件的分布下，互不相交的重置方块内的增强局域联络趋向白噪声曲率的相互独立的轴向提升。由转子环路比较及熵界，可固定充分小的边长 $b$，使得至少 $99\%$ 的方块满足正则性要求的事件在加权分布下的概率至少为 $1/2$。好方块内的正则局域规范由 Chevyrev、Klose 和 Mohamed 的定理 6.1\cite{ckm} 给出。
+
+在可逆的历史上，双插入与无插入之比是手征逆核在波包两腿上的测试值模方的正权和。将手征逆核的行列式视为环面上第一变量的函数，它只有一个 $d$ 阶极点，因而恰有 $d$ 个零点，均计重数。由归一化的标量 Green 公式，在这些零点的小邻域外可以一致控制长热环面上的行列式。位移 $(jb,2b)$ 中有正比例同时通过了两端的正则性检验和零点检验，其中 $r\le j\le2r$。好方块内的全纯再生把逐点下界传递给固定的有界算子 $A$。\partref{mass-packet}式 \eqref{eq:mass-packet:2} 的正则系综平均下界为一个正常数乘 $r^{-2}$。两个时间偏移使欧氏时间差始终落在 $[3b/2,5b/2]$ 中。
+
+在空间和时间长度固定时移去流截断。再于每个空间圆周上令逆温趋于无穷，恰好得到该圆周的全基态投影。最后沿应力构造中同一条递增的周长序列取极限。对每个固定整数 $r$，下界对全体大周长的下极限成立，因而在这个子列上仍成立。在 $E\ge0$ 上，函数 $e^{-\tau E}$ 可延拓为直线上的 Schwartz 函数，当 $\tau\in[3b/2,5b/2]$ 时各半范数一致有界。对局域实时间极限作 Fourier 反演。由于矩阵元以 $\|A\|^2$ 为界，同一延拓可穿过两个时间积分。到这时才令 $r$ 增大。在式 \eqref{eq:proof:7} 中取 $j>2$ 就与 $c_0r^{-2}$ 下界矛盾，因而 $A_N>0$。辅助热极限只在这个零质量符号论证中出现。
+
+\stephead{第六步。恢复全部量词}联立式 \eqref{eq:proof:4}、\eqref{eq:proof:5} 和严格符号，便在 $g=1$ 时得到式 \eqref{eq:proof:2}，系数由式 \eqref{eq:proof:3} 给出。尤其是 $N-1$ 个非零特征标的右斜率各自为正。写 $x=m/g$。对每个这样的 $k$，在质量比较的适用范围内选取 $d_k>0$，使得
+\begin{equation*}
+\frac{T_{N,k}(x,1)}{x}>\frac{c_N}{2}\sin(\pi k/N)
+ \qquad(0<x<d_k).
+\end{equation*}
+
+取 $\delta_N=\min_{1\le k<N}d_k>0$。由第一步的原始缩放，
+\begin{equation*}
+D_{N,k}(L;m,g)=gD_{N,k}(gL;m/g,1),\qquad
+ T_{N,k}(m,g)=g^2T_{N,k}(m/g,1).
+\end{equation*}
+由于 $T_{N,k}(m,g)/(gm)=T_{N,k}(x,1)/x$，同一组 $\delta_N,c_N$ 适用于所有 $g>0$。参考特征标中的两个差值恒为零。候选证明至此结束。
+\end{proof}
+
+\begin{remark}
+
+对每个固定的 $N$，式 \eqref{eq:proof:2} 推出 $T_{N,k}/T_{N,1}\to\sin(\pi k/N)/\sin(\pi/N)$。严格符号使参考扇区成为体能量密度唯一最低的扇区。扇区内的真空重数和指定有限周长下各扇区的能量次序仍未确定。本文不主张对 $N$ 一致的结论、有限质量下的精确正弦律或整个物理谱都有质量隙。若要认定此规范理论与另一种连续定义等价，还需另外论证。
+\end{remark}

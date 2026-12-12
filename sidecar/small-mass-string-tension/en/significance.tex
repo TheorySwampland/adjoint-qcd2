@@ -1,0 +1,42 @@
+\pdfbookmark[0]{Why the small-mass slope matters}{significance}
+\banner{Significance of the proposed proof}
+\maintitle{Which flux costs energy?\\The small-mass sine law in adjoint QCD}
+\markright{Physical consequence}
+
+\headword{The question.}In two dimensions the energy cost per unit length of electric flux equals the difference of two ground-state energy densities. With one adjoint Majorana fermion, the center of $\mathrm{SU}(N)$ distinguishes $N$ flux sectors. The proposed proof starts from the periodic staggered Hamiltonian~\cite{more}, with all link representations and both fermion parities. It asks whether an arbitrarily small positive mass separates the bulk energy densities and fixes all their relative slopes.
+
+\headword{The claim.}Fix $N\ge2$. Set $s_N=N(N-1)/2\bmod N$. Modulo $N$, the bare center labels on link zero are $s_N+k$ and $s_N$ for the two sectors compared. First take the even-site continuum limit of the spectral difference at each fixed circumference $L>0$. Divide by $L$ and take $L\to\infty$ through positive real values. Write $T_{N,k}$ for this tension. The claim includes existence and finiteness of both limits. For some $\delta_N>0$ and $c_N\in(0,\infty)$ shared by all couplings and sectors, it gives
+\begin{equation*}
+\begin{aligned}
+ T_{N,k}(m,g)&>0 &&(g>0,\ 0<m<\delta_Ng,\ 1\le k<N),\\
+ \lim_{m/g\downarrow0}\frac{T_{N,k}(m,g)}{gm}
+   &=c_N\sin(\pi k/N) &&(g>0\ \text{fixed},\ 1\le k<N).
+\end{aligned}
+\end{equation*}
+The reference tension is identically zero. The shift at even $N$ matters. For $N=2$ the proposed positive difference is bare zero minus bare one~\cite{atlas}.
+
+\headword{Two tests of the claim.}At $N=2$ a ratio to the fundamental tension would reveal nothing about whether the slope vanishes. At $N=4$, even after imposing charge conjugation, the middle flux carries independent information. The prediction is
+\begin{equation*}
+ \lim_{m/g\downarrow0}\frac{T_{4,2}}{T_{4,1}}=\sqrt{2}.
+\end{equation*}
+Both the positive scale and the relative coefficient matter. For small positive mass, strictly positive slopes would make the reference sector the unique minimizer of bulk energy density. Several vacua in that sector could still coexist.
+
+\headword{What was known.}The sine formula was proposed by Komargodski, Ohmori, Roumpedakis and Seifnashri~\cite[Sec.~6.4]{kors}. Their calculations through $N=5$ use an infrared description. The extension to general $N$ there involves an assumption about discrete gauging. Staggered-lattice calculations, infinite-lattice condensates and real-time simulations provide distinct comparisons~\cite{more,infinite,detector}. None is used here as a premise about the limiting spectral minima.
+
+\clearpage
+\markright{Mathematical content}
+\section*{Where the proposed advance lies}
+\headword{The response is a bulk minimum.}Sections 2--5 compare the actual physical circles. A common scalar subtraction cancels in a sector difference. Closing a long interval places its residual color in initially empty fermion modes at a bounded cost per join. This gives the limit along real lengths. At $g=1$ the right derivative $\beta_k$ is the minimum centered mass density among sequences of vanishing excess energy density at zero mass. The physical bandwidth is removed after taking the long-circle limit. Level selection on a single finite circle cannot justify this derivative.
+
+\headword{The reverse inequality is essential.}Sections 6--11 determine the dependence on flux. A current-preserving operation on a neutral minimizing state supplies the upper bound $\beta_k\le r_k\beta_0$. To prove the reverse bound the argument starts with an arbitrary charged minimizing sequence. It averages parity and spatial translations within the sector before taking a local limit. The two chiral fields, after restriction to their supports, reduce to a single normalized field with central coefficients. Bounding these coefficients for every winding phase gives
+\begin{equation*}
+ \beta_k=r_k\beta_0,\qquad
+ r_k=1-2\tan\!\left(\frac{\pi}{2N}\right)\sin\!\left(\frac{\pi k}{N}\right)
+ \quad (N\ge3).
+\end{equation*}
+For $N=2$, $r_1=-1$ invalidates a positivity step. A separate parity argument gives $0\le\beta_1\le-\beta_0$.
+
+\headword{Why a zero slope is excluded.}Sections 12--15 use the normalized full ground projector on each massless circle. If $\beta_0=0$, the polar comparison and a two-sided perturbation force a fixed bounded mass packet to have zero spatially invariant component. A gap for the stress two-point measure and the translation identity then give decay faster than any power. For the ordinary heat trace, average the packet separation over $r\le j\le2r$ and smooth in positive Euclidean time. This gives a positive lower bound of order $r^{-2}$ in the same state. The contradiction requires the same observable and the same limiting state. It does not require a gap for all excitations.
+
+\headword{Scope.}Write $A_N=-\beta_0>0$ at unit coupling. For $N\ge3$ the argument gives $c_N=2A_N\tan(\pi/(2N))$. The two-color bound is $A_2\le c_2\le2A_2$. The proposed proof covers a specified two-dimensional regulator. Finite-mass corrections, uniform control in $N$ and four-dimensional confinement lie outside its scope. The candidate argument awaits independent review. It has not been peer reviewed by humans or formally verified.
+\input{short-reference.tex}

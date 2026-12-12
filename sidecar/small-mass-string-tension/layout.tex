@@ -1,0 +1,89 @@
+% Keep the identifying information limited to the document title, language and review status.
+\pdfvariable suppressoptionalinfo 1023\relax
+\usepackage[a4paper,margin=25mm,top=25mm,bottom=26mm,headheight=24pt,headsep=7mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage[no-math]{fontspec}
+\ifzh
+  \usepackage[UTF8,scheme=plain,fontset=fandol]{ctex}
+\fi
+\setmainfont{TeX Gyre Pagella}
+\setsansfont[Scale=MatchLowercase]{TeX Gyre Heros}
+\usepackage[noOT1]{newpxmath}
+\IfFileExists{yurie-thm.sty}{\usepackage{yurie-thm}}{\input{theorem.tex}}
+\ifzh
+  \theoremstyle{definition}
+  \newtheorem{zhthm}{定理}[section]
+  \newtheorem{zhlem}{引理}[section]
+  \newtheorem*{zhrem}{注}
+  \newtheorem*{zhfact}{事实}
+  \renewenvironment{theorem}{\begin{zhthm}}{\end{zhthm}}
+  \renewenvironment{lemma}{\begin{zhlem}}{\end{zhlem}}
+  \renewenvironment{remark}{\begin{zhrem}}{\end{zhrem}}
+  \renewenvironment{fact}{\begin{zhfact}}{\end{zhfact}}
+  \renewcommand{\proofname}{证明}
+  \renewcommand{\refname}{参考文献}
+  \renewcommand{\contentsname}{目录}
+  \newcommand{\partref}[1]{第~\ref{sec:#1}~节}
+  \newcommand{\edition}{匿名审阅稿}
+  \newcommand{\shorttitle}{二维伴随 QCD 的小质量弦张力}
+  \newcommand{\subjectline}{二维伴随 QCD 的小质量弦张力与正弦律}
+  \newcommand{\langid}{zh-CN}
+\else
+  \newcommand{\partref}[1]{\S\ref{sec:#1}}
+  \newcommand{\edition}{Anonymous review copy}
+  \newcommand{\shorttitle}{Small-mass string tensions in adjoint QCD}
+  \newcommand{\subjectline}{Small-mass string tensions and the sine law in two-dimensional adjoint QCD}
+  \newcommand{\langid}{en}
+\fi
+\ifzh\else\usepackage[expansion=false]{microtype}\fi
+\usepackage{xcolor,enumitem,fancyhdr,titlesec,needspace,booktabs}
+\definecolor{ink}{HTML}{152E3C}
+\definecolor{accent}{HTML}{006759}
+\definecolor{muted}{HTML}{425866}
+\definecolor{hair}{HTML}{A8C5C1}
+\usepackage[unicode,bookmarksnumbered,bookmarksopen,bookmarksopenlevel=1]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={\doctitle},pdfauthor={},pdfsubject={\edition},
+  pdfcreator={LaTeX},pdflang={\langid},colorlinks=true,
+  urlcolor=accent,linkcolor=accent,citecolor=accent,bookmarksdepth=2}
+\setlength{\parskip}{3pt plus 0.8pt minus 0.5pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2.5em}
+\setcounter{tocdepth}{1}
+\setlist{leftmargin=1.6em,itemsep=3pt,parsep=2pt,topsep=3pt}
+\setlist[itemize]{label={\color{accent}\textbullet}}
+\titleformat{\section}{\large\bfseries\color{ink}\raggedright}
+  {\color{accent}\thesection}{0.65em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{ink}\raggedright}
+  {\color{accent}\thesubsection}{0.65em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{muted}\raggedright}
+  {\thesubsubsection}{0.65em}{}
+\titlespacing*{\section}{0pt}{15pt plus 2pt minus 2pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 1pt minus 1pt}{4pt}
+\titlespacing*{\subsubsection}{0pt}{8pt}{3pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}\shorttitle}
+\fancyhead[R]{\sffamily\footnotesize\color{accent}\nouppercase{\rightmark}}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}\edition}
+\fancyfoot[R]{\sffamily\small\bfseries\color{ink}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{hair}\leaders\hrule height 0.45pt\hfill}}
+\renewcommand{\subsectionmark}[1]{}
+\renewcommand{\sectionmark}[1]{}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+\newcommand{\banner}[1]{%
+  \thispagestyle{empty}%
+  {\sffamily\small\color{accent}\bfseries #1\hfill\edition\par}%
+  \vspace{1mm}{\color{accent}\hrule height 0.8pt}\vspace{6mm}}
+\newcommand{\maintitle}[1]{{\color{ink}\LARGE\bfseries\raggedright #1\par}\vspace{4mm}}
+\newcommand{\headword}[1]{\par\smallskip\noindent{\color{accent}\bfseries #1}\enspace\ignorespaces}
+\newcommand{\stephead}[1]{\par\Needspace{5\baselineskip}\headword{#1}}
+\newcommand{\paperpart}[3]{%
+  \clearpage
+  \markright{\ifzh #3\else #2\fi}%
+  \input{\languagefolder/#1.tex}}
+\newcommand{\preprint}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}

@@ -1,0 +1,174 @@
+\section{物理带宽可变时的直接质量比较}\label{sec:response}
+
+我们使用有理质量旋转、预解式恒等式和无质量电场的二进频带界。比较无需质量二阶导数或一致谱隙。缩放使 $g=1$、$L\ge1$。令 $H_0=H_L(0)$、$E_*=E_*(L)$，采用\partref{regulator}的公共约定，并令 $h=H_0-E_*\ge0$。用 $\mathcal{R}=h+L$ 作比较型。由\partref{arc}，在相差一个常数因子的意义下，它控制无质量动能占据量 $F_0$。在常 Cartan 坐标图中，参考分级满足
+\begin{equation*}
+\langle1+L_{0,R}+L_{0,L}\rangle\le C L\langle\mathcal{R}\rangle .
+\tag{1}\label{eq:response:1}
+\end{equation*}
+
+单粒子动量的位移有界，结合 Pauli 填充，可知式 (1) 在低能级穿越零点时也成立。
+
+\subsection{电场的频带界}
+
+在常规范中按角模展开物理电场，取协变动量 $q=(2\pi n+\alpha(h_{\mathrm{c}}))/L$，并保留 Cartan 零动量处的水平转子。这里 $h_{\mathrm{c}}$ 表示 Cartan 坐标。对谱带 $I$，以 $\|E_I u\|^2$ 表示该带物理电场列的 $L^2$ 范数平方之和，其中包括对颜色求和及对和乐积分。对 $P\ge P_0$，其中 $P_0$ 是依赖于颜色数的充分大常数，有
+\begin{equation*}
+\|E_{P\le |q|<2P}u\|^2
+ \le C\big(L\|u\|^2+P^{-2}\langle F_0+L\rangle_u\big),
+ \qquad
+ \|E_{|q|<P_0}u\|^2\le C\langle\mathcal{R}\rangle_u .
+\tag{2}\label{eq:response:2}
+\end{equation*}
+
+事实上，第一个频带用的是 $L^{-1}\sum\|Q_nu\|^2/q^2$。每个矢量模式都是一个手征湮灭流与相反手征的产生流之和。在正交实颜色基中，湮灭流与产生流的对易子为 $\kappa |n|$。对根分量，可以合并整个颜色列，也可以保留零模对易子，其期望由 $C\sqrt{1+L_0}$ 的期望控制。湮灭项之和由 Sugawara 公式和式 (1) 控制，中心项之和除以相应分母后以 $C L$ 为界。等价地，可以将正频壳扩大到所有颜色上相应的未平移整数频带。为了得到低频估计，在 $P_0$ 以上重排产生列并扣除中心项。占据部分至多耗费 $C\langle F_0+L\rangle/P_0^2$。每个二进频壳上的配对项可对这样一个占据列与完整产生列用 Cauchy–Schwarz 不等式来估计。由于混合项多出一个二进频率的倒数，求和后以 $C\langle F_0+L\rangle$ 为界。中心减项的分母换成未平移的分母时，代价是收敛的 $O(\sum_{n\gtrsim L} L/n^2)$。可能出现的根对易子由式 (1) 配合同一个可和核控制。将角频率分界换到固定物理频率 $P_0$ 所减去的标量为 $O(L)$，这是由\partref{regulator}的对数项得到的。因此低频正项以总二次型加 $C\langle F_0+L\rangle$ 为界。估计中没有在软根处取逆。
+
+\subsection{旋转及其电场联络}
+
+取 $Q\ge P_0$ 和 $|t|\le1/4$。依\partref{regulator}式 (4) 的双分量约定，定义
+\begin{equation*}
+\begin{aligned}
+ f_Q(p)&=\frac{p}{p^2+Q^2},\qquad
+ \eta_Q(p)=1-p f_Q(p)=\frac{Q^2}{p^2+Q^2},\\
+ U_{t,Q}(p)&=\exp\left(-\tfrac{i}{2}\sigma_2\arctan(t f_Q(p))\right).
+ \end{aligned}
+\tag{3}\label{eq:response:3}
+\end{equation*}
+
+仍用 $U$ 表示从恒等元连续延拓的 Fock 提升。在固定 $L$ 下，旋转与恒等元之差是 Hilbert–Schmidt 算子，旋转保持 Majorana 实结构，并对实际动量协变。其正规序生成元在 Weyl 或余权过渡下产生的标量为零。事实上，这里比较的参考极化之差在自旋空间中落在 $\sigma_1,\sigma_3$ 张成的平面内，与 $\sigma_2$ 的迹配对对每个标号都为零。这也说明 Cartan 导数不产生标量 Berry 项。因此中心作用和 Gauss 约束均保持不变，穿过谱流时也如此。
+
+把 $E^{(t,Q)}=U_{t,Q}^* E U_{t,Q}$ 写成微分算子列。差 $B=E^{(t,Q)}-E$ 是一个乘法算子，在每个点由有界的二次 CAR 场给出，并在平行标架下满足
+\begin{equation*}
+\|B(x)\|\le C|t|/Q,\qquad
+ \|B(x+r)-B(x)\|\le C|t|Q^{-1}\min(1,\sqrt{Q|r|}) .
+\tag{4}\label{eq:response:4}
+\end{equation*}
+这里和下文的平移值都包含平行输运。仅有逐模有界误差而没有空间连续模是不够的，故给出证明。旋转相对于质量参数的角速度等于常值自旋生成元乘以
+\begin{equation*}
+\frac{1}{2}\,\frac{p(p^2+Q^2)}{(p^2+Q^2)^2+t^2 p^2}.
+\end{equation*}
+
+它是极点距实轴与 $Q$ 同阶的简单预解式的一致有界线性组合。将 $p/(p^2+Q^2\pm itp)$ 取半和，再乘外面的 $1/2$，对二次分母作因式分解即可看出。对于引起 $q$ 移位的电荷，对易子除以 $q$ 采用以下恒等式
+\begin{equation*}
+\frac{(p+q-z)^{-1}-(p-z)^{-1}}{q}
+       =-\frac{1}{(p+q-z)(p-z)} .
+\tag{5}\label{eq:response:5}
+\end{equation*}
+
+这也包括 $q=0$ 处按水平分量的归一化取得的径向导数。与矢量电荷的对易子没有中心项。非零移位时对角迹为零，移位为零时自旋迹或 Cartan 对易子为零。因此，对生成元沿电场求导所得的是有限个 CAR 场乘积之和，每条腿上各有一个预解式，同时还包括将乘积写成同一次序时产生的有限归一化项。用 $U_{s,Q}$ 作共轭，对 $s$ 从 $0$ 积分到 $t$。各腿范数的平方以下式为界
+\begin{equation*}
+\frac{1}{L}\sum_p\frac{1}{p^2+cQ^2}\le C/Q
+\end{equation*}
+
+此界对平移后的网格一致成立，腿上的酉旋转不改变估计。对增量，在上面的和中插入 $|e^{ipr}-1|^2$。以 $1/|r|$ 为界拆分，得到 $C\min(1/Q,|r|)$。将两条腿的界相乘即证式 (4)，收缩产生的标量也已计入。在这些约定下，于外层酉旋转之前，求导所得联络的系数除一个公共符号外等于具有下列 Fourier 项的二次式
+\begin{equation*}
+\frac{1}{2L}\sum_{p,p'} e^{i(p-p')x}
+ c_{p'}^\dagger(T^a_{\mathrm{adj}}\otimes\sigma_2)c_p
+           \frac{k_s(p')-k_s(p)}{p'-p},
+ \quad k_s(p)=\partial_s\big(\tfrac{1}{2}\arctan(s f_Q(p))\big).
+\end{equation*}
+
+根的位移隐含在矩阵中，对角导数由转子给出。先对每个固定的动量转移证明此式。在角标号 $R$ 处截断生成元，其差商只缺少一个 $\ell^1$ 尾项及一个 $O_{n,L}(1/R)$ 的边界项，所以固定转移的二次式在 CAR 范数下收敛。由角度平方的尾界，质量旋转及其伴随本身也强收敛。由于 Hilbert–Schmidt 变化有界，对固定的粒子数二次型测试也有收敛。将固定转移的公式作共轭，再用完整的预解式分解求和，即可证明逐点估计，无需在移动的硬截断边缘主张逐点收敛。Cartan 联络用的是零转移处的同一差商和刚才的平面迹计算。
+
+由 Parseval 恒等式有 $\|B u\|_{L^2_x}\le C\sqrt{L} |t|\|u\|/Q$。将式 (4) 中的增量平方在 $0<r<1/P$ 上平均，对频壳 $[P,2P)$ 的平方估计可多得一个因子 $\min(1,Q/P)$，因为该壳上 $|e^{iqr}-1|^2$ 的平均有正下界。与式 (2) 逐壳配对，得到
+\begin{equation*}
+\left|V[U_{t,Q}u]-V[u]\right|
+       \le C |t|\frac{1+\log Q}{Q}\langle\mathcal{R}\rangle_u .
+\tag{6}\label{eq:response:6}
+\end{equation*}
+
+右边已经包括 $B$ 的平方。低频和中频壳共有 $O(1+\log Q)$ 个，更高频的壳按几何级数求和。公共真空减项相消。这里仅比较电场型，因此未经旋转的有质量真空具有无穷大的无质量动能矩也无妨。对 $U_{t,Q}^{-1}U_{t,R}$ 有相同的估计，右边取两项误差之和。其角生成元为两个生成元之差，式 (4) 的证明对两个加项均适用，只有腿上的酉因子不同。
+
+\subsection{完整二次型的比较}
+
+以 $M_Q$ 表示带实协变乘子 $\eta_Q$ 的物理质量双线性型的空间积分。对 $M_Q$ 不作正规序减除。由乘子的迹范数，其范数至多为 $C QL$。记 $d_Q=(1+\log Q)/Q$。在直线真空约定下，当 $0<t\le1/4$ 时，
+\begin{equation*}
+\left| H_L(t)[U_{t,Q}u]-H_0[u]-t\langle M_Q\rangle_u\right|
+ \le C t\,d_Q\langle\mathcal{R}\rangle_u
+          +o_Q(t)\langle\mathcal{R}\rangle_u ,
+ \qquad \lim_{t\downarrow0}o_Q(t)/t=0 ,
+\tag{7}\label{eq:response:7}
+\end{equation*}
+此估计关于 $L$ 一致成立。对于相对旋转，$t$ 的两种符号均有
+\begin{equation*}
+\left|H_0[U_{t,Q}^{-1}U_{t,R}u]-H_0[u]
+       -t\langle M_R-M_Q\rangle_u\right|
+ \le C|t|(d_Q+d_R)\langle\mathcal{R}\rangle_u+
+               C_{Q,R}t^2\langle\mathcal{R}\rangle_u .
+\tag{8}\label{eq:response:8}
+\end{equation*}
+
+下面直接验证动能项。正质量哈密顿量旋转后的符号为
+\begin{equation*}
+\frac{p+t^2 f_Q}{\sqrt{1+t^2 f_Q^2}}\sigma_3+
+ \frac{t\eta_Q}{\sqrt{1+t^2 f_Q^2}}\sigma_1 .
+\end{equation*}
+
+对角激发系数的变化至多为 $C t^2 |p|/(p^2+Q^2)$。第二项与 $t\eta_Q$ 的差的迹范数为 $O_Q(t^3 L)$。对标量项，分别与各实际质量下的真空比较。相对于将 $p\sigma_3$ 对角化的极化，每个动量的对角改变量是以下偶函数
+\begin{equation*}
+d(p)=\frac{|p|+t^2\operatorname{sgn}(p) f_Q(p)}{\sqrt{1+t^2 f_Q(p)^2}}-|p| .
+\end{equation*}
+
+它的全变差为 $O(t^2/Q)$，且在零点取零。在同一对称大截断下，对每种颜色，其平移网格和与直线积分之差以其全变差为界。余下的直线积分以 $\sqrt{p^2+t^2}-|p|-d(p)$ 为被积函数。绝对值积分为 $O_Q(t^2(1+|\log t|))$。将积分域按低于 $t$、从 $t$ 到 $2Q$ 以及高于 $2Q$ 划成三区，在最后一区首项 $t^2/(2|p|)$ 正好相消。实际上，记 $\Delta=\sqrt{p^2+t^2}-|p|$，则每个权的标量为
+\begin{equation*}
+-\tfrac{1}{2}\big(\sum-L\int dp/(2\pi)\big)d
+       +\tfrac{L}{4\pi}\int(\Delta-d)\,dp ,
+\end{equation*}
+因为真空项的变化为 $-\tfrac{1}{2}(\sum-L\int dp/(2\pi))\Delta$，换回参考极化则添上 $\tfrac{1}{2}\sum(\Delta-d)$。求和与积分作差时使用共同的对称截断。因此，取 Majorana 半和并减去无穷直线项即得所需标量界。零模保留在双线性型内，不对各零模单独的最小本征值求导。等价地，这是计算\partref{regulator}式 (5) 的周期 Fourier 和之差，加上相应的正规序变化。对于式 (8)，两角度在无穷远处相差 $O_{Q,R}(|t|(1+|p|)^{-3})$。非对角线性项为 $t p(f_Q-f_R)=t(\eta_R-\eta_Q)$，余下的变化是迹类算子，迹范数为 $O_{Q,R}(t^2 L)$。式 (8) 中的直线标量不变。
+
+在每个固定 $L$ 上，第一个旋转把无质量自由型域映满质量为 $t$ 的型域。事实上，与高动量处的精确对角化相比，余下的角度为 $O_{Q,t}(|p|^{-3})$，具有能量加权的 Hilbert–Schmidt 尾界。低频部分为有限维。由式 (4)–(5)，径向导数和软模列的变化有界，因此两个方向上都保持了其余型域条件。式 (8) 中定义域不变。故由逼近可知，式 (7)–(8) 在公共参考型域上成立。物理哈密顿量未作改动。
+
+\subsection{有序响应与切线类}
+
+\begin{lemma}[体能量密度的单侧导数]\label{lem:response}
+在固定周长引理与周长极限引理的条件下，特征标 $k$ 的体能量密度在零质量处的右导数等于相应切线类上式 (9) 的最小值，且该值有限。比较使用了 $g=1$ 下的式 (1)–(8) 和无质量谱底的相等性，此步不依赖于带电扇区的响应形状或严格符号。
+\end{lemma}
+
+\begin{proof}
+特征标 $k$ 中的切线序列由满足 $L\to\infty$ 及 $\langle h\rangle/L\to0$ 的归一化态构成。先作空间平移平均和费米宇称平均，再取局域收敛子列。两种操作在各个特征标内都保持能量和积分频带测试不变。将聚点的质量响应定义为
+\begin{equation*}
+f=\lim_{Q\to\infty}\lim_{L\to\infty} L^{-1}\langle M_Q\rangle .
+\tag{9}\label{eq:response:9}
+\end{equation*}
+
+内层极限沿实现该聚点的子列取，带宽可取递增的整数。只要各固定频带的值都收敛，极限即有定义。事实上，对两种符号分别用式 (8)，再用变分下界 $E_*$。先固定 $Q,R,t$ 让超额能量密度趋于零，再让 $t$ 趋于零。于是对每条切线序列都有
+\begin{equation*}
+\limsup_{L\to\infty} L^{-1}
+   |\langle M_Q-M_R\rangle|
+       \le C(d_Q+d_R).
+\tag{10}\label{eq:response:10}
+\end{equation*}
+
+任意系综也包括在内。特别地，去掉频带截断时的误差在整个类上一致可控。取一个固定频带即可得到所有响应的公共有限界。经过费米宇称平均和空间平移平均，由\partref{arc}式 (19) 可取到带锚点的正规极限。
+
+为核对式 (9) 在此极限中的含义，令 $b_Q$ 为乘子 $\widehat{b}_Q=\sqrt{\eta_Q}$ 所对应的直线实波包，Fourier 变换不带前因子。由初等 Gaussian 积分表示，其逆变换正比于 $QK_0(Q|x|)$。它属于 $L^1\cap L^2$，在零点只有对数奇性，尾部指数衰减。用周期化后的扭曲 Fourier 级数可知，在和乐标架中对输运波包的一切平移积分，恰好给出频带算子的因式分解。先把波包截到紧区间上。由 $L^2$ 范数和指数衰减的各个像，可知在大周长极限中归一化的 CAR 误差一致小，区间内的光滑逼近也有此性质。因此式 (9) 的内层极限就是实波包配对期望的颜色和。在\partref{regulator}式 (9) 的约定中，它是反射对角值的负值。本文所有波包论证均可用这个非负单调的频带乘子，并且 $1-\sqrt{\eta_Q(p)}\le C|p|/Q$。
+
+在全体这些切线极限上定义 $\beta_k=\inf f$。对角选取和式 (10) 还表明该下确界可达到。由\partref{regulator}中的简并性及\partref{arc}给出的实周长极限，
+\begin{equation*}
+\lim_{t\downarrow0}\frac{e_k(t)-e_*}{t}=\beta_k.
+\tag{11}\label{eq:response:11}
+\end{equation*}
+为得上界，在实现式 (9) 的序列上用式 (7) 的旋转作试探。取周长极限，除以 $t$，再令 $t\downarrow0$ 而固定 $Q$，最后用式 (10) 并取下确界。为得下界，先固定 $Q$。沿任意 $t_j\downarrow0$，选取足够大的 $L_j\to\infty$，使两个基态能量密度与各自周长极限之差均为 $o(t_j)$。用 $U_{t_j,Q}$ 拉回有质量的极小态。由 $\|M_Q\|\le CQL$、式 (7) 及与无质量极小试探态的比较可知，它的无质量超额能量密度为 $O_Q(t_j)+o(t_j)$。式 (7) 右边正比于 $h$ 的项在 $t_j$ 充分小时可吸收。因而这是切线序列。由子列选取和式 (10)，其固定频带值的下极限至少为 $\beta_k-Cd_Q$。再用式 (7) 得到误差不超过 $C'd_Q$ 的所求下界，这一误差随 $Q\to\infty$ 消失。这里对每个正质量都使用实际的体能量密度，不对有限周长时的极小值求导。
+\end{proof}
+
+\subsection{极分解比较}
+
+取齐次 Hilbert–Schmidt 振幅 $Z=UP$，采用\partref{regulator}的表示，记 $P=|Z|$、$D=|Z^*|$。这两个算子模都是中性正振幅，因为对标准作用施以函数演算消去了荷的相位。它们满足
+\begin{equation*}
+H_0[P]+H_0[D]\le2H_0[Z].
+\tag{12}\label{eq:response:12}
+\end{equation*}
+
+两侧动能期望的总和保持不变。沿任一电场运动求导时，振幅在和乐方向平移，并经保分级、保迹自同构变换。对任意一对 $X,Y$ 有双模不等式
+\begin{equation*}
+\||X|-|Y|\|_2^2+\||X^*|-|Y^*|\|_2^2\le2\|X-Y\|_2^2 ,
+\end{equation*}
+
+这是对两个非对角的自伴扩张应用 Hilbert–Schmidt 范数下自伴算子取绝对值的压缩性得到的。后者可由对两套谱分解积分 $(|x|-|y|)^2\le(x-y)^2$ 推出。取差商即给出径向或平滑平均的不等式。对\partref{regulator}式 (1) 的每个正平方中实、虚两个 Hermitian 流方向也应用此式，最后去掉公共标量，便在型域上证明了式 (12)。特别地，每个切线系综的两个模都是中性切线系综。
+
+对实单腿场 $A$，在 $Z$ 上的对角值的绝对值至多为
+\begin{equation*}
+\tfrac{1}{2}\left(\|P^{1/2} A P^{1/2}\|_2^2+
+                       \|D^{1/2} A D^{1/2}\|_2^2\right).
+\tag{13}\label{eq:response:13}
+\end{equation*}
+
+将两个极分解因子移到同一侧后，这就是通常的 Hilbert–Schmidt 空间中的 Cauchy–Schwarz 不等式，且 $\alpha(Z)=\pm Z$ 只改变符号。应用前将混合态按宇称和特征标分解。于是 $\beta_0\le0$，中性极小值可由正振幅逼近，且 $\beta_k\ge\beta_0$。特别地，对任意未指定特征标的切线序列，其正对角值的负值不会低于 $\beta_0$。式 (10)、(12) 和 (13) 恰好给出\partref{mass-packet}所用的有限圆周极分解检验和一致频带比较。
