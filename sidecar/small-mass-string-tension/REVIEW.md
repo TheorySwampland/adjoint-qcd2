@@ -36,7 +36,7 @@
 
 ## 分段查错
 
-以下均为 `research-discussion/zoo/lean/review/` 下的审读材料。本次读取的 SHA-256 与固定数学稿 `review.md` 所列一致。审读材料没有对本版排版与每行改写重新签署。
+以下均为 `research-task/task/research-swarm/lean/review/` 下的审读材料。本次读取的 SHA-256 与固定数学稿 `review.md` 所列一致。审读材料没有对本版排版与每行改写重新签署。
 
 | 材料 | 可追踪部分 | 适用限制 | SHA-256 |
 | --- | --- | --- | --- |
@@ -82,7 +82,7 @@
 root=$(cd ../../../.. && pwd -P)
 for job in paper-en paper-zh significance-en significance-zh
 do
-    sh build.sh "$job" /usr/bin/lockf -k "$root/research-discussion/zoo/resource/tex.lock" /usr/bin/nice -n 12 || exit 1
+    sh build.sh "$job" /usr/bin/lockf -k "$root/research-task/.state/lock/tex.lock" /usr/bin/nice -n 12 || exit 1
 done
 uv run --no-project check.py
 uv run --no-project package.py
