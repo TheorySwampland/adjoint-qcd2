@@ -79,10 +79,9 @@
 * 每篇全文有 15 节、1 个主定理、17 个引理、177 个公式编号和 23 条文献。两版 2,906 个行内式按序相同，295 个陈列公式在翻译明确的公式内文字后相同。重要性说明各有 33 个行内式、3 个陈列公式及 5 条文献。以上是文档核验结果。
 
 ```sh
-root=$(cd ../../../.. && pwd -P)
 for job in paper-en paper-zh significance-en significance-zh
 do
-    sh build.sh "$job" /usr/bin/lockf -k "$root/research-task/.state/lock/tex.lock" /usr/bin/nice -n 12 || exit 1
+    sh build.sh "$job" /usr/bin/nice -n 12 || exit 1
 done
 uv run --no-project check.py
 uv run --no-project package.py
