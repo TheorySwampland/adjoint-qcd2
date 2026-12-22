@@ -16,7 +16,7 @@
 
 | 材料 | 精确版本及用途 |
 | --- | --- |
-| 官方题面 | 上游主分支 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`，题面最后变更 `4d6e859aab4cba3611afec312d6fb643a829ba1d`。本地同一树的 `TopicRef/theoretical-physics-research-atlas/research/problems/66-adjoint-qcd2-sine-law.md` 的 blob 为 `0c210b20f2f31c0158c6274034c281d8c22675da`，SHA-256 为 `17bcb4025219cad977b21a37abf0f2ce643cd8fcacd8e8596271d883a109fa2f`。已核对上游当前文件的 blob。 |
+| 官方题面 | 上游主分支 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`，题面最后变更 `4d6e859aab4cba3611afec312d6fb643a829ba1d`。本地同一树的 `TopicRef/theoretical-physics--problem-atlas--chimingchang/research/problems/66-adjoint-qcd2-sine-law.md` 的 blob 为 `0c210b20f2f31c0158c6274034c281d8c22675da`，SHA-256 为 `17bcb4025219cad977b21a37abf0f2ce643cd8fcacd8e8596271d883a109fa2f`。已核对上游当前文件的 blob。 |
 | 修订记录 | 同树 `research/records/66-adjoint-qcd2-sine-law-review-2026-10-29.md` 的 blob 为 `7fc685e58e276e01e4ebca6cb94257bfea483201`。第 2 号合并的提交是 `54ed0b5ea7b814d1ed75e6d6a4271c2b9e517ca1`。所查官方版本未见后续本题改动。 |
 | 控制面 | `research-task` 的 `04c8d54a0360cb69a1a367f75580c1c4d5343076`，`problem/qcd2-66/status.toml` 仍为 Partial。`review.md` 的 11 月 16 日记录针对 `da16c972a323c810f4ec7a5d05bca2bc4eb58a6c`，不是下列 12 月候选的验收。 |
 | 本仓既有研究 | `research/adjoint-qcd2-sine-law-3` 的 `95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2`，查看了 `output/n2-result.md`、`work/batch-handoff.md` 和相应题面输入。先前的第二单元在 `dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81`。旧工作在继承的分析前提下报告双色情形及一般上界。高颜色数的中性非零和匹配下界当时未闭合。 |
