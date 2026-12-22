@@ -110,7 +110,7 @@ In an interface description the Ward identity relates \(D_C\) to the jump of nor
 
 There is a simple geometric reason that straight data alone do not fix a corner. An oriented defect may carry a local turning-angle counterterm, written schematically as \(is\int_C\kappa\,ds\). It vanishes on a straight segment but contributes a phase to a bend whose tangent turns. Higher-curvature terms likewise vanish on a straight segment while changing rounded curves. These are possible extensions of flat defect data, not terms asserted to occur in the stipulated theory. The point is that (1)–(9) do not select their coefficients. Physical cup/cap adjunction and a metric Ward construction must fix the corresponding pivotal and corner normalization.
 
-The supplied [adjoint-QCD source](../input/arxiv-2008.07567v2/source/final.tex) motivates topological lines by preserving the gauged affine currents and by their Chern–Simons/WZW realization. That argument is compatible with the transmission calculation above. For this specified Hamiltonian, however, the required application is a matching theorem for its complete decorated Euclidean amplitudes, including spin and junction data. An assumed infrared coset does not provide that theorem.
+The supplied [adjoint-QCD source](../input/arxiv-2008.07567v2/README.md) motivates topological lines by preserving the gauged affine currents and by their Chern–Simons/WZW realization. That argument is compatible with the transmission calculation above. For this specified Hamiltonian, however, the required application is a matching theorem for its complete decorated Euclidean amplitudes, including spin and junction data. An assumed infrared coset does not provide that theorem.
 
 ## A sufficient rotation criterion
 

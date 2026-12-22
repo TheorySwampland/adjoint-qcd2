@@ -2,7 +2,7 @@
 
 Date: 2026-11-01. This check concerns the missing dynamical mass response, not the already accepted ordered-limit construction. It is not an exhaustive open-status survey.
 
-The supplied author sources remain the primary reference set. The all-rank categorical proposal is in [Komargodski–Ohmori–Roumpedakis–Seifnashri, arXiv:2008.07567v2](../input/arxiv-2008.07567v2/source/final.tex); the specified regulator and the later numerical evidence are in [2409.19164v2](../input/arxiv-2409.19164v2/source/mainv2.tex) and [2601.16262v1](../input/arxiv-2601.16262v1/source/main.tex). None is being substituted for the spectral proposition.
+The supplied author sources remain the primary reference set. The all-rank categorical proposal is in [Komargodski–Ohmori–Roumpedakis–Seifnashri, arXiv:2008.07567v2](../input/arxiv-2008.07567v2/README.md); the specified regulator and the later numerical evidence are in [2409.19164v2](../input/arxiv-2409.19164v2/README.md) and [2601.16262v1](../input/arxiv-2601.16262v1/README.md). None is being substituted for the spectral proposition.
 
 The published August 2026 [Córdova–García-Sepúlveda article](https://doi.org/10.1007/JHEP08(2026)141), [arXiv:2412.01877](https://arxiv.org/abs/2412.01877), still describes the application of topological cosets to the infrared fixed point of gapped QCD2 as conjectural. Its anyon-condensation construction supplies topological line and local-operator data; this does not establish a nonzero overlap for the mass source of the stipulated Hamiltonian. The previous unit already recorded this boundary, so no repeated review of its coset calculation was undertaken.
 

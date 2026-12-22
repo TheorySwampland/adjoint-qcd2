@@ -2,7 +2,7 @@
 
 Status: a general-rank estimate for the actual scalar-current Hamiltonian. Mixing any two translation-invariant scalar tangent families forces the Wigner–Yanase convexity defect of every fixed physical current packet to vanish. The defect is an explicit positive integral of differences of modular resolvents. At fixed circumference its exact vanishing is rigid under faithfulness; in the thermodynamic limit a current-tail support obstruction remains. No uniqueness of the bulk current ground restriction, nonzero primary affinity, or sine lower bound is claimed.
 
-The additional read-only cache attempt was read through its complete [ATTEMPT.md](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/ATTEMPT.md). Its local current-variance theorem is accepted as a starting result and used below; the source construction already completed in this unit is retained.
+The additional read-only cache attempt was read through its complete [ATTEMPT.md](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/ATTEMPT.md). Its local current-variance theorem is accepted as a starting result and used below; the source construction already completed in this unit is retained.
 
 ## The square-root mixture
 
@@ -95,7 +95,7 @@ p_{n,\alpha}(h)=\frac{2\pi n+\alpha(h)}L.
 \tag{8}
 $$
 
-These packet generators have a genuinely local form domain. The cache's [local-current-variance.md](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/work/local-current-variance.md), equation (6), bounds $J(f)^2$ by a local QEI-shifted Sugawara stress form and explicit smearing constants. Its normal-representation transfer covers the current source and retains all exterior correlations. This supplies uniform fixed-width second moments and the local spectral regularizations needed here; no new global ordinary-spin CAR representation is being assumed for a source.
+These packet generators have a genuinely local form domain. The cache's [local-current-variance.md](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/work/local-current-variance.md), equation (6), bounds $J(f)^2$ by a local QEI-shifted Sugawara stress form and explicit smearing constants. Its normal-representation transfer covers the current source and retains all exterior correlations. This supplies uniform fixed-width second moments and the local spectral regularizations needed here; no new global ordinary-spin CAR representation is being assumed for a source.
 
 The Fourier coefficient of the packet is $L^{-1}\widehat f(p_{n,\alpha})$, with the usual phase locating its anchor. Pair conjugate roots and modes to obtain Hermitian current directions and sum the real color components. Covariant Parseval gives
 

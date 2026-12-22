@@ -4,7 +4,7 @@ Status: the local conditional-expectation-valued adjoint relation now extends to
 
 ## Imported local identity and the physical interface
 
-The read-only cache's [joint-selection.md](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/work/joint-selection.md), equations (22)–(28), supplies the local adjoint relation and its phase-compression argument. Those results are accepted here without repeating their proof.
+The read-only cache's [joint-selection.md](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/work/joint-selection.md), equations (22)–(28), supplies the local adjoint relation and its phase-compression argument. Those results are accepted here without repeating their proof.
 
 For the all-rank local cups in the present unit, let
 

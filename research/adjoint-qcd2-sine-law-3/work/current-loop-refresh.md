@@ -184,7 +184,7 @@ $$
 \tag{13}
 $$
 
-Choose a smooth stress weight $\chi^2$ equal to one near $\operatorname{supp}f$ and supported in $I^+$. The accepted [local current-variance inequality](https://github.com/ACACIA0047/research-atlas-cache/blob/8000a44a96607970f3a21ddc3136701bfc6eefdd/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/work/local-current-variance.md), equation (6), applied to (13), gives
+Choose a smooth stress weight $\chi^2$ equal to one near $\operatorname{supp}f$ and supported in $I^+$. The accepted [local current-variance inequality](https://github.com/TheorySwampland/research-atlas-cache/blob/8000a44a96607970f3a21ddc3136701bfc6eefdd/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/work/local-current-variance.md), equation (6), applied to (13), gives
 
 $$
 J(k_{w,B})^2

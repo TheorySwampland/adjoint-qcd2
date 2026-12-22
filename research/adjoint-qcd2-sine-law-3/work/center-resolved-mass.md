@@ -6,7 +6,7 @@ Status: new all-rank center decomposition, source rigidity, and sector trial est
 
 The physical reclosure in [endpoint-descent.md](endpoint-descent.md), the complete source response map in [source-mass-channel.md](source-mass-channel.md), and the inherited current–Clifford factorization are used as starting points.
 
-The later read-only attempt's [entry](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/ATTEMPT.md) and its joint-selection.md and defect-response.md were also read. Its conditional-expectation adjoint identity and distinction between kernel constraints and physical branch selection are retained. No fixed-rank kernel classification is repeated here.
+The later read-only attempt's [entry](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0066-adjoint-qcd2-sine-law/attempt/20261030-source-electric-response/ATTEMPT.md) and its joint-selection.md and defect-response.md were also read. Its conditional-expectation adjoint identity and distinction between kernel constraints and physical branch selection are retained. No fixed-rank kernel classification is repeated here.
 
 Write \(\zeta=e^{2\pi i/N}\), \(\rho=[1,\ldots,1]\), and
 
